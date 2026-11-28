@@ -4991,6 +4991,23 @@
       "scene": "city",
       "kurgu": "five",
       "seed": 11372
+    },
+    {
+      "id": "jj9IR-3HJcU",
+      "date": "2026-11-28 18:38",
+      "kind": "short",
+      "title": "Countries Trying To Open A Jar 🌍 #countryballs",
+      "privacy": "public",
+      "situation": "opening_a_jar",
+      "countries": [
+        "DE",
+        "GB",
+        "SE",
+        "BR"
+      ],
+      "scene": "party",
+      "kurgu": "classic",
+      "seed": 992072
     }
   ]
 }
