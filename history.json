@@ -5008,6 +5008,24 @@
       "scene": "party",
       "kurgu": "classic",
       "seed": 992072
+    },
+    {
+      "id": "EY25bXZS_-Q",
+      "date": "2026-11-28 20:38",
+      "kind": "short",
+      "title": "Countryballs Drinking Hot Chocolate: Who Wins? 👑",
+      "privacy": "public",
+      "situation": "hot_chocolate",
+      "countries": [
+        "AT",
+        "MX",
+        "CH",
+        "GB"
+      ],
+      "scene": "snow",
+      "kurgu": "crown",
+      "seed": 369769,
+      "winner": 0
     }
   ]
 }
