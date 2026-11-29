@@ -5043,6 +5043,23 @@
       "scene": "office",
       "kurgu": "classic",
       "seed": 93228
+    },
+    {
+      "id": "RlBhK0BOIjY",
+      "date": "2026-11-29 18:39",
+      "kind": "short",
+      "title": "Countryballs Waking Up From An Accidental Nap 💀",
+      "privacy": "public",
+      "situation": "accidental_nap",
+      "countries": [
+        "GR",
+        "ES",
+        "IT",
+        "MX"
+      ],
+      "scene": "living",
+      "kurgu": "classic",
+      "seed": 65986
     }
   ]
 }
