@@ -5060,6 +5060,24 @@
       "scene": "living",
       "kurgu": "classic",
       "seed": 65986
+    },
+    {
+      "id": "Ef4ffboVIhE",
+      "date": "2026-11-29 20:39",
+      "kind": "short",
+      "title": "Countries Wrapping A Present: 5 Countries React 🌍 #countryballs",
+      "privacy": "public",
+      "situation": "wrapping_present",
+      "countries": [
+        "SE",
+        "MX",
+        "JP",
+        "GB",
+        "CA"
+      ],
+      "scene": "city",
+      "kurgu": "five",
+      "seed": 980633
     }
   ]
 }
