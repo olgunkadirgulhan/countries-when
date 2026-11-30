@@ -434,6 +434,22 @@ LINES = {
   "wearing_new_shoes": [
    "So comfortable! Ready for a long walk!",
    "happy"
+  ],
+  "countries_at_a_potluck": [
+   "I brought sweet butter tarts for dessert!",
+   "happy"
+  ],
+  "countries_blowing_out_ca": [
+   "Save the biggest slice of cake for me!",
+   "happy"
+  ],
+  "countries_fixing_a_leaky": [
+   "Sorry, I think I made the leak worse.",
+   "cry"
+  ],
+  "countries_unpacking_groc": [
+   "Maple syrup safely stored in the top shelf.",
+   "calm"
   ]
  },
  "BR": {
@@ -980,6 +996,22 @@ LINES = {
   "wearing_new_shoes": [
    "Time to test if I can dance in these!",
    "happy"
+  ],
+  "countries_hanging_laundr": [
+   "Colorful clothes always dry best in sunshine!",
+   "happy"
+  ],
+  "countries_testing_office": [
+   "Time to test if the wheels glide smoothly!",
+   "happy"
+  ],
+  "countries_at_the_vending": [
+   "Shake the machine gently, it might fall down!",
+   "happy"
+  ],
+  "countries_stretching_bef": [
+   "Dance a little samba to get the rhythm going!",
+   "love"
   ]
  },
  "US": {
@@ -1726,6 +1758,42 @@ LINES = {
   "trying_chopsticks": [
    "I dropped another dumpling into the soup!",
    "cry"
+  ],
+  "countries_at_a_potluck": [
+   "I brought giant family-sized macaroni cheese!",
+   "happy"
+  ],
+  "countries_blowing_out_ca": [
+   "Make a huge wish before you blow them!",
+   "happy"
+  ],
+  "countries_testing_office": [
+   "Does this chair have good lumbar support?",
+   "calm"
+  ],
+  "countries_at_the_salad_b": [
+   "Pour the ranch dressing over everything please!",
+   "shock"
+  ],
+  "countries_fixing_a_leaky": [
+   "Did someone remember to turn off the main valve?",
+   "shock"
+  ],
+  "countries_at_the_vending": [
+   "My coin got stuck in the glass slot!",
+   "shock"
+  ],
+  "countries_stretching_bef": [
+   "Touch your toes and jump up high now!",
+   "happy"
+  ],
+  "countries_unpacking_groc": [
+   "Put all the ice cream in the freezer fast!",
+   "shock"
+  ],
+  "countries_unwrapping_gum": [
+   "Blowing the biggest bubble in the park!",
+   "happy"
   ]
  },
  "TR": {
@@ -2027,6 +2095,14 @@ LINES = {
   ],
   "carving_a_pumpkin": [
    "I made a tiny lantern inside!",
+   "happy"
+  ],
+  "countries_blowing_out_ca": [
+   "Too many candles, the room is getting hot!",
+   "shock"
+  ],
+  "countries_unwrapping_gum": [
+   "Delicious long-lasting fruit flavor every single time.",
    "happy"
   ]
  },
@@ -2674,6 +2750,34 @@ LINES = {
   "trying_chopsticks": [
    "Just relax your grip, it comes naturally!",
    "calm"
+  ],
+  "countries_at_a_potluck": [
+   "Everything is arranged so neatly in boxes!",
+   "cool"
+  ],
+  "countries_blowing_out_ca": [
+   "The strawberry sponge cake looks delicious!",
+   "love"
+  ],
+  "countries_testing_office": [
+   "Ergonomic design is essential for long working hours.",
+   "cool"
+  ],
+  "countries_at_the_salad_b": [
+   "Shredded cabbage makes a wonderful crunchy base.",
+   "calm"
+  ],
+  "countries_choosing_paint": [
+   "Soft paper-white keeps the room feeling spacious.",
+   "calm"
+  ],
+  "countries_at_the_vending": [
+   "So many interesting drink flavors to choose from!",
+   "love"
+  ],
+  "countries_stretching_bef": [
+   "Radio calisthenics keep everyone moving in sync.",
+   "happy"
   ]
  },
  "MX": {
@@ -3112,6 +3216,18 @@ LINES = {
   "carving_a_pumpkin": [
    "Look at mine, it smiles so brightly!",
    "love"
+  ],
+  "countries_at_a_potluck": [
+   "I brought spicy salsa for the chips!",
+   "love"
+  ],
+  "countries_at_the_salad_b": [
+   "Some lime juice will make this pop!",
+   "love"
+  ],
+  "countries_choosing_paint": [
+   "No way, we need bright sunny yellow walls!",
+   "happy"
   ]
  },
  "DE": {
@@ -3698,6 +3814,18 @@ LINES = {
   "trying_chopsticks": [
    "I calculated the angle, yet it still slipped.",
    "angry"
+  ],
+  "countries_blowing_out_ca": [
+   "Wait, let everyone sing the full song first!",
+   "calm"
+  ],
+  "countries_fixing_a_leaky": [
+   "We need the exact correct wrench size immediately.",
+   "angry"
+  ],
+  "countries_unpacking_groc": [
+   "Sort the glass bottles for recycling right away.",
+   "angry"
   ]
  },
  "IN": {
@@ -4024,6 +4152,22 @@ LINES = {
   "countries_waiting_for_th": [
    "Adding cardamom and ginger right now.",
    "happy"
+  ],
+  "countries_hanging_laundr": [
+   "All the sarees look like a bright rainbow!",
+   "love"
+  ],
+  "countries_testing_office": [
+   "Can I adjust the armrest height please?",
+   "calm"
+  ],
+  "countries_stretching_bef": [
+   "Time for some morning yoga and deep breathing.",
+   "calm"
+  ],
+  "countries_unwrapping_gum": [
+   "Spicy mint rush, absolutely refreshing!",
+   "shock"
   ]
  },
  "IT": {
@@ -4582,6 +4726,22 @@ LINES = {
   "wearing_new_shoes": [
    "Absolute perfection! Pure leather perfection!",
    "love"
+  ],
+  "countries_at_a_potluck": [
+   "Why did you put cheese on everything?",
+   "shock"
+  ],
+  "countries_testing_office": [
+   "This one spins around way too fast!",
+   "shock"
+  ],
+  "countries_fixing_a_leaky": [
+   "Just give it a gentle friendly tap here.",
+   "calm"
+  ],
+  "countries_unpacking_groc": [
+   "Fresh pasta goes right into the pantry cupboard!",
+   "happy"
   ]
  },
  "GB": {
@@ -5196,6 +5356,18 @@ LINES = {
   "wearing_new_shoes": [
    "Splendid, though they feel rather stiff initially.",
    "calm"
+  ],
+  "countries_hanging_laundr": [
+   "And just like that, the rain starts.",
+   "cry"
+  ],
+  "countries_choosing_paint": [
+   "Perhaps a nice subtle shade of tea green?",
+   "cool"
+  ],
+  "countries_at_the_vending": [
+   "Just hoping it drops the chocolate bar successfully.",
+   "calm"
   ]
  },
  "ES": {
@@ -5490,6 +5662,18 @@ LINES = {
   "wearing_new_shoes": [
    "Ouch, I think I got a blister already!",
    "cry"
+  ],
+  "countries_hanging_laundr": [
+   "The sun will dry these shirts in minutes!",
+   "happy"
+  ],
+  "countries_at_the_vending": [
+   "Always go for the classic sweet pastries.",
+   "happy"
+  ],
+  "countries_unwrapping_gum": [
+   "Sharing a piece with everyone nearby.",
+   "calm"
   ]
  },
  "NL": {
@@ -5747,6 +5931,18 @@ LINES = {
   ],
   "building_a_sandcastle": [
    "My sea wall will protect everything!",
+   "cool"
+  ],
+  "countries_hanging_laundr": [
+   "Careful, the strong wind might blow pegs away!",
+   "shock"
+  ],
+  "countries_at_the_salad_b": [
+   "Just a tiny portion for me today.",
+   "calm"
+  ],
+  "countries_fixing_a_leaky": [
+   "Always check the rubber washer for tiny cracks.",
    "cool"
   ]
  },
@@ -6078,6 +6274,30 @@ LINES = {
   "countries_checking_the_w": [
    "Enjoying the five minutes of summer sunlight.",
    "shiver"
+  ],
+  "countries_at_a_potluck": [
+   "I brought small pickled herring rolls!",
+   "calm"
+  ],
+  "countries_adjusting_blin": [
+   "Ah, perfect filtered light for reading now.",
+   "cool"
+  ],
+  "countries_testing_office": [
+   "Very minimalist and sleek looking, I approve.",
+   "happy"
+  ],
+  "countries_choosing_paint": [
+   "Let us paint everything in calm pastel beige.",
+   "calm"
+  ],
+  "countries_at_the_vending": [
+   "Salted licorice snacks would be amazing here.",
+   "cool"
+  ],
+  "countries_stretching_bef": [
+   "Good posture prevents any sore muscles later.",
+   "cool"
   ]
  },
  "NO": {
@@ -6276,6 +6496,14 @@ LINES = {
   "carving_a_pumpkin": [
    "The scoop fell into my hot cocoa!",
    "cry"
+  ],
+  "countries_adjusting_blin": [
+   "It is way too bright, close the blinds!",
+   "shiver"
+  ],
+  "countries_choosing_paint": [
+   "Deep fjord blue makes me feel at home.",
+   "happy"
   ]
  },
  "PL": {
@@ -6612,6 +6840,10 @@ LINES = {
   "countries_sorting_mail": [
    "Recycle the flyers immediately.",
    "calm"
+  ],
+  "countries_adjusting_blin": [
+   "Straighten those slats, they are slightly crooked!",
+   "angry"
   ]
  },
  "NG": {
@@ -6786,6 +7018,10 @@ LINES = {
   "teacher": [
    "Copying homework. Fast!",
    "shock"
+  ],
+  "countries_at_a_potluck": [
+   "My spicy jollof rice is ready to eat!",
+   "happy"
   ]
  },
  "ID": {
@@ -7078,6 +7314,14 @@ LINES = {
   "countries_checking_the_w": [
    "Sunshine status: absolutely glorious today.",
    "love"
+  ],
+  "countries_adjusting_blin": [
+   "Let all this bright Mediterranean sunshine inside!",
+   "happy"
+  ],
+  "countries_at_the_salad_b": [
+   "Add extra feta cheese and giant olives!",
+   "happy"
   ]
  },
  "CO": {
@@ -7746,6 +7990,18 @@ LINES = {
   "trying_chopsticks": [
    "Yay! I finally caught a single rice grain!",
    "happy"
+  ],
+  "countries_adjusting_blin": [
+   "Just a tiny tilt to block midday heat.",
+   "calm"
+  ],
+  "countries_unpacking_groc": [
+   "Fresh lemongrass and chillies smell wonderful.",
+   "happy"
+  ],
+  "countries_unwrapping_gum": [
+   "Sweet and cooling tropical burst!",
+   "happy"
   ]
  },
  "FR": {
@@ -8160,6 +8416,18 @@ LINES = {
   "trying_chopsticks": [
    "This requires supreme finger dexterity!",
    "shock"
+  ],
+  "countries_hanging_laundr": [
+   "My linen shirts look so chic blowing gently.",
+   "cool"
+  ],
+  "countries_at_the_salad_b": [
+   "A simple vinaigrette is all you need.",
+   "cool"
+  ],
+  "countries_unwrapping_gum": [
+   "A sophisticated minty freshness for the afternoon.",
+   "cool"
   ]
  },
  "AR": {
@@ -8218,6 +8486,10 @@ LINES = {
   "countries_dropping_ice_c": [
    "My dulce de leche scoop! Why me?!",
    "cry"
+  ],
+  "countries_blowing_out_ca": [
+   "Blow them all out in one single breath!",
+   "happy"
   ]
  },
  "KR": {
@@ -8666,6 +8938,10 @@ LINES = {
   "carving_a_pumpkin": [
    "Mind the seeds, we can roast them later!",
    "cool"
+  ],
+  "countries_unwrapping_gum": [
+   "Stuck to my jumper again, oh dear.",
+   "cry"
   ]
  },
  "BE": {
