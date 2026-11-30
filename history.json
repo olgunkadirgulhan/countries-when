@@ -5078,6 +5078,135 @@
       "scene": "city",
       "kurgu": "five",
       "seed": 980633
+    },
+    {
+      "id": "E3N5WtjKkh4",
+      "date": "2026-11-30 01:42",
+      "kind": "episode",
+      "title": "Countries When... Broken AC, Watering Lawn, Cooking & More 😂 Countryball Episode 21",
+      "privacy": "public",
+      "situation": "episode",
+      "countries": []
+    },
+    {
+      "id": "E3N5WtjKkh4",
+      "date": "2026-11-30 01:42",
+      "kind": "episode-part",
+      "situation": "heatwave",
+      "countries": [
+        "ES",
+        "US",
+        "TH",
+        "IN"
+      ]
+    },
+    {
+      "id": "E3N5WtjKkh4",
+      "date": "2026-11-30 01:42",
+      "kind": "episode-part",
+      "situation": "countries_watering_the_l",
+      "countries": [
+        "ES",
+        "DE",
+        "CA",
+        "GB"
+      ]
+    },
+    {
+      "id": "E3N5WtjKkh4",
+      "date": "2026-11-30 01:42",
+      "kind": "episode-part",
+      "situation": "cooking",
+      "countries": [
+        "TH",
+        "KR",
+        "US",
+        "VN"
+      ]
+    },
+    {
+      "id": "E3N5WtjKkh4",
+      "date": "2026-11-30 01:42",
+      "kind": "episode-part",
+      "situation": "bbq",
+      "countries": [
+        "TR",
+        "KR",
+        "CA",
+        "MX"
+      ]
+    },
+    {
+      "id": "E3N5WtjKkh4",
+      "date": "2026-11-30 01:42",
+      "kind": "episode-part",
+      "situation": "tea",
+      "countries": [
+        "GB",
+        "IT",
+        "DE",
+        "PL"
+      ]
+    },
+    {
+      "id": "E3N5WtjKkh4",
+      "date": "2026-11-30 01:42",
+      "kind": "episode-part",
+      "situation": "car_wash",
+      "countries": [
+        "ES",
+        "FI",
+        "GB",
+        "DE"
+      ]
+    },
+    {
+      "id": "E3N5WtjKkh4",
+      "date": "2026-11-30 01:42",
+      "kind": "episode-part",
+      "situation": "football",
+      "countries": [
+        "ID",
+        "PL",
+        "KR",
+        "US"
+      ]
+    },
+    {
+      "id": "E3N5WtjKkh4",
+      "date": "2026-11-30 01:42",
+      "kind": "episode-part",
+      "situation": "gym",
+      "countries": [
+        "FR",
+        "NL",
+        "IT",
+        "NG"
+      ]
+    },
+    {
+      "id": "E3N5WtjKkh4",
+      "date": "2026-11-30 01:42",
+      "kind": "episode-part",
+      "situation": "heat",
+      "countries": [
+        "JP",
+        "ES",
+        "PH",
+        "IT"
+      ]
+    },
+    {
+      "id": "E3N5WtjKkh4",
+      "date": "2026-11-30 01:42",
+      "kind": "episode-part",
+      "situation": "sale",
+      "countries": [
+        "DE",
+        "KR",
+        "SE",
+        "US"
+      ]
     }
   ]
 }
