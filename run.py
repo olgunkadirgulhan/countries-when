@@ -103,7 +103,8 @@ def metadata(plan, hist, rnd):
                       f'"{s["lines"][c][0]}"' for c in plan['countries'])
     desc = (f'{t}! Which one is YOUR country? Comment below 👇\n\n{lines}\n\n'
             'Friendly, funny country stereotypes. New Countries When... Shorts every day 🌍\n\n'            'Want to learn the language of your favorite country? Free, in your own language: https://getfenek.com (our site)\n'
-            'Android app: https://play.google.com/store/apps/details?id=app.fenek.learn&utm_source=youtube&utm_medium=countryball\n\n'
+            'Android app: https://play.google.com/store/apps/details?id=app.fenek.learn&utm_source=youtube&utm_medium=countryball\n'
+            'iPhone app: https://apps.apple.com/app/fenek-learn-languages/id6834101873?pt=youtube&ct=countryball\n\n'
             '#shorts #countryballs #countryball #memes #animation')
     tags = ['countryballs', 'countryball', 'countryballs animation', 'countryball memes', 'countries when', 'country stereotypes', 'funny countries', 'countryball animation',
             s['name'].lower(), 'animation', 'shorts'] + [n.lower() for n in names]
