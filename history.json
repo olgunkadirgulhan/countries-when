@@ -5242,6 +5242,23 @@
       "scene": "park",
       "kurgu": "classic",
       "seed": 160049
+    },
+    {
+      "id": "gps38CnF4gI",
+      "date": "2026-11-30 20:38",
+      "kind": "short",
+      "title": "Countryballs At A Garage Sale 💀",
+      "privacy": "public",
+      "situation": "countries_at_a_garage_sa",
+      "countries": [
+        "JP",
+        "MX",
+        "FI",
+        "NL"
+      ],
+      "scene": "office",
+      "kurgu": "classic",
+      "seed": 157452
     }
   ]
 }
