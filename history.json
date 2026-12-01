@@ -5259,6 +5259,24 @@
       "scene": "office",
       "kurgu": "classic",
       "seed": 157452
+    },
+    {
+      "id": "shFJApqXqFQ",
+      "date": "2026-12-01 16:38",
+      "kind": "short",
+      "title": "Countries Doing Spring Cleaning (Best Answer?) 👑 #countryballs",
+      "privacy": "public",
+      "situation": "spring_cleaning",
+      "countries": [
+        "FI",
+        "IT",
+        "US",
+        "ES"
+      ],
+      "scene": "market",
+      "kurgu": "crown",
+      "seed": 293171,
+      "winner": 3
     }
   ]
 }
