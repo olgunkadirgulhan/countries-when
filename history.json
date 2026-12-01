@@ -5294,6 +5294,23 @@
       "scene": "night",
       "kurgu": "classic",
       "seed": 454186
+    },
+    {
+      "id": "2eizaC0Ktqk",
+      "date": "2026-12-01 20:38",
+      "kind": "short",
+      "title": "Countryballs At A Talent Show 💀",
+      "privacy": "public",
+      "situation": "talent_show",
+      "countries": [
+        "ES",
+        "DE",
+        "BR",
+        "JP"
+      ],
+      "scene": "park",
+      "kurgu": "classic",
+      "seed": 291611
     }
   ]
 }
