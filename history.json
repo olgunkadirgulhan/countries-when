@@ -5277,6 +5277,23 @@
       "kurgu": "crown",
       "seed": 293171,
       "winner": 3
+    },
+    {
+      "id": "bnRVoBpxm5o",
+      "date": "2026-12-01 18:38",
+      "kind": "short",
+      "title": "Countryballs: Countries Untangling Their Wired Headphones 😂 #countryballs",
+      "privacy": "public",
+      "situation": "untangling_headphones",
+      "countries": [
+        "JP",
+        "BR",
+        "GB",
+        "DE"
+      ],
+      "scene": "night",
+      "kurgu": "classic",
+      "seed": 454186
     }
   ]
 }
