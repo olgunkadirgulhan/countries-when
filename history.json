@@ -5476,6 +5476,24 @@
       "kurgu": "crown",
       "seed": 343237,
       "winner": 0
+    },
+    {
+      "id": "jHGKpGRV8Lo",
+      "date": "2026-12-02 20:38",
+      "kind": "short",
+      "title": "POV: 5 Countries Trying To Use Chopsticks 🌍 #countryballs",
+      "privacy": "public",
+      "situation": "trying_chopsticks",
+      "countries": [
+        "FR",
+        "TH",
+        "VN",
+        "DE",
+        "JP"
+      ],
+      "scene": "kitchen",
+      "kurgu": "five",
+      "seed": 526690
     }
   ]
 }
