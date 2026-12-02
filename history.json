@@ -5440,6 +5440,24 @@
         "US",
         "MX"
       ]
+    },
+    {
+      "id": "LR-75zxBYcM",
+      "date": "2026-12-02 16:38",
+      "kind": "short",
+      "title": "Which Country Did It Best? Hearing A Sound At Night 🏆 #countryballs",
+      "privacy": "public",
+      "situation": "strange_sound_at_night",
+      "countries": [
+        "JP",
+        "DE",
+        "MX",
+        "CA"
+      ],
+      "scene": "night",
+      "kurgu": "crown",
+      "seed": 827487,
+      "winner": 1
     }
   ]
 }
