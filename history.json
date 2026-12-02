@@ -5458,6 +5458,24 @@
       "kurgu": "crown",
       "seed": 827487,
       "winner": 1
+    },
+    {
+      "id": "k-TczYTjDYc",
+      "date": "2026-12-02 18:39",
+      "kind": "short",
+      "title": "Countryballs Missing The Train: Who Wins? 👑",
+      "privacy": "public",
+      "situation": "missing_train",
+      "countries": [
+        "CA",
+        "IT",
+        "ES",
+        "FR"
+      ],
+      "scene": "office",
+      "kurgu": "crown",
+      "seed": 343237,
+      "winner": 0
     }
   ]
 }
