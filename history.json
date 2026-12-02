@@ -5311,6 +5311,135 @@
       "scene": "park",
       "kurgu": "classic",
       "seed": 291611
+    },
+    {
+      "id": "6gMgNPpp7_g",
+      "date": "2026-12-02 15:52",
+      "kind": "episode",
+      "title": "Countries When... Fireworks, Surfing Lesson, Autumn Begins & More 😂 Countryball Episode 22",
+      "privacy": "public",
+      "situation": "episode",
+      "countries": []
+    },
+    {
+      "id": "6gMgNPpp7_g",
+      "date": "2026-12-02 15:52",
+      "kind": "episode-part",
+      "situation": "watching_fireworks",
+      "countries": [
+        "JP",
+        "CA",
+        "FR",
+        "GB"
+      ]
+    },
+    {
+      "id": "6gMgNPpp7_g",
+      "date": "2026-12-02 15:52",
+      "kind": "episode-part",
+      "situation": "trying_surfing",
+      "countries": [
+        "MX",
+        "FI",
+        "JP",
+        "CA"
+      ]
+    },
+    {
+      "id": "6gMgNPpp7_g",
+      "date": "2026-12-02 15:52",
+      "kind": "episode-part",
+      "situation": "when_autumn_begins",
+      "countries": [
+        "FR",
+        "US",
+        "SE",
+        "JP"
+      ]
+    },
+    {
+      "id": "6gMgNPpp7_g",
+      "date": "2026-12-02 15:52",
+      "kind": "episode-part",
+      "situation": "wedding",
+      "countries": [
+        "JP",
+        "TH",
+        "ES",
+        "NG"
+      ]
+    },
+    {
+      "id": "6gMgNPpp7_g",
+      "date": "2026-12-02 15:52",
+      "kind": "episode-part",
+      "situation": "countries_chopping_an_on",
+      "countries": [
+        "DE",
+        "GR",
+        "TH",
+        "FR"
+      ]
+    },
+    {
+      "id": "6gMgNPpp7_g",
+      "date": "2026-12-02 15:52",
+      "kind": "episode-part",
+      "situation": "learning_to_ice_skate",
+      "countries": [
+        "FI",
+        "NO",
+        "CA",
+        "NL"
+      ]
+    },
+    {
+      "id": "6gMgNPpp7_g",
+      "date": "2026-12-02 15:52",
+      "kind": "episode-part",
+      "situation": "very_windy",
+      "countries": [
+        "NL",
+        "IT",
+        "MX",
+        "CA"
+      ]
+    },
+    {
+      "id": "6gMgNPpp7_g",
+      "date": "2026-12-02 15:52",
+      "kind": "episode-part",
+      "situation": "teacher",
+      "countries": [
+        "KR",
+        "PH",
+        "FR",
+        "IN"
+      ]
+    },
+    {
+      "id": "6gMgNPpp7_g",
+      "date": "2026-12-02 15:52",
+      "kind": "episode-part",
+      "situation": "bbq",
+      "countries": [
+        "PH",
+        "GB",
+        "TR",
+        "NG"
+      ]
+    },
+    {
+      "id": "6gMgNPpp7_g",
+      "date": "2026-12-02 15:52",
+      "kind": "episode-part",
+      "situation": "snacks",
+      "countries": [
+        "VN",
+        "FI",
+        "US",
+        "MX"
+      ]
     }
   ]
 }
