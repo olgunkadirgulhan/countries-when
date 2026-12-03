@@ -5494,6 +5494,23 @@
       "scene": "kitchen",
       "kurgu": "five",
       "seed": 526690
+    },
+    {
+      "id": "9-YxtAgjgyo",
+      "date": "2026-12-03 16:38",
+      "kind": "short",
+      "title": "Countries Going Camping 🌍 #countryballs",
+      "privacy": "public",
+      "situation": "camping",
+      "countries": [
+        "IN",
+        "DE",
+        "NO",
+        "NL"
+      ],
+      "scene": "park",
+      "kurgu": "classic",
+      "seed": 626105
     }
   ]
 }
