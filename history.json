@@ -5693,6 +5693,24 @@
       "kurgu": "crown",
       "seed": 53854,
       "winner": 2
+    },
+    {
+      "id": "M0h4aHuL3fA",
+      "date": "2026-12-04 18:39",
+      "kind": "short",
+      "title": "POV: 5 Countries Brushing Their Teeth 🌍 #countryballs",
+      "privacy": "public",
+      "situation": "countries_brushing_their",
+      "countries": [
+        "GB",
+        "FR",
+        "JP",
+        "DE",
+        "BR"
+      ],
+      "scene": "kitchen",
+      "kurgu": "five",
+      "seed": 68446
     }
   ]
 }
