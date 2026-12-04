@@ -5063,5 +5063,413 @@
     "cry"
    ]
   }
+ },
+ "ferris_wheel": {
+  "title": "COUNTRIES ON A FERRIS WHEEL",
+  "scene": "party",
+  "name": "Ferris Wheel",
+  "lines": {
+   "US": [
+    "We are at the top of the world, baby!",
+    "happy"
+   ],
+   "FR": [
+    "Ah, Paris looks so romantic from up here!",
+    "love"
+   ],
+   "IT": [
+    "Mama mia, do not swing the cart around!",
+    "shock"
+   ],
+   "GB": [
+    "It is a bit breezy up here, isn't it?",
+    "cool"
+   ],
+   "BR": [
+    "Wave to everyone down on the ground, woohoo!",
+    "happy"
+   ],
+   "MX": [
+    "I can see the churro stand from here!",
+    "love"
+   ]
+  }
+ },
+ "laundromat": {
+  "title": "COUNTRIES AT THE LAUNDROMAT",
+  "scene": "city",
+  "name": "Laundromat",
+  "lines": {
+   "DE": [
+    "The spin cycle must run precisely six minutes.",
+    "cool"
+   ],
+   "IT": [
+    "Who put a red sock in my white laundry?!",
+    "angry"
+   ],
+   "CA": [
+    "Sorry, is this machine available right now?",
+    "calm"
+   ],
+   "KR": [
+    "My favorite sweater shrank to doll size!",
+    "cry"
+   ],
+   "FR": [
+    "Only hand wash for delicate silk shirts, naturally.",
+    "cool"
+   ],
+   "TR": [
+    "Watching the detergent foam turn is so relaxing.",
+    "sleepy"
+   ],
+   "US": [
+    "Where did my other sock disappear to?!",
+    "shock"
+   ]
+  }
+ },
+ "making_spaghetti": {
+  "title": "COUNTRIES MAKING SPAGHETTI",
+  "scene": "kitchen",
+  "name": "Spaghetti Time",
+  "lines": {
+   "IT": [
+    "Never ever break the dry pasta in half!",
+    "angry"
+   ],
+   "US": [
+    "I put extra cheese on top of everything!",
+    "happy"
+   ],
+   "MX": [
+    "Needs a handful of jalapeños to taste right!",
+    "cool"
+   ],
+   "GB": [
+    "Should we serve this with some toasted garlic bread?",
+    "happy"
+   ],
+   "FR": [
+    "A small pinch of fresh oregano completes the dish.",
+    "love"
+   ],
+   "JP": [
+    "Slurping noodles makes them taste much better, right?",
+    "happy"
+   ],
+   "ES": [
+    "Save some pasta water for the delicious sauce!",
+    "cool"
+   ]
+  }
+ },
+ "trying_to_whistle": {
+  "title": "COUNTRIES TRYING TO WHISTLE",
+  "scene": "living",
+  "name": "Whistling",
+  "lines": {
+   "NL": [
+    "Just pucker your lips and blow out gently!",
+    "happy"
+   ],
+   "FI": [
+    "Nothing came out except a tiny puff of air.",
+    "calm"
+   ],
+   "BR": [
+    "Listen to this cheerful samba rhythm I made!",
+    "happy"
+   ],
+   "PL": [
+    "Why is only squeaky wind noise coming out?!",
+    "shock"
+   ],
+   "IN": [
+    "Practice makes perfect, try blowing softly once again!",
+    "cool"
+   ],
+   "GR": [
+    "My mouth is way too dry for whistling today.",
+    "cry"
+   ],
+   "CA": [
+    "Hey, I think I actually produced a little note!",
+    "happy"
+   ]
+  }
+ },
+ "garden_center": {
+  "title": "COUNTRIES AT THE GARDEN CENTER",
+  "scene": "park",
+  "name": "Garden Center",
+  "lines": {
+   "NL": [
+    "Look at all these vibrant, beautiful colorful tulips!",
+    "love"
+   ],
+   "DE": [
+    "Check the soil pH levels before planting these flowers.",
+    "calm"
+   ],
+   "GB": [
+    "A delicate rose garden would look so splendid here.",
+    "love"
+   ],
+   "US": [
+    "I am getting the biggest lawnmower in stock!",
+    "cool"
+   ],
+   "IE": [
+    "Make sure to get plenty of rich green shamrocks!",
+    "happy"
+   ],
+   "JP": [
+    "Bonsai trees require quiet patience and constant care.",
+    "calm"
+   ],
+   "MX": [
+    "This cute little cactus needs very little water!",
+    "love"
+   ]
+  }
+ },
+ "old_photos": {
+  "title": "COUNTRIES LOOKING AT OLD PHOTOS",
+  "scene": "living",
+  "name": "Old Photos",
+  "lines": {
+   "GB": [
+    "Oh dear, look at my ridiculous haircut back then!",
+    "shock"
+   ],
+   "FR": [
+    "Ah, classic vintage fashion never truly goes out style.",
+    "love"
+   ],
+   "US": [
+    "Check out my nineties neon windbreaker jacket!",
+    "cool"
+   ],
+   "IT": [
+    "We all looked so young and full of energy!",
+    "happy"
+   ],
+   "KR": [
+    "Please tell me someone hid those silly baby pictures!",
+    "cry"
+   ],
+   "DE": [
+    "The photo album is sorted neatly by year.",
+    "calm"
+   ],
+   "BR": [
+    "That beach party photo brings back great memories!",
+    "happy"
+   ]
+  }
+ },
+ "catch_a_fly": {
+  "title": "COUNTRIES TRYING TO CATCH A FLY",
+  "scene": "kitchen",
+  "name": "Catching a Fly",
+  "lines": {
+   "JP": [
+    "Wait patiently until it lands on the bamboo mat.",
+    "calm"
+   ],
+   "US": [
+    "Get the giant electric fly swatter right now!",
+    "cool"
+   ],
+   "FR": [
+    "It is buzzing near my fresh croissant, shoo!",
+    "angry"
+   ],
+   "DE": [
+    "Open the window at forty-five degrees to vent it.",
+    "calm"
+   ],
+   "IT": [
+    "It landed right on top of my handmade pizza!",
+    "shock"
+   ],
+   "CA": [
+    "Go outside little guy, back into nature!",
+    "happy"
+   ],
+   "MX": [
+    "Missed it again! It flies way too fast!",
+    "cry"
+   ]
+  }
+ },
+ "too_humid": {
+  "title": "COUNTRIES WHEN IT IS TOO HUMID",
+  "scene": "sun",
+  "name": "High Humidity",
+  "lines": {
+   "VN": [
+    "Normal tropical summer weather for us, totally fine!",
+    "cool"
+   ],
+   "GB": [
+    "My hair is frizzing up like a dandelion!",
+    "shock"
+   ],
+   "SE": [
+    "I am melting into a puddle right where I stand.",
+    "shiver"
+   ],
+   "BR": [
+    "Time for an ice cold coconut water break!",
+    "happy"
+   ],
+   "ID": [
+    "Just turn on all three ceiling fans at maximum speed!",
+    "happy"
+   ],
+   "NL": [
+    "My shirt is sticking to my back already!",
+    "cry"
+   ],
+   "TH": [
+    "Drink lots of fresh iced tea and stay hydrated!",
+    "cool"
+   ]
+  }
+ },
+ "blowing_up_a_balloon": {
+  "title": "COUNTRIES BLOWING UP A BALLOON",
+  "scene": "party",
+  "name": "Blowing Balloon",
+  "lines": {
+   "MX": [
+    "Make it giant and yellow for the party tonight!",
+    "happy"
+   ],
+   "GB": [
+    "Do not blow too hard or it will pop!",
+    "shock"
+   ],
+   "US": [
+    "Look how big this one is getting, epic!",
+    "cool"
+   ],
+   "JP": [
+    "Carefully tie a double knot at the end.",
+    "calm"
+   ],
+   "BR": [
+    "I blew so much my cheeks hurt now!",
+    "cry"
+   ],
+   "FR": [
+    "A metallic gold balloon looks much more elegant.",
+    "love"
+   ],
+   "CA": [
+    "Whoops, it flew across the room squeaking loudly!",
+    "happy"
+   ]
+  }
+ },
+ "dropping_a_spoon": {
+  "title": "COUNTRIES DROPPING A SPOON",
+  "scene": "kitchen",
+  "name": "Dropping a Spoon",
+  "lines": {
+   "JP": [
+    "Sumimasen! I will wash it right away.",
+    "shock"
+   ],
+   "IT": [
+    "That loud clang scared the whole dining room!",
+    "shock"
+   ],
+   "GB": [
+    "How terribly clumsy of me, so sorry everyone!",
+    "cry"
+   ],
+   "US": [
+    "Five second rule! Still good to use!",
+    "cool"
+   ],
+   "TR": [
+    "No worries, let us pour a fresh hot tea!",
+    "happy"
+   ]
+  }
+ },
+ "hearing_an_echo": {
+  "title": "COUNTRIES HEARING AN ECHO",
+  "scene": "park",
+  "name": "Hearing an Echo",
+  "lines": {
+   "CH": [
+    "Yodelay-hee-hoo! The mountain echoes back so clearly!",
+    "happy"
+   ],
+   "AT": [
+    "Hellooo! Wow, it sounds like someone is answering!",
+    "happy"
+   ],
+   "GB": [
+    "Is someone mocking everything I say out loud?",
+    "shock"
+   ],
+   "US": [
+    "ECHO! That was super loud and awesome!",
+    "cool"
+   ],
+   "FI": [
+    "The forest is echoing my quiet whisper.",
+    "calm"
+   ],
+   "NO": [
+    "Shouting across the fjord is our national pastime!",
+    "happy"
+   ],
+   "GR": [
+    "Echo was a famous mythological nymph, you know!",
+    "cool"
+   ],
+   "PE": [
+    "The sound bounces so far across the valley!",
+    "love"
+   ]
+  }
+ },
+ "taco_stand": {
+  "title": "COUNTRIES AT A TACO STAND",
+  "scene": "market",
+  "name": "Taco Stand",
+  "lines": {
+   "US": [
+    "I will take ten tacos with extra guacamole!",
+    "cool"
+   ],
+   "KR": [
+    "Bulgogi tacos are the ultimate fusion food combination!",
+    "love"
+   ],
+   "IN": [
+    "Make mine super spicy with lots of fresh cilantro!",
+    "happy"
+   ],
+   "CA": [
+    "These fresh corn tortillas are so delicious, eh?",
+    "love"
+   ],
+   "FR": [
+    "Simple street food, yet surprisingly full of flavor!",
+    "cool"
+   ],
+   "GB": [
+    "Mild salsa only for me please, thank you!",
+    "shiver"
+   ]
+  }
  }
 }

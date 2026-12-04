@@ -450,6 +450,26 @@ LINES = {
   "countries_unpacking_groc": [
    "Maple syrup safely stored in the top shelf.",
    "calm"
+  ],
+  "laundromat": [
+   "Sorry, is this machine available right now?",
+   "calm"
+  ],
+  "trying_to_whistle": [
+   "Hey, I think I actually produced a little note!",
+   "happy"
+  ],
+  "catch_a_fly": [
+   "Go outside little guy, back into nature!",
+   "happy"
+  ],
+  "blowing_up_a_balloon": [
+   "Whoops, it flew across the room squeaking loudly!",
+   "happy"
+  ],
+  "taco_stand": [
+   "These fresh corn tortillas are so delicious, eh?",
+   "love"
   ]
  },
  "BR": {
@@ -1012,6 +1032,26 @@ LINES = {
   "countries_stretching_bef": [
    "Dance a little samba to get the rhythm going!",
    "love"
+  ],
+  "ferris_wheel": [
+   "Wave to everyone down on the ground, woohoo!",
+   "happy"
+  ],
+  "trying_to_whistle": [
+   "Listen to this cheerful samba rhythm I made!",
+   "happy"
+  ],
+  "old_photos": [
+   "That beach party photo brings back great memories!",
+   "happy"
+  ],
+  "too_humid": [
+   "Time for an ice cold coconut water break!",
+   "happy"
+  ],
+  "blowing_up_a_balloon": [
+   "I blew so much my cheeks hurt now!",
+   "cry"
   ]
  },
  "US": {
@@ -1794,6 +1834,46 @@ LINES = {
   "countries_unwrapping_gum": [
    "Blowing the biggest bubble in the park!",
    "happy"
+  ],
+  "ferris_wheel": [
+   "We are at the top of the world, baby!",
+   "happy"
+  ],
+  "laundromat": [
+   "Where did my other sock disappear to?!",
+   "shock"
+  ],
+  "making_spaghetti": [
+   "I put extra cheese on top of everything!",
+   "happy"
+  ],
+  "garden_center": [
+   "I am getting the biggest lawnmower in stock!",
+   "cool"
+  ],
+  "old_photos": [
+   "Check out my nineties neon windbreaker jacket!",
+   "cool"
+  ],
+  "catch_a_fly": [
+   "Get the giant electric fly swatter right now!",
+   "cool"
+  ],
+  "blowing_up_a_balloon": [
+   "Look how big this one is getting, epic!",
+   "cool"
+  ],
+  "dropping_a_spoon": [
+   "Five second rule! Still good to use!",
+   "cool"
+  ],
+  "hearing_an_echo": [
+   "ECHO! That was super loud and awesome!",
+   "cool"
+  ],
+  "taco_stand": [
+   "I will take ten tacos with extra guacamole!",
+   "cool"
   ]
  },
  "TR": {
@@ -2103,6 +2183,14 @@ LINES = {
   ],
   "countries_unwrapping_gum": [
    "Delicious long-lasting fruit flavor every single time.",
+   "happy"
+  ],
+  "laundromat": [
+   "Watching the detergent foam turn is so relaxing.",
+   "sleepy"
+  ],
+  "dropping_a_spoon": [
+   "No worries, let us pour a fresh hot tea!",
    "happy"
   ]
  },
@@ -2778,6 +2866,26 @@ LINES = {
   "countries_stretching_bef": [
    "Radio calisthenics keep everyone moving in sync.",
    "happy"
+  ],
+  "making_spaghetti": [
+   "Slurping noodles makes them taste much better, right?",
+   "happy"
+  ],
+  "garden_center": [
+   "Bonsai trees require quiet patience and constant care.",
+   "calm"
+  ],
+  "catch_a_fly": [
+   "Wait patiently until it lands on the bamboo mat.",
+   "calm"
+  ],
+  "blowing_up_a_balloon": [
+   "Carefully tie a double knot at the end.",
+   "calm"
+  ],
+  "dropping_a_spoon": [
+   "Sumimasen! I will wash it right away.",
+   "shock"
   ]
  },
  "MX": {
@@ -3227,6 +3335,26 @@ LINES = {
   ],
   "countries_choosing_paint": [
    "No way, we need bright sunny yellow walls!",
+   "happy"
+  ],
+  "ferris_wheel": [
+   "I can see the churro stand from here!",
+   "love"
+  ],
+  "making_spaghetti": [
+   "Needs a handful of jalapeños to taste right!",
+   "cool"
+  ],
+  "garden_center": [
+   "This cute little cactus needs very little water!",
+   "love"
+  ],
+  "catch_a_fly": [
+   "Missed it again! It flies way too fast!",
+   "cry"
+  ],
+  "blowing_up_a_balloon": [
+   "Make it giant and yellow for the party tonight!",
    "happy"
   ]
  },
@@ -3826,6 +3954,22 @@ LINES = {
   "countries_unpacking_groc": [
    "Sort the glass bottles for recycling right away.",
    "angry"
+  ],
+  "laundromat": [
+   "The spin cycle must run precisely six minutes.",
+   "cool"
+  ],
+  "garden_center": [
+   "Check the soil pH levels before planting these flowers.",
+   "calm"
+  ],
+  "old_photos": [
+   "The photo album is sorted neatly by year.",
+   "calm"
+  ],
+  "catch_a_fly": [
+   "Open the window at forty-five degrees to vent it.",
+   "calm"
   ]
  },
  "IN": {
@@ -4168,6 +4312,14 @@ LINES = {
   "countries_unwrapping_gum": [
    "Spicy mint rush, absolutely refreshing!",
    "shock"
+  ],
+  "trying_to_whistle": [
+   "Practice makes perfect, try blowing softly once again!",
+   "cool"
+  ],
+  "taco_stand": [
+   "Make mine super spicy with lots of fresh cilantro!",
+   "happy"
   ]
  },
  "IT": {
@@ -4742,6 +4894,30 @@ LINES = {
   "countries_unpacking_groc": [
    "Fresh pasta goes right into the pantry cupboard!",
    "happy"
+  ],
+  "ferris_wheel": [
+   "Mama mia, do not swing the cart around!",
+   "shock"
+  ],
+  "laundromat": [
+   "Who put a red sock in my white laundry?!",
+   "angry"
+  ],
+  "making_spaghetti": [
+   "Never ever break the dry pasta in half!",
+   "angry"
+  ],
+  "old_photos": [
+   "We all looked so young and full of energy!",
+   "happy"
+  ],
+  "catch_a_fly": [
+   "It landed right on top of my handmade pizza!",
+   "shock"
+  ],
+  "dropping_a_spoon": [
+   "That loud clang scared the whole dining room!",
+   "shock"
   ]
  },
  "GB": {
@@ -5368,6 +5544,42 @@ LINES = {
   "countries_at_the_vending": [
    "Just hoping it drops the chocolate bar successfully.",
    "calm"
+  ],
+  "ferris_wheel": [
+   "It is a bit breezy up here, isn't it?",
+   "cool"
+  ],
+  "making_spaghetti": [
+   "Should we serve this with some toasted garlic bread?",
+   "happy"
+  ],
+  "garden_center": [
+   "A delicate rose garden would look so splendid here.",
+   "love"
+  ],
+  "old_photos": [
+   "Oh dear, look at my ridiculous haircut back then!",
+   "shock"
+  ],
+  "too_humid": [
+   "My hair is frizzing up like a dandelion!",
+   "shock"
+  ],
+  "blowing_up_a_balloon": [
+   "Do not blow too hard or it will pop!",
+   "shock"
+  ],
+  "dropping_a_spoon": [
+   "How terribly clumsy of me, so sorry everyone!",
+   "cry"
+  ],
+  "hearing_an_echo": [
+   "Is someone mocking everything I say out loud?",
+   "shock"
+  ],
+  "taco_stand": [
+   "Mild salsa only for me please, thank you!",
+   "shiver"
   ]
  },
  "ES": {
@@ -5674,6 +5886,10 @@ LINES = {
   "countries_unwrapping_gum": [
    "Sharing a piece with everyone nearby.",
    "calm"
+  ],
+  "making_spaghetti": [
+   "Save some pasta water for the delicious sauce!",
+   "cool"
   ]
  },
  "NL": {
@@ -5944,6 +6160,18 @@ LINES = {
   "countries_fixing_a_leaky": [
    "Always check the rubber washer for tiny cracks.",
    "cool"
+  ],
+  "trying_to_whistle": [
+   "Just pucker your lips and blow out gently!",
+   "happy"
+  ],
+  "garden_center": [
+   "Look at all these vibrant, beautiful colorful tulips!",
+   "love"
+  ],
+  "too_humid": [
+   "My shirt is sticking to my back already!",
+   "cry"
   ]
  },
  "SE": {
@@ -6298,6 +6526,10 @@ LINES = {
   "countries_stretching_bef": [
    "Good posture prevents any sore muscles later.",
    "cool"
+  ],
+  "too_humid": [
+   "I am melting into a puddle right where I stand.",
+   "shiver"
   ]
  },
  "NO": {
@@ -6504,6 +6736,10 @@ LINES = {
   "countries_choosing_paint": [
    "Deep fjord blue makes me feel at home.",
    "happy"
+  ],
+  "hearing_an_echo": [
+   "Shouting across the fjord is our national pastime!",
+   "happy"
   ]
  },
  "PL": {
@@ -6661,6 +6897,10 @@ LINES = {
   ],
   "countries_chopping_an_on": [
    "This onion is very strong today!",
+   "shock"
+  ],
+  "trying_to_whistle": [
+   "Why is only squeaky wind noise coming out?!",
    "shock"
   ]
  },
@@ -6844,6 +7084,10 @@ LINES = {
   "countries_adjusting_blin": [
    "Straighten those slats, they are slightly crooked!",
    "angry"
+  ],
+  "hearing_an_echo": [
+   "Yodelay-hee-hoo! The mountain echoes back so clearly!",
+   "happy"
   ]
  },
  "NG": {
@@ -7140,6 +7384,10 @@ LINES = {
   "zoo": [
    "Komodo dragon. Ours!",
    "cool"
+  ],
+  "too_humid": [
+   "Just turn on all three ceiling fans at maximum speed!",
+   "happy"
   ]
  },
  "GR": {
@@ -7322,6 +7570,14 @@ LINES = {
   "countries_at_the_salad_b": [
    "Add extra feta cheese and giant olives!",
    "happy"
+  ],
+  "trying_to_whistle": [
+   "My mouth is way too dry for whistling today.",
+   "cry"
+  ],
+  "hearing_an_echo": [
+   "Echo was a famous mythological nymph, you know!",
+   "cool"
   ]
  },
  "CO": {
@@ -7808,6 +8064,10 @@ LINES = {
   "trying_chopsticks": [
    "Practice makes perfect, keep trying!",
    "happy"
+  ],
+  "too_humid": [
+   "Normal tropical summer weather for us, totally fine!",
+   "cool"
   ]
  },
  "TH": {
@@ -8002,6 +8262,10 @@ LINES = {
   "countries_unwrapping_gum": [
    "Sweet and cooling tropical burst!",
    "happy"
+  ],
+  "too_humid": [
+   "Drink lots of fresh iced tea and stay hydrated!",
+   "cool"
   ]
  },
  "FR": {
@@ -8427,6 +8691,34 @@ LINES = {
   ],
   "countries_unwrapping_gum": [
    "A sophisticated minty freshness for the afternoon.",
+   "cool"
+  ],
+  "ferris_wheel": [
+   "Ah, Paris looks so romantic from up here!",
+   "love"
+  ],
+  "laundromat": [
+   "Only hand wash for delicate silk shirts, naturally.",
+   "cool"
+  ],
+  "making_spaghetti": [
+   "A small pinch of fresh oregano completes the dish.",
+   "love"
+  ],
+  "old_photos": [
+   "Ah, classic vintage fashion never truly goes out style.",
+   "love"
+  ],
+  "catch_a_fly": [
+   "It is buzzing near my fresh croissant, shoo!",
+   "angry"
+  ],
+  "blowing_up_a_balloon": [
+   "A metallic gold balloon looks much more elegant.",
+   "love"
+  ],
+  "taco_stand": [
+   "Simple street food, yet surprisingly full of flavor!",
    "cool"
   ]
  },
@@ -8868,6 +9160,18 @@ LINES = {
   "trying_chopsticks": [
    "Metal chopsticks give you maximum control!",
    "cool"
+  ],
+  "laundromat": [
+   "My favorite sweater shrank to doll size!",
+   "cry"
+  ],
+  "old_photos": [
+   "Please tell me someone hid those silly baby pictures!",
+   "cry"
+  ],
+  "taco_stand": [
+   "Bulgogi tacos are the ultimate fusion food combination!",
+   "love"
   ]
  },
  "IE": {
@@ -8942,6 +9246,10 @@ LINES = {
   "countries_unwrapping_gum": [
    "Stuck to my jumper again, oh dear.",
    "cry"
+  ],
+  "garden_center": [
+   "Make sure to get plenty of rich green shamrocks!",
+   "happy"
   ]
  },
  "BE": {
@@ -9010,6 +9318,10 @@ LINES = {
   "going_stargazing": [
    "Our ancient ancestors mapped every single one.",
    "calm"
+  ],
+  "hearing_an_echo": [
+   "The sound bounces so far across the valley!",
+   "love"
   ]
  },
  "DK": {
@@ -9226,6 +9538,14 @@ LINES = {
   "wearing_new_shoes": [
    "Why must shoes be so brightly colored?",
    "angry"
+  ],
+  "trying_to_whistle": [
+   "Nothing came out except a tiny puff of air.",
+   "calm"
+  ],
+  "hearing_an_echo": [
+   "The forest is echoing my quiet whisper.",
+   "calm"
   ]
  },
  "AT": {
@@ -9267,6 +9587,10 @@ LINES = {
   ],
   "hot_chocolate": [
    "This is the ultimate winter comfort drink.",
+   "happy"
+  ],
+  "hearing_an_echo": [
+   "Hellooo! Wow, it sounds like someone is answering!",
    "happy"
   ]
  },
