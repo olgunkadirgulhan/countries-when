@@ -5675,6 +5675,24 @@
         "IE",
         "DE"
       ]
+    },
+    {
+      "id": "1GIdR4e1qRs",
+      "date": "2026-12-04 16:39",
+      "kind": "short",
+      "title": "Countries Watching A Tennis Match (Best Answer?) 👑 #countryballs",
+      "privacy": "public",
+      "situation": "watching_tennis_match",
+      "countries": [
+        "FR",
+        "BR",
+        "GB",
+        "ES"
+      ],
+      "scene": "stadium",
+      "kurgu": "crown",
+      "seed": 53854,
+      "winner": 2
     }
   ]
 }
