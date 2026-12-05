@@ -5729,6 +5729,23 @@
       "kurgu": "crown",
       "seed": 564307,
       "winner": 2
+    },
+    {
+      "id": "7ky_PGCLHh4",
+      "date": "2026-12-05 16:38",
+      "kind": "short",
+      "title": "Countries Finding A Four Leaf Clover (Which One Are You?) #countryballs",
+      "privacy": "public",
+      "situation": "four_leaf_clover",
+      "countries": [
+        "DE",
+        "IE",
+        "FR",
+        "GB"
+      ],
+      "scene": "airport",
+      "kurgu": "classic",
+      "seed": 550568
     }
   ]
 }
