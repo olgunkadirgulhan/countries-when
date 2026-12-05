@@ -5764,6 +5764,24 @@
       "kurgu": "crown",
       "seed": 592823,
       "winner": 2
+    },
+    {
+      "id": "8PqVEInVCew",
+      "date": "2026-12-05 20:38",
+      "kind": "short",
+      "title": "Countries Finding A Ten Dollar Bill: 5 Countries React 🌍 #countryballs",
+      "privacy": "public",
+      "situation": "finding_money",
+      "countries": [
+        "CA",
+        "JP",
+        "GB",
+        "BR",
+        "IT"
+      ],
+      "scene": "city",
+      "kurgu": "five",
+      "seed": 254670
     }
   ]
 }
