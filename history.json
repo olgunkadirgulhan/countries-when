@@ -5800,6 +5800,23 @@
       "kurgu": "crown",
       "seed": 833892,
       "winner": 2
+    },
+    {
+      "id": "8Ul4XF3hKj8",
+      "date": "2026-12-06 18:38",
+      "kind": "short",
+      "title": "Countryballs: Countries At The Ice Cream Shop 😂 #countryballs",
+      "privacy": "public",
+      "situation": "countries_at_the_ice_cre",
+      "countries": [
+        "MX",
+        "IT",
+        "TH",
+        "GB"
+      ],
+      "scene": "sun",
+      "kurgu": "classic",
+      "seed": 496866
     }
   ]
 }
