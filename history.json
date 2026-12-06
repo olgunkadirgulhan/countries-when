@@ -5817,6 +5817,24 @@
       "scene": "sun",
       "kurgu": "classic",
       "seed": 496866
+    },
+    {
+      "id": "vRPwUwr5E1w",
+      "date": "2026-12-06 20:38",
+      "kind": "short",
+      "title": "Countryballs When The Soup Is Too Hot: Who Wins? 👑",
+      "privacy": "public",
+      "situation": "soup_is_too_hot",
+      "countries": [
+        "MX",
+        "VN",
+        "IT",
+        "DE"
+      ],
+      "scene": "market",
+      "kurgu": "crown",
+      "seed": 212852,
+      "winner": 3
     }
   ]
 }
