@@ -5782,6 +5782,24 @@
       "scene": "city",
       "kurgu": "five",
       "seed": 254670
+    },
+    {
+      "id": "zk6XbesiXGo",
+      "date": "2026-12-06 16:38",
+      "kind": "short",
+      "title": "Countries Receiving An Online Delivery (Best Answer?) 👑 #countryballs",
+      "privacy": "public",
+      "situation": "online_delivery",
+      "countries": [
+        "PL",
+        "US",
+        "GB",
+        "NL"
+      ],
+      "scene": "living",
+      "kurgu": "crown",
+      "seed": 833892,
+      "winner": 2
     }
   ]
 }
