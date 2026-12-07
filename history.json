@@ -5835,6 +5835,135 @@
       "kurgu": "crown",
       "seed": 212852,
       "winner": 3
+    },
+    {
+      "id": "0uiDZMkIajU",
+      "date": "2026-12-07 01:34",
+      "kind": "episode",
+      "title": "Countryball Chaos Episode 24: How Countries React to 10 Situations 🌍",
+      "privacy": "public",
+      "situation": "episode",
+      "countries": []
+    },
+    {
+      "id": "0uiDZMkIajU",
+      "date": "2026-12-07 01:34",
+      "kind": "episode-part",
+      "situation": "camping",
+      "countries": [
+        "CA",
+        "DE",
+        "SE",
+        "IN"
+      ]
+    },
+    {
+      "id": "0uiDZMkIajU",
+      "date": "2026-12-07 01:34",
+      "kind": "episode-part",
+      "situation": "cinema",
+      "countries": [
+        "NG",
+        "DE",
+        "KR",
+        "SE"
+      ]
+    },
+    {
+      "id": "0uiDZMkIajU",
+      "date": "2026-12-07 01:34",
+      "kind": "episode-part",
+      "situation": "shopping",
+      "countries": [
+        "FR",
+        "KR",
+        "SE",
+        "NG"
+      ]
+    },
+    {
+      "id": "0uiDZMkIajU",
+      "date": "2026-12-07 01:34",
+      "kind": "episode-part",
+      "situation": "souvenir",
+      "countries": [
+        "GB",
+        "IN",
+        "FR",
+        "TR"
+      ]
+    },
+    {
+      "id": "0uiDZMkIajU",
+      "date": "2026-12-07 01:34",
+      "kind": "episode-part",
+      "situation": "karaoke",
+      "countries": [
+        "TH",
+        "IE",
+        "JP",
+        "RO"
+      ]
+    },
+    {
+      "id": "0uiDZMkIajU",
+      "date": "2026-12-07 01:34",
+      "kind": "episode-part",
+      "situation": "buffet_time",
+      "countries": [
+        "FR",
+        "IN",
+        "BR",
+        "SE"
+      ]
+    },
+    {
+      "id": "0uiDZMkIajU",
+      "date": "2026-12-07 01:34",
+      "kind": "episode-part",
+      "situation": "countries_receiving_a_pa",
+      "countries": [
+        "JP",
+        "DE",
+        "GB",
+        "MX"
+      ]
+    },
+    {
+      "id": "0uiDZMkIajU",
+      "date": "2026-12-07 01:34",
+      "kind": "episode-part",
+      "situation": "wedding",
+      "countries": [
+        "US",
+        "CO",
+        "DE",
+        "IT"
+      ]
+    },
+    {
+      "id": "0uiDZMkIajU",
+      "date": "2026-12-07 01:34",
+      "kind": "episode-part",
+      "situation": "office",
+      "countries": [
+        "SE",
+        "BR",
+        "JP",
+        "KR"
+      ]
+    },
+    {
+      "id": "0uiDZMkIajU",
+      "date": "2026-12-07 01:34",
+      "kind": "episode-part",
+      "situation": "forgetting_a_name",
+      "countries": [
+        "CA",
+        "US",
+        "GB",
+        "ES"
+      ]
     }
   ]
 }
