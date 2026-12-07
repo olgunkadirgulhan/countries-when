@@ -470,6 +470,22 @@ LINES = {
   "taco_stand": [
    "These fresh corn tortillas are so delicious, eh?",
    "love"
+  ],
+  "stepping_on_a_lego": [
+   "Oh, I am so sorry for stepping on you!",
+   "cry"
+  ],
+  "wearing_sunscreen": [
+   "Sunscreen in thirty degree weather feels so strange!",
+   "shock"
+  ],
+  "making_pancakes": [
+   "Drown it in pure maple syrup, please!",
+   "love"
+  ],
+  "wrapping_a_burrito": [
+   "I hope the foil holds everything together nicely!",
+   "calm"
   ]
  },
  "BR": {
@@ -1052,6 +1068,22 @@ LINES = {
   "blowing_up_a_balloon": [
    "I blew so much my cheeks hurt now!",
    "cry"
+  ],
+  "bee_flies_in": [
+   "Everybody freeze and nobody make any sudden moves!",
+   "shock"
+  ],
+  "wearing_sunscreen": [
+   "Coconut scent is the absolute best part of summer!",
+   "love"
+  ],
+  "in_an_elevator": [
+   "Who wants to play elevator music on phone?",
+   "cool"
+  ],
+  "wrapping_a_burrito": [
+   "Add more toppings until the tortilla bursts open!",
+   "shock"
   ]
  },
  "US": {
@@ -1874,6 +1906,34 @@ LINES = {
   "taco_stand": [
    "I will take ten tacos with extra guacamole!",
    "cool"
+  ],
+  "stepping_on_a_lego": [
+   "Ouch! Who left this plastic brick here?!",
+   "angry"
+  ],
+  "bee_flies_in": [
+   "Is it a bumblebee or a yellow jacket?!",
+   "shock"
+  ],
+  "making_pancakes": [
+   "Make it a giant stack with chocolate chips!",
+   "happy"
+  ],
+  "in_an_elevator": [
+   "Hey everyone! Great weather we are having today!",
+   "happy"
+  ],
+  "ice_cream_truck": [
+   "I hear the jingle! Give me extra sprinkles!",
+   "happy"
+  ],
+  "wrapping_a_burrito": [
+   "Make it as big as a football, extra cheese!",
+   "happy"
+  ],
+  "looking_at_the_moon": [
+   "We put a flag up there, you know!",
+   "cool"
   ]
  },
  "TR": {
@@ -2192,6 +2252,14 @@ LINES = {
   "dropping_a_spoon": [
    "No worries, let us pour a fresh hot tea!",
    "happy"
+  ],
+  "ice_cream_truck": [
+   "Watch me flip the cone before handing it over!",
+   "cool"
+  ],
+  "looking_at_the_moon": [
+   "The crescent shape in the night sky is beautiful.",
+   "love"
   ]
  },
  "JP": {
@@ -2886,6 +2954,38 @@ LINES = {
   "dropping_a_spoon": [
    "Sumimasen! I will wash it right away.",
    "shock"
+  ],
+  "stepping_on_a_lego": [
+   "I will silently endure this unimaginable hardship.",
+   "cool"
+  ],
+  "bee_flies_in": [
+   "I will bow politely until it flies away.",
+   "calm"
+  ],
+  "wearing_sunscreen": [
+   "A UV umbrella and full lotion coverage always!",
+   "cool"
+  ],
+  "making_pancakes": [
+   "Look how ultra fluffy and jiggly these are!",
+   "happy"
+  ],
+  "in_an_elevator": [
+   "Bow gently at each person exiting the doors.",
+   "calm"
+  ],
+  "at_botanical_garden": [
+   "The bonsai trees here are centuries old.",
+   "calm"
+  ],
+  "wrapping_a_burrito": [
+   "Wrapped with clean perfection like a neat parcel.",
+   "cool"
+  ],
+  "looking_at_the_moon": [
+   "The full moon is perfect for moon viewing party!",
+   "love"
   ]
  },
  "MX": {
@@ -3356,6 +3456,22 @@ LINES = {
   "blowing_up_a_balloon": [
    "Make it giant and yellow for the party tonight!",
    "happy"
+  ],
+  "bee_flies_in": [
+   "Don't panic, it just wants some sweet nectar!",
+   "happy"
+  ],
+  "making_pancakes": [
+   "Can we add cajeta and toasted pecans top?",
+   "love"
+  ],
+  "ice_cream_truck": [
+   "I want a spicy mango fruit popsicle please!",
+   "love"
+  ],
+  "wrapping_a_burrito": [
+   "Tuck the sides in first! Don't spill!",
+   "angry"
   ]
  },
  "DE": {
@@ -3970,6 +4086,18 @@ LINES = {
   "catch_a_fly": [
    "Open the window at forty-five degrees to vent it.",
    "calm"
+  ],
+  "stepping_on_a_lego": [
+   "The architectural integrity of this brick is painful.",
+   "shock"
+  ],
+  "in_an_elevator": [
+   "Why is this elevator stopping on every floor?",
+   "angry"
+  ],
+  "at_botanical_garden": [
+   "Please stay on designated gravel paths at all times.",
+   "angry"
   ]
  },
  "IN": {
@@ -4319,6 +4447,10 @@ LINES = {
   ],
   "taco_stand": [
    "Make mine super spicy with lots of fresh cilantro!",
+   "happy"
+  ],
+  "ice_cream_truck": [
+   "Does the truck sell delicious pistachio kulfi today?",
    "happy"
   ]
  },
@@ -4917,6 +5049,14 @@ LINES = {
   ],
   "dropping_a_spoon": [
    "That loud clang scared the whole dining room!",
+   "shock"
+  ],
+  "stepping_on_a_lego": [
+   "Mama mia, my toes need a vacation now!",
+   "cry"
+  ],
+  "ice_cream_truck": [
+   "Is it authentic gelato or soft serve ice?",
    "shock"
   ]
  },
@@ -5580,6 +5720,22 @@ LINES = {
   "taco_stand": [
    "Mild salsa only for me please, thank you!",
    "shiver"
+  ],
+  "bee_flies_in": [
+   "Excuse me, tiny sir, please vacate the lawn.",
+   "calm"
+  ],
+  "making_pancakes": [
+   "Just a simple squeeze of lemon and sugar.",
+   "calm"
+  ],
+  "at_botanical_garden": [
+   "A properly manicured English rose garden is divine.",
+   "love"
+  ],
+  "ice_cream_truck": [
+   "One flake cone with raspberry drizzle, thanks!",
+   "happy"
   ]
  },
  "ES": {
@@ -5890,6 +6046,10 @@ LINES = {
   "making_spaghetti": [
    "Save some pasta water for the delicious sauce!",
    "cool"
+  ],
+  "wearing_sunscreen": [
+   "SPF fifty is my daily moisturizer for life!",
+   "happy"
   ]
  },
  "NL": {
@@ -6172,6 +6332,18 @@ LINES = {
   "too_humid": [
    "My shirt is sticking to my back already!",
    "cry"
+  ],
+  "wearing_sunscreen": [
+   "Applied everywhere! Now let us go ride bikes!",
+   "happy"
+  ],
+  "making_pancakes": [
+   "Add some savory bacon and Dutch cheese inside!",
+   "happy"
+  ],
+  "at_botanical_garden": [
+   "Look at all these magnificent, colorful tulips!",
+   "love"
   ]
  },
  "SE": {
@@ -6530,6 +6702,10 @@ LINES = {
   "too_humid": [
    "I am melting into a puddle right where I stand.",
    "shiver"
+  ],
+  "wearing_sunscreen": [
+   "Finally, sunlight! I accept all the heat today!",
+   "happy"
   ]
  },
  "NO": {
@@ -6740,6 +6916,10 @@ LINES = {
   "hearing_an_echo": [
    "Shouting across the fjord is our national pastime!",
    "happy"
+  ],
+  "looking_at_the_moon": [
+   "The northern lights around the moon look magical!",
+   "happy"
   ]
  },
  "PL": {
@@ -6901,6 +7081,10 @@ LINES = {
   ],
   "trying_to_whistle": [
    "Why is only squeaky wind noise coming out?!",
+   "shock"
+  ],
+  "ice_cream_truck": [
+   "Sprint to the curb before the line gets long!",
    "shock"
   ]
  },
@@ -7088,6 +7272,10 @@ LINES = {
   "hearing_an_echo": [
    "Yodelay-hee-hoo! The mountain echoes back so clearly!",
    "happy"
+  ],
+  "in_an_elevator": [
+   "We are perfectly balanced between floors right now.",
+   "calm"
   ]
  },
  "NG": {
@@ -7578,6 +7766,18 @@ LINES = {
   "hearing_an_echo": [
    "Echo was a famous mythological nymph, you know!",
    "cool"
+  ],
+  "bee_flies_in": [
+   "Enjoy the sunshine, little furry buzz friend!",
+   "happy"
+  ],
+  "wrapping_a_burrito": [
+   "Needs a pita wrap instead for gyro style!",
+   "happy"
+  ],
+  "looking_at_the_moon": [
+   "Under this moonlight, the night feels so serene.",
+   "calm"
   ]
  },
  "CO": {
@@ -7703,6 +7903,10 @@ LINES = {
   ],
   "countries_at_a_concert": [
    "Salsa rhythms make it impossible to stand still!",
+   "happy"
+  ],
+  "at_botanical_garden": [
+   "The orchid house has so many vibrant colors!",
    "happy"
   ]
  },
@@ -8068,6 +8272,14 @@ LINES = {
   "too_humid": [
    "Normal tropical summer weather for us, totally fine!",
    "cool"
+  ],
+  "at_botanical_garden": [
+   "The lotus ponds are incredibly peaceful to watch.",
+   "calm"
+  ],
+  "looking_at_the_moon": [
+   "Look, I can see the moon rabbit pounding rice!",
+   "happy"
   ]
  },
  "TH": {
@@ -8266,6 +8478,10 @@ LINES = {
   "too_humid": [
    "Drink lots of fresh iced tea and stay hydrated!",
    "cool"
+  ],
+  "at_botanical_garden": [
+   "These tropical flowers smell sweet and so soothing!",
+   "happy"
   ]
  },
  "FR": {
@@ -8720,6 +8936,14 @@ LINES = {
   "taco_stand": [
    "Simple street food, yet surprisingly full of flavor!",
    "cool"
+  ],
+  "bee_flies_in": [
+   "It is attracted to my lovely lavender perfume!",
+   "love"
+  ],
+  "making_pancakes": [
+   "These must be paper thin like delicate crepes!",
+   "cool"
   ]
  },
  "AR": {
@@ -8782,6 +9006,10 @@ LINES = {
   "countries_blowing_out_ca": [
    "Blow them all out in one single breath!",
    "happy"
+  ],
+  "looking_at_the_moon": [
+   "Time for a late night stroll under the stars!",
+   "cool"
   ]
  },
  "KR": {
@@ -9172,6 +9400,10 @@ LINES = {
   "taco_stand": [
    "Bulgogi tacos are the ultimate fusion food combination!",
    "love"
+  ],
+  "bee_flies_in": [
+   "Quick, cover the iced drinks before it lands!",
+   "angry"
   ]
  },
  "IE": {
@@ -9249,6 +9481,18 @@ LINES = {
   ],
   "garden_center": [
    "Make sure to get plenty of rich green shamrocks!",
+   "happy"
+  ],
+  "wearing_sunscreen": [
+   "I need extra layers or I turn red instantly!",
+   "shiver"
+  ],
+  "in_an_elevator": [
+   "Lovely elevator ride, isn't it folks?",
+   "happy"
+  ],
+  "looking_at_the_moon": [
+   "Clear night skies are rare, enjoy it fully!",
    "happy"
   ]
  },
@@ -9363,6 +9607,10 @@ LINES = {
   ],
   "countries_emptying_the_d": [
    "Everything is sparkling and dry.",
+   "happy"
+  ],
+  "stepping_on_a_lego": [
+   "Ah, my glorious creation claims another victim!",
    "happy"
   ]
  },
@@ -9546,6 +9794,14 @@ LINES = {
   "hearing_an_echo": [
    "The forest is echoing my quiet whisper.",
    "calm"
+  ],
+  "stepping_on_a_lego": [
+   "Pain builds character. I feel nothing at all.",
+   "calm"
+  ],
+  "in_an_elevator": [
+   "Please do not look at me or speak.",
+   "sleepy"
   ]
  },
  "AT": {

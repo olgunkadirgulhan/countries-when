@@ -5471,5 +5471,324 @@
     "shiver"
    ]
   }
+ },
+ "stepping_on_a_lego": {
+  "title": "COUNTRIES STEPPING ON A LEGO",
+  "scene": "living",
+  "name": "Lego Step",
+  "lines": {
+   "US": [
+    "Ouch! Who left this plastic brick here?!",
+    "angry"
+   ],
+   "DE": [
+    "The architectural integrity of this brick is painful.",
+    "shock"
+   ],
+   "DK": [
+    "Ah, my glorious creation claims another victim!",
+    "happy"
+   ],
+   "CA": [
+    "Oh, I am so sorry for stepping on you!",
+    "cry"
+   ],
+   "JP": [
+    "I will silently endure this unimaginable hardship.",
+    "cool"
+   ],
+   "IT": [
+    "Mama mia, my toes need a vacation now!",
+    "cry"
+   ],
+   "FI": [
+    "Pain builds character. I feel nothing at all.",
+    "calm"
+   ]
+  }
+ },
+ "bee_flies_in": {
+  "title": "COUNTRIES WHEN A BEE FLIES IN",
+  "scene": "park",
+  "name": "Bee Surprise",
+  "lines": {
+   "MX": [
+    "Don't panic, it just wants some sweet nectar!",
+    "happy"
+   ],
+   "GB": [
+    "Excuse me, tiny sir, please vacate the lawn.",
+    "calm"
+   ],
+   "BR": [
+    "Everybody freeze and nobody make any sudden moves!",
+    "shock"
+   ],
+   "FR": [
+    "It is attracted to my lovely lavender perfume!",
+    "love"
+   ],
+   "JP": [
+    "I will bow politely until it flies away.",
+    "calm"
+   ],
+   "US": [
+    "Is it a bumblebee or a yellow jacket?!",
+    "shock"
+   ],
+   "GR": [
+    "Enjoy the sunshine, little furry buzz friend!",
+    "happy"
+   ],
+   "KR": [
+    "Quick, cover the iced drinks before it lands!",
+    "angry"
+   ]
+  }
+ },
+ "wearing_sunscreen": {
+  "title": "COUNTRIES WEARING SUNSCREEN",
+  "scene": "sun",
+  "name": "Sunscreen Time",
+  "lines": {
+   "ES": [
+    "SPF fifty is my daily moisturizer for life!",
+    "happy"
+   ],
+   "IE": [
+    "I need extra layers or I turn red instantly!",
+    "shiver"
+   ],
+   "BR": [
+    "Coconut scent is the absolute best part of summer!",
+    "love"
+   ],
+   "SE": [
+    "Finally, sunlight! I accept all the heat today!",
+    "happy"
+   ],
+   "JP": [
+    "A UV umbrella and full lotion coverage always!",
+    "cool"
+   ],
+   "NL": [
+    "Applied everywhere! Now let us go ride bikes!",
+    "happy"
+   ],
+   "CA": [
+    "Sunscreen in thirty degree weather feels so strange!",
+    "shock"
+   ]
+  }
+ },
+ "making_pancakes": {
+  "title": "COUNTRIES MAKING PANCAKES",
+  "scene": "kitchen",
+  "name": "Pancake Flipping",
+  "lines": {
+   "CA": [
+    "Drown it in pure maple syrup, please!",
+    "love"
+   ],
+   "US": [
+    "Make it a giant stack with chocolate chips!",
+    "happy"
+   ],
+   "FR": [
+    "These must be paper thin like delicate crepes!",
+    "cool"
+   ],
+   "NL": [
+    "Add some savory bacon and Dutch cheese inside!",
+    "happy"
+   ],
+   "JP": [
+    "Look how ultra fluffy and jiggly these are!",
+    "happy"
+   ],
+   "GB": [
+    "Just a simple squeeze of lemon and sugar.",
+    "calm"
+   ],
+   "MX": [
+    "Can we add cajeta and toasted pecans top?",
+    "love"
+   ]
+  }
+ },
+ "in_an_elevator": {
+  "title": "COUNTRIES IN AN ELEVATOR",
+  "scene": "city",
+  "name": "Elevator Ride",
+  "lines": {
+   "FI": [
+    "Please do not look at me or speak.",
+    "sleepy"
+   ],
+   "US": [
+    "Hey everyone! Great weather we are having today!",
+    "happy"
+   ],
+   "BR": [
+    "Who wants to play elevator music on phone?",
+    "cool"
+   ],
+   "DE": [
+    "Why is this elevator stopping on every floor?",
+    "angry"
+   ],
+   "JP": [
+    "Bow gently at each person exiting the doors.",
+    "calm"
+   ],
+   "IE": [
+    "Lovely elevator ride, isn't it folks?",
+    "happy"
+   ],
+   "CH": [
+    "We are perfectly balanced between floors right now.",
+    "calm"
+   ]
+  }
+ },
+ "at_botanical_garden": {
+  "title": "COUNTRIES AT THE BOTANICAL GARDEN",
+  "scene": "park",
+  "name": "Garden Walk",
+  "lines": {
+   "NL": [
+    "Look at all these magnificent, colorful tulips!",
+    "love"
+   ],
+   "JP": [
+    "The bonsai trees here are centuries old.",
+    "calm"
+   ],
+   "GB": [
+    "A properly manicured English rose garden is divine.",
+    "love"
+   ],
+   "CO": [
+    "The orchid house has so many vibrant colors!",
+    "happy"
+   ],
+   "TH": [
+    "These tropical flowers smell sweet and so soothing!",
+    "happy"
+   ],
+   "DE": [
+    "Please stay on designated gravel paths at all times.",
+    "angry"
+   ],
+   "VN": [
+    "The lotus ponds are incredibly peaceful to watch.",
+    "calm"
+   ]
+  }
+ },
+ "ice_cream_truck": {
+  "title": "COUNTRIES WHEN THE ICE CREAM TRUCK ARRIVES",
+  "scene": "city",
+  "name": "Ice Cream Truck",
+  "lines": {
+   "US": [
+    "I hear the jingle! Give me extra sprinkles!",
+    "happy"
+   ],
+   "IT": [
+    "Is it authentic gelato or soft serve ice?",
+    "shock"
+   ],
+   "TR": [
+    "Watch me flip the cone before handing it over!",
+    "cool"
+   ],
+   "MX": [
+    "I want a spicy mango fruit popsicle please!",
+    "love"
+   ],
+   "IN": [
+    "Does the truck sell delicious pistachio kulfi today?",
+    "happy"
+   ],
+   "GB": [
+    "One flake cone with raspberry drizzle, thanks!",
+    "happy"
+   ],
+   "PL": [
+    "Sprint to the curb before the line gets long!",
+    "shock"
+   ]
+  }
+ },
+ "wrapping_a_burrito": {
+  "title": "COUNTRIES WRAPPING A BURRITO",
+  "scene": "kitchen",
+  "name": "Burrito Folding",
+  "lines": {
+   "MX": [
+    "Tuck the sides in first! Don't spill!",
+    "angry"
+   ],
+   "US": [
+    "Make it as big as a football, extra cheese!",
+    "happy"
+   ],
+   "JP": [
+    "Wrapped with clean perfection like a neat parcel.",
+    "cool"
+   ],
+   "BR": [
+    "Add more toppings until the tortilla bursts open!",
+    "shock"
+   ],
+   "GR": [
+    "Needs a pita wrap instead for gyro style!",
+    "happy"
+   ],
+   "CA": [
+    "I hope the foil holds everything together nicely!",
+    "calm"
+   ]
+  }
+ },
+ "looking_at_the_moon": {
+  "title": "COUNTRIES LOOKING AT THE MOON",
+  "scene": "night",
+  "name": "Moon Watching",
+  "lines": {
+   "JP": [
+    "The full moon is perfect for moon viewing party!",
+    "love"
+   ],
+   "US": [
+    "We put a flag up there, you know!",
+    "cool"
+   ],
+   "TR": [
+    "The crescent shape in the night sky is beautiful.",
+    "love"
+   ],
+   "VN": [
+    "Look, I can see the moon rabbit pounding rice!",
+    "happy"
+   ],
+   "IE": [
+    "Clear night skies are rare, enjoy it fully!",
+    "happy"
+   ],
+   "NO": [
+    "The northern lights around the moon look magical!",
+    "happy"
+   ],
+   "GR": [
+    "Under this moonlight, the night feels so serene.",
+    "calm"
+   ],
+   "AR": [
+    "Time for a late night stroll under the stars!",
+    "cool"
+   ]
+  }
  }
 }
