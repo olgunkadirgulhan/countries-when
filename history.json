@@ -5964,6 +5964,23 @@
         "GB",
         "ES"
       ]
+    },
+    {
+      "id": "qdZlVuhYxjQ",
+      "date": "2026-12-07 16:38",
+      "kind": "short",
+      "title": "Countryballs Choosing Paint Colors 💀",
+      "privacy": "public",
+      "situation": "countries_choosing_paint",
+      "countries": [
+        "GB",
+        "JP",
+        "SE",
+        "NO"
+      ],
+      "scene": "living",
+      "kurgu": "classic",
+      "seed": 997103
     }
   ]
 }
