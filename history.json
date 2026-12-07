@@ -5981,6 +5981,24 @@
       "scene": "living",
       "kurgu": "classic",
       "seed": 997103
+    },
+    {
+      "id": "6ePSapAR4XU",
+      "date": "2026-12-07 18:39",
+      "kind": "short",
+      "title": "POV: 5 Countries On A Water Slide 🌍 #countryballs",
+      "privacy": "public",
+      "situation": "water_slide",
+      "countries": [
+        "DE",
+        "BR",
+        "IT",
+        "JP",
+        "MX"
+      ],
+      "scene": "sun",
+      "kurgu": "five",
+      "seed": 247062
     }
   ]
 }
