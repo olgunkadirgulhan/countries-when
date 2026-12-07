@@ -5999,6 +5999,24 @@
       "scene": "sun",
       "kurgu": "five",
       "seed": 247062
+    },
+    {
+      "id": "hsu6FmQlS-E",
+      "date": "2026-12-07 20:39",
+      "kind": "short",
+      "title": "POV: 5 Countries Making A Smoothie 🌍 #countryballs",
+      "privacy": "public",
+      "situation": "smoothie_time",
+      "countries": [
+        "BR",
+        "IT",
+        "FR",
+        "JP",
+        "NL"
+      ],
+      "scene": "market",
+      "kurgu": "five",
+      "seed": 483406
     }
   ]
 }
