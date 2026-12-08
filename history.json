@@ -6035,6 +6035,23 @@
       "kurgu": "crown",
       "seed": 863917,
       "winner": 1
+    },
+    {
+      "id": "jadh5Mt__ME",
+      "date": "2026-12-08 18:39",
+      "kind": "short",
+      "title": "Countryballs: Countries Making Pancakes 😂 #countryballs",
+      "privacy": "public",
+      "situation": "making_pancakes",
+      "countries": [
+        "NL",
+        "GB",
+        "MX",
+        "JP"
+      ],
+      "scene": "night",
+      "kurgu": "classic",
+      "seed": 276641
     }
   ]
 }
