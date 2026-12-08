@@ -6017,6 +6017,24 @@
       "scene": "market",
       "kurgu": "five",
       "seed": 483406
+    },
+    {
+      "id": "xzvH5FMd2Fw",
+      "date": "2026-12-08 16:39",
+      "kind": "short",
+      "title": "Countries Unpacking Groceries (Best Answer?) 👑 #countryballs",
+      "privacy": "public",
+      "situation": "countries_unpacking_groc",
+      "countries": [
+        "CA",
+        "DE",
+        "IT",
+        "TH"
+      ],
+      "scene": "city",
+      "kurgu": "crown",
+      "seed": 863917,
+      "winner": 1
     }
   ]
 }
