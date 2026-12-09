@@ -6070,6 +6070,135 @@
       "kurgu": "crown",
       "seed": 663664,
       "winner": 1
+    },
+    {
+      "id": "YfgTBJxv2_0",
+      "date": "2026-12-09 04:26",
+      "kind": "episode",
+      "title": "Countryballs: 10 Situations, Every Country Reacts 🌍 | Episode 25",
+      "privacy": "public",
+      "situation": "episode",
+      "countries": []
+    },
+    {
+      "id": "YfgTBJxv2_0",
+      "date": "2026-12-09 04:26",
+      "kind": "episode-part",
+      "situation": "football",
+      "countries": [
+        "PL",
+        "TR",
+        "GB",
+        "ES"
+      ]
+    },
+    {
+      "id": "YfgTBJxv2_0",
+      "date": "2026-12-09 04:26",
+      "kind": "episode-part",
+      "situation": "building_furniture",
+      "countries": [
+        "GB",
+        "SE",
+        "IT",
+        "JP"
+      ]
+    },
+    {
+      "id": "YfgTBJxv2_0",
+      "date": "2026-12-09 04:26",
+      "kind": "episode-part",
+      "situation": "wedding",
+      "countries": [
+        "IN",
+        "BR",
+        "TH",
+        "ID"
+      ]
+    },
+    {
+      "id": "YfgTBJxv2_0",
+      "date": "2026-12-09 04:26",
+      "kind": "episode-part",
+      "situation": "tasting_lemon",
+      "countries": [
+        "IN",
+        "MX",
+        "IT",
+        "GB"
+      ]
+    },
+    {
+      "id": "YfgTBJxv2_0",
+      "date": "2026-12-09 04:26",
+      "kind": "episode-part",
+      "situation": "first_day_spring",
+      "countries": [
+        "CA",
+        "GR",
+        "ES",
+        "GB"
+      ]
+    },
+    {
+      "id": "YfgTBJxv2_0",
+      "date": "2026-12-09 04:26",
+      "kind": "episode-part",
+      "situation": "haircut",
+      "countries": [
+        "DE",
+        "PE",
+        "SE",
+        "TR"
+      ]
+    },
+    {
+      "id": "YfgTBJxv2_0",
+      "date": "2026-12-09 04:26",
+      "kind": "episode-part",
+      "situation": "gifts",
+      "countries": [
+        "US",
+        "BR",
+        "FR",
+        "JP"
+      ]
+    },
+    {
+      "id": "YfgTBJxv2_0",
+      "date": "2026-12-09 04:26",
+      "kind": "episode-part",
+      "situation": "hotel_checkin",
+      "countries": [
+        "IT",
+        "CA",
+        "ES",
+        "DE"
+      ]
+    },
+    {
+      "id": "YfgTBJxv2_0",
+      "date": "2026-12-09 04:26",
+      "kind": "episode-part",
+      "situation": "compliment",
+      "countries": [
+        "IE",
+        "DK",
+        "NL",
+        "CA"
+      ]
+    },
+    {
+      "id": "YfgTBJxv2_0",
+      "date": "2026-12-09 04:26",
+      "kind": "episode-part",
+      "situation": "supermarket",
+      "countries": [
+        "NL",
+        "MX",
+        "SE",
+        "IN"
+      ]
     }
   ]
 }
