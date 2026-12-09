@@ -6235,6 +6235,23 @@
       "scene": "sun",
       "kurgu": "five",
       "seed": 391739
+    },
+    {
+      "id": "3_43pZ47JgY",
+      "date": "2026-12-09 20:39",
+      "kind": "short",
+      "title": "Countryballs Testing A New Pen 💀",
+      "privacy": "public",
+      "situation": "countries_testing_a_new_",
+      "countries": [
+        "JP",
+        "GB",
+        "IT",
+        "BR"
+      ],
+      "scene": "park",
+      "kurgu": "classic",
+      "seed": 640546
     }
   ]
 }
