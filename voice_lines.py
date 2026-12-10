@@ -486,6 +486,18 @@ LINES = {
   "wrapping_a_burrito": [
    "I hope the foil holds everything together nicely!",
    "calm"
+  ],
+  "winter_coat": [
+   "Looks great, but is it minus forty proof?",
+   "cool"
+  ],
+  "pitching_a_tent": [
+   "Stake it down before the wind takes off!",
+   "cool"
+  ],
+  "first_snowfall": [
+   "Grab the heavy shovels, winter is officially here!",
+   "cool"
   ]
  },
  "BR": {
@@ -1084,6 +1096,22 @@ LINES = {
   "wrapping_a_burrito": [
    "Add more toppings until the tortilla bursts open!",
    "shock"
+  ],
+  "winter_coat": [
+   "I look like a giant stuffed penguin now!",
+   "shock"
+  ],
+  "cold_lemonade": [
+   "Super refreshing drink after football on the beach!",
+   "cool"
+  ],
+  "first_snowfall": [
+   "What is all this frozen fluffy white stuff?!",
+   "shock"
+  ],
+  "popping_bubble_wrap": [
+   "It sounds like a tiny carnival rhythm!",
+   "happy"
   ]
  },
  "US": {
@@ -1934,6 +1962,30 @@ LINES = {
   "looking_at_the_moon": [
    "We put a flag up there, you know!",
    "cool"
+  ],
+  "at_the_bookstore": [
+   "I bought five giant books for table decor!",
+   "happy"
+  ],
+  "untangling_lights": [
+   "I will just buy three brand new boxes!",
+   "happy"
+  ],
+  "pitching_a_tent": [
+   "This instant pop-up tent opened like an airbag!",
+   "shock"
+  ],
+  "cold_lemonade": [
+   "Ice cold and sweet on the front porch!",
+   "happy"
+  ],
+  "pet_store": [
+   "I want to adopt every single cute puppy!",
+   "love"
+  ],
+  "popping_bubble_wrap": [
+   "Twist the whole sheet for maximum popping power!",
+   "happy"
   ]
  },
  "TR": {
@@ -2260,6 +2312,10 @@ LINES = {
   "looking_at_the_moon": [
    "The crescent shape in the night sky is beautiful.",
    "love"
+  ],
+  "cold_lemonade": [
+   "Fresh homemade limonata beats any hot summer day.",
+   "calm"
   ]
  },
  "JP": {
@@ -2986,6 +3042,30 @@ LINES = {
   "looking_at_the_moon": [
    "The full moon is perfect for moon viewing party!",
    "love"
+  ],
+  "at_the_bookstore": [
+   "New volume of manga released right on time!",
+   "happy"
+  ],
+  "noodle_bar": [
+   "Slurping loudly shows deep respect to the chef!",
+   "happy"
+  ],
+  "umbrella_breaks": [
+   "Clear plastic umbrella did its honorable duty today.",
+   "calm"
+  ],
+  "first_snowfall": [
+   "Quiet white flakes make the garden look magical.",
+   "calm"
+  ],
+  "pet_store": [
+   "Look at that tiny energetic hamster running around!",
+   "happy"
+  ],
+  "popping_bubble_wrap": [
+   "One bubble at a time, with absolute focus.",
+   "calm"
   ]
  },
  "MX": {
@@ -3472,6 +3552,14 @@ LINES = {
   "wrapping_a_burrito": [
    "Tuck the sides in first! Don't spill!",
    "angry"
+  ],
+  "untangling_lights": [
+   "Plug them in first to test each bulb!",
+   "cool"
+  ],
+  "pet_store": [
+   "Tiny chihuahua wearing a colorful little woven sweater!",
+   "love"
   ]
  },
  "DE": {
@@ -4098,6 +4186,18 @@ LINES = {
   "at_botanical_garden": [
    "Please stay on designated gravel paths at all times.",
    "angry"
+  ],
+  "at_the_bookstore": [
+   "I will read all eight hundred pages tonight.",
+   "cool"
+  ],
+  "untangling_lights": [
+   "Who packed these cables so chaotically last year?",
+   "angry"
+  ],
+  "popping_bubble_wrap": [
+   "This packaging material must be recycled methodically.",
+   "cool"
   ]
  },
  "IN": {
@@ -4451,6 +4551,10 @@ LINES = {
   ],
   "ice_cream_truck": [
    "Does the truck sell delicious pistachio kulfi today?",
+   "happy"
+  ],
+  "noodle_bar": [
+   "Can we make this broth even spicier, chef?",
    "happy"
   ]
  },
@@ -5058,6 +5162,22 @@ LINES = {
   "ice_cream_truck": [
    "Is it authentic gelato or soft serve ice?",
    "shock"
+  ],
+  "untangling_lights": [
+   "One tiny bulb went out and ruined everything!",
+   "cry"
+  ],
+  "noodle_bar": [
+   "Wait, do not cut the long noodles, please!",
+   "shock"
+  ],
+  "cold_lemonade": [
+   "Sweet lemons from Amalfi make this taste glorious!",
+   "love"
+  ],
+  "popping_bubble_wrap": [
+   "Mamma mia, this is pure popping symphony!",
+   "love"
   ]
  },
  "GB": {
@@ -5736,6 +5856,34 @@ LINES = {
   "ice_cream_truck": [
    "One flake cone with raspberry drizzle, thanks!",
    "happy"
+  ],
+  "at_the_bookstore": [
+   "The scent of old paper is utterly magnificent.",
+   "love"
+  ],
+  "untangling_lights": [
+   "Patience and hot tea will sort this out.",
+   "calm"
+  ],
+  "umbrella_breaks": [
+   "Ah, just a typical pleasant seaside gust.",
+   "calm"
+  ],
+  "flower_shop": [
+   "Will these lovely perennials survive the damp weather?",
+   "cool"
+  ],
+  "first_snowfall": [
+   "Two snowflakes fell and entire railway network stopped.",
+   "cry"
+  ],
+  "pet_store": [
+   "A polite golden retriever is truly noble company.",
+   "calm"
+  ],
+  "popping_bubble_wrap": [
+   "Most oddly satisfying pastime, delightfully calming.",
+   "calm"
   ]
  },
  "ES": {
@@ -6050,6 +6198,10 @@ LINES = {
   "wearing_sunscreen": [
    "SPF fifty is my daily moisturizer for life!",
    "happy"
+  ],
+  "cold_lemonade": [
+   "Add some fresh mint under this blazing sun!",
+   "love"
   ]
  },
  "NL": {
@@ -6343,6 +6495,18 @@ LINES = {
   ],
   "at_botanical_garden": [
    "Look at all these magnificent, colorful tulips!",
+   "love"
+  ],
+  "umbrella_breaks": [
+   "Cycling in headwinds with this is totally impossible!",
+   "angry"
+  ],
+  "pitching_a_tent": [
+   "Our cozy camper parked nearby is much comfier.",
+   "happy"
+  ],
+  "flower_shop": [
+   "Tulips in every single color of the rainbow!",
    "love"
   ]
  },
@@ -6706,6 +6870,18 @@ LINES = {
   "wearing_sunscreen": [
    "Finally, sunlight! I accept all the heat today!",
    "happy"
+  ],
+  "untangling_lights": [
+   "Gently unrolling them keeps the cozy holiday mood.",
+   "calm"
+  ],
+  "pitching_a_tent": [
+   "Camping out under open skies is absolute freedom.",
+   "love"
+  ],
+  "first_snowfall": [
+   "Lighting cozy candles by the roaring fireplace now.",
+   "love"
   ]
  },
  "NO": {
@@ -6920,6 +7096,14 @@ LINES = {
   "looking_at_the_moon": [
    "The northern lights around the moon look magical!",
    "happy"
+  ],
+  "winter_coat": [
+   "Pure wool lining tested in real Arctic wind.",
+   "calm"
+  ],
+  "first_snowfall": [
+   "Time to strap on the skis immediately, hurray!",
+   "happy"
   ]
  },
  "PL": {
@@ -7086,6 +7270,14 @@ LINES = {
   "ice_cream_truck": [
    "Sprint to the curb before the line gets long!",
    "shock"
+  ],
+  "winter_coat": [
+   "Very thick coat, my grandma will definitely approve.",
+   "happy"
+  ],
+  "flower_shop": [
+   "An odd number of flowers brings good fortune!",
+   "calm"
   ]
  },
  "CH": {
@@ -7275,6 +7467,10 @@ LINES = {
   ],
   "in_an_elevator": [
    "We are perfectly balanced between floors right now.",
+   "calm"
+  ],
+  "pitching_a_tent": [
+   "Every pole is color coded with precision engineering.",
    "calm"
   ]
  },
@@ -7778,6 +7974,14 @@ LINES = {
   "looking_at_the_moon": [
    "Under this moonlight, the night feels so serene.",
    "calm"
+  ],
+  "winter_coat": [
+   "Why does one coat need seven heavy zippers?",
+   "cry"
+  ],
+  "cold_lemonade": [
+   "Tart, chilled, and perfect right by the sea.",
+   "happy"
   ]
  },
  "CO": {
@@ -7907,6 +8111,10 @@ LINES = {
   ],
   "at_botanical_garden": [
    "The orchid house has so many vibrant colors!",
+   "happy"
+  ],
+  "flower_shop": [
+   "Our fresh roses smell sweeter than sweet honey!",
    "happy"
   ]
  },
@@ -8114,6 +8322,14 @@ LINES = {
   "countries_sweeping_the_f": [
    "Dancing while sweeping makes it fun.",
    "love"
+  ],
+  "untangling_lights": [
+   "Hooray, festive lights must shine bright everywhere!",
+   "love"
+  ],
+  "umbrella_breaks": [
+   "Running between awning shelters is faster anyway!",
+   "happy"
   ]
  },
  "VN": {
@@ -8280,6 +8496,10 @@ LINES = {
   "looking_at_the_moon": [
    "Look, I can see the moon rabbit pounding rice!",
    "happy"
+  ],
+  "noodle_bar": [
+   "Fresh herbs make this steaming broth truly heavenly.",
+   "love"
   ]
  },
  "TH": {
@@ -8482,6 +8702,10 @@ LINES = {
   "at_botanical_garden": [
    "These tropical flowers smell sweet and so soothing!",
    "happy"
+  ],
+  "noodle_bar": [
+   "Extra chili flakes and lime juice on top!",
+   "cool"
   ]
  },
  "FR": {
@@ -8944,6 +9168,18 @@ LINES = {
   "making_pancakes": [
    "These must be paper thin like delicate crepes!",
    "cool"
+  ],
+  "at_the_bookstore": [
+   "Finding poetry to read by the river today.",
+   "calm"
+  ],
+  "flower_shop": [
+   "Fragrant lavender makes any room feel like home.",
+   "calm"
+  ],
+  "pet_store": [
+   "Only the fanciest velvet cushion for my poodle.",
+   "cool"
   ]
  },
  "AR": {
@@ -9010,6 +9246,10 @@ LINES = {
   "looking_at_the_moon": [
    "Time for a late night stroll under the stars!",
    "cool"
+  ],
+  "at_the_bookstore": [
+   "Bookstores open until midnight are absolute paradise!",
+   "love"
   ]
  },
  "KR": {
@@ -9404,6 +9644,14 @@ LINES = {
   "bee_flies_in": [
    "Quick, cover the iced drinks before it lands!",
    "angry"
+  ],
+  "noodle_bar": [
+   "Crispy kimchi on the side is totally mandatory.",
+   "happy"
+  ],
+  "popping_bubble_wrap": [
+   "My fingers are popping at tournament speed!",
+   "happy"
   ]
  },
  "IE": {
@@ -9494,6 +9742,10 @@ LINES = {
   "looking_at_the_moon": [
    "Clear night skies are rare, enjoy it fully!",
    "happy"
+  ],
+  "umbrella_breaks": [
+   "Now it looks like a mini satellite dish!",
+   "shock"
   ]
  },
  "BE": {
@@ -9612,6 +9864,10 @@ LINES = {
   "stepping_on_a_lego": [
    "Ah, my glorious creation claims another victim!",
    "happy"
+  ],
+  "umbrella_breaks": [
+   "A sturdy raincoat beats flimsy umbrellas every time.",
+   "cool"
   ]
  },
  "FI": {
@@ -9802,6 +10058,18 @@ LINES = {
   "in_an_elevator": [
    "Please do not look at me or speak.",
    "sleepy"
+  ],
+  "winter_coat": [
+   "It is basically wearing a cozy personal sauna.",
+   "love"
+  ],
+  "cold_lemonade": [
+   "It is twenty degrees out, practically sweltering today!",
+   "shiver"
+  ],
+  "popping_bubble_wrap": [
+   "Peaceful silence ruined, yet I cannot stop.",
+   "shock"
   ]
  },
  "AT": {
@@ -9848,6 +10116,10 @@ LINES = {
   "hearing_an_echo": [
    "Hellooo! Wow, it sounds like someone is answering!",
    "happy"
+  ],
+  "first_snowfall": [
+   "The mountain slopes will be fantastic this weekend!",
+   "love"
   ]
  },
  "HU": {

@@ -5790,5 +5790,354 @@
     "cool"
    ]
   }
+ },
+ "at_the_bookstore": {
+  "title": "COUNTRIES AT THE BOOKSTORE",
+  "scene": "market",
+  "name": "Bookstore",
+  "lines": {
+   "GB": [
+    "The scent of old paper is utterly magnificent.",
+    "love"
+   ],
+   "FR": [
+    "Finding poetry to read by the river today.",
+    "calm"
+   ],
+   "JP": [
+    "New volume of manga released right on time!",
+    "happy"
+   ],
+   "DE": [
+    "I will read all eight hundred pages tonight.",
+    "cool"
+   ],
+   "AR": [
+    "Bookstores open until midnight are absolute paradise!",
+    "love"
+   ],
+   "US": [
+    "I bought five giant books for table decor!",
+    "happy"
+   ]
+  }
+ },
+ "winter_coat": {
+  "title": "COUNTRIES TRYING ON A WINTER COAT",
+  "scene": "market",
+  "name": "Winter Coat",
+  "lines": {
+   "CA": [
+    "Looks great, but is it minus forty proof?",
+    "cool"
+   ],
+   "BR": [
+    "I look like a giant stuffed penguin now!",
+    "shock"
+   ],
+   "NO": [
+    "Pure wool lining tested in real Arctic wind.",
+    "calm"
+   ],
+   "FI": [
+    "It is basically wearing a cozy personal sauna.",
+    "love"
+   ],
+   "GR": [
+    "Why does one coat need seven heavy zippers?",
+    "cry"
+   ],
+   "PL": [
+    "Very thick coat, my grandma will definitely approve.",
+    "happy"
+   ]
+  }
+ },
+ "untangling_lights": {
+  "title": "COUNTRIES UNTANGLING CHRISTMAS LIGHTS",
+  "scene": "living",
+  "name": "Christmas Lights",
+  "lines": {
+   "DE": [
+    "Who packed these cables so chaotically last year?",
+    "angry"
+   ],
+   "US": [
+    "I will just buy three brand new boxes!",
+    "happy"
+   ],
+   "GB": [
+    "Patience and hot tea will sort this out.",
+    "calm"
+   ],
+   "PH": [
+    "Hooray, festive lights must shine bright everywhere!",
+    "love"
+   ],
+   "MX": [
+    "Plug them in first to test each bulb!",
+    "cool"
+   ],
+   "IT": [
+    "One tiny bulb went out and ruined everything!",
+    "cry"
+   ],
+   "SE": [
+    "Gently unrolling them keeps the cozy holiday mood.",
+    "calm"
+   ]
+  }
+ },
+ "noodle_bar": {
+  "title": "COUNTRIES AT A NOODLE BAR",
+  "scene": "kitchen",
+  "name": "Noodle Bar",
+  "lines": {
+   "JP": [
+    "Slurping loudly shows deep respect to the chef!",
+    "happy"
+   ],
+   "VN": [
+    "Fresh herbs make this steaming broth truly heavenly.",
+    "love"
+   ],
+   "IT": [
+    "Wait, do not cut the long noodles, please!",
+    "shock"
+   ],
+   "TH": [
+    "Extra chili flakes and lime juice on top!",
+    "cool"
+   ],
+   "KR": [
+    "Crispy kimchi on the side is totally mandatory.",
+    "happy"
+   ],
+   "IN": [
+    "Can we make this broth even spicier, chef?",
+    "happy"
+   ]
+  }
+ },
+ "umbrella_breaks": {
+  "title": "COUNTRIES WHEN THE UMBRELLA BREAKS",
+  "scene": "rain",
+  "name": "Broken Umbrella",
+  "lines": {
+   "GB": [
+    "Ah, just a typical pleasant seaside gust.",
+    "calm"
+   ],
+   "NL": [
+    "Cycling in headwinds with this is totally impossible!",
+    "angry"
+   ],
+   "IE": [
+    "Now it looks like a mini satellite dish!",
+    "shock"
+   ],
+   "JP": [
+    "Clear plastic umbrella did its honorable duty today.",
+    "calm"
+   ],
+   "PH": [
+    "Running between awning shelters is faster anyway!",
+    "happy"
+   ],
+   "DK": [
+    "A sturdy raincoat beats flimsy umbrellas every time.",
+    "cool"
+   ]
+  }
+ },
+ "pitching_a_tent": {
+  "title": "COUNTRIES PITCHING A TENT",
+  "scene": "park",
+  "name": "Pitching a Tent",
+  "lines": {
+   "CA": [
+    "Stake it down before the wind takes off!",
+    "cool"
+   ],
+   "SE": [
+    "Camping out under open skies is absolute freedom.",
+    "love"
+   ],
+   "US": [
+    "This instant pop-up tent opened like an airbag!",
+    "shock"
+   ],
+   "CH": [
+    "Every pole is color coded with precision engineering.",
+    "calm"
+   ],
+   "NL": [
+    "Our cozy camper parked nearby is much comfier.",
+    "happy"
+   ]
+  }
+ },
+ "flower_shop": {
+  "title": "COUNTRIES AT THE FLOWER SHOP",
+  "scene": "market",
+  "name": "Flower Shop",
+  "lines": {
+   "NL": [
+    "Tulips in every single color of the rainbow!",
+    "love"
+   ],
+   "FR": [
+    "Fragrant lavender makes any room feel like home.",
+    "calm"
+   ],
+   "CO": [
+    "Our fresh roses smell sweeter than sweet honey!",
+    "happy"
+   ],
+   "GB": [
+    "Will these lovely perennials survive the damp weather?",
+    "cool"
+   ],
+   "PL": [
+    "An odd number of flowers brings good fortune!",
+    "calm"
+   ]
+  }
+ },
+ "cold_lemonade": {
+  "title": "COUNTRIES DRINKING COLD LEMONADE",
+  "scene": "sun",
+  "name": "Cold Lemonade",
+  "lines": {
+   "US": [
+    "Ice cold and sweet on the front porch!",
+    "happy"
+   ],
+   "ES": [
+    "Add some fresh mint under this blazing sun!",
+    "love"
+   ],
+   "TR": [
+    "Fresh homemade limonata beats any hot summer day.",
+    "calm"
+   ],
+   "IT": [
+    "Sweet lemons from Amalfi make this taste glorious!",
+    "love"
+   ],
+   "BR": [
+    "Super refreshing drink after football on the beach!",
+    "cool"
+   ],
+   "GR": [
+    "Tart, chilled, and perfect right by the sea.",
+    "happy"
+   ],
+   "FI": [
+    "It is twenty degrees out, practically sweltering today!",
+    "shiver"
+   ]
+  }
+ },
+ "first_snowfall": {
+  "title": "COUNTRIES SEEING THE FIRST SNOWFALL",
+  "scene": "snow",
+  "name": "First Snowfall",
+  "lines": {
+   "NO": [
+    "Time to strap on the skis immediately, hurray!",
+    "happy"
+   ],
+   "JP": [
+    "Quiet white flakes make the garden look magical.",
+    "calm"
+   ],
+   "CA": [
+    "Grab the heavy shovels, winter is officially here!",
+    "cool"
+   ],
+   "BR": [
+    "What is all this frozen fluffy white stuff?!",
+    "shock"
+   ],
+   "AT": [
+    "The mountain slopes will be fantastic this weekend!",
+    "love"
+   ],
+   "GB": [
+    "Two snowflakes fell and entire railway network stopped.",
+    "cry"
+   ],
+   "SE": [
+    "Lighting cozy candles by the roaring fireplace now.",
+    "love"
+   ]
+  }
+ },
+ "pet_store": {
+  "title": "COUNTRIES AT THE PET STORE",
+  "scene": "market",
+  "name": "Pet Store",
+  "lines": {
+   "US": [
+    "I want to adopt every single cute puppy!",
+    "love"
+   ],
+   "GB": [
+    "A polite golden retriever is truly noble company.",
+    "calm"
+   ],
+   "JP": [
+    "Look at that tiny energetic hamster running around!",
+    "happy"
+   ],
+   "MX": [
+    "Tiny chihuahua wearing a colorful little woven sweater!",
+    "love"
+   ],
+   "FR": [
+    "Only the fanciest velvet cushion for my poodle.",
+    "cool"
+   ]
+  }
+ },
+ "popping_bubble_wrap": {
+  "title": "COUNTRIES POPPING BUBBLE WRAP",
+  "scene": "living",
+  "name": "Bubble Wrap",
+  "lines": {
+   "JP": [
+    "One bubble at a time, with absolute focus.",
+    "calm"
+   ],
+   "US": [
+    "Twist the whole sheet for maximum popping power!",
+    "happy"
+   ],
+   "DE": [
+    "This packaging material must be recycled methodically.",
+    "cool"
+   ],
+   "IT": [
+    "Mamma mia, this is pure popping symphony!",
+    "love"
+   ],
+   "KR": [
+    "My fingers are popping at tournament speed!",
+    "happy"
+   ],
+   "GB": [
+    "Most oddly satisfying pastime, delightfully calming.",
+    "calm"
+   ],
+   "BR": [
+    "It sounds like a tiny carnival rhythm!",
+    "happy"
+   ],
+   "FI": [
+    "Peaceful silence ruined, yet I cannot stop.",
+    "shock"
+   ]
+  }
  }
 }
