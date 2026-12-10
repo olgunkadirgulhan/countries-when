@@ -6287,6 +6287,24 @@
       "scene": "sun",
       "kurgu": "five",
       "seed": 223332
+    },
+    {
+      "id": "_dVkcmAIQUo",
+      "date": "2026-12-10 20:39",
+      "kind": "short",
+      "title": "Which Country Did It Best? At The Zoo 🏆 #countryballs",
+      "privacy": "public",
+      "situation": "zoo",
+      "countries": [
+        "FI",
+        "MX",
+        "US",
+        "GB"
+      ],
+      "scene": "airport",
+      "kurgu": "crown",
+      "seed": 146436,
+      "winner": 1
     }
   ]
 }
