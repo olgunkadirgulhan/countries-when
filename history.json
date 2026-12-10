@@ -6269,6 +6269,24 @@
       "scene": "market",
       "kurgu": "classic",
       "seed": 32258
+    },
+    {
+      "id": "fjAbCOpl44s",
+      "date": "2026-12-10 18:39",
+      "kind": "short",
+      "title": "Countries Hanging Laundry: 5 Countries React 🌍 #countryballs",
+      "privacy": "public",
+      "situation": "countries_hanging_laundr",
+      "countries": [
+        "BR",
+        "IN",
+        "FR",
+        "ES",
+        "NL"
+      ],
+      "scene": "sun",
+      "kurgu": "five",
+      "seed": 223332
     }
   ]
 }
