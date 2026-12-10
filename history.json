@@ -6252,6 +6252,23 @@
       "scene": "park",
       "kurgu": "classic",
       "seed": 640546
+    },
+    {
+      "id": "fxaP9O3kbpc",
+      "date": "2026-12-10 16:39",
+      "kind": "short",
+      "title": "Countries Making Spaghetti 🌍 #countryballs",
+      "privacy": "public",
+      "situation": "making_spaghetti",
+      "countries": [
+        "IT",
+        "ES",
+        "JP",
+        "GB"
+      ],
+      "scene": "market",
+      "kurgu": "classic",
+      "seed": 32258
     }
   ]
 }
