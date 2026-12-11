@@ -6452,6 +6452,23 @@
       "scene": "party",
       "kurgu": "five",
       "seed": 62273
+    },
+    {
+      "id": "GZP-gAojTEM",
+      "date": "2026-12-11 18:39",
+      "kind": "short",
+      "title": "Countryballs Wrapping A Burrito 💀",
+      "privacy": "public",
+      "situation": "wrapping_a_burrito",
+      "countries": [
+        "CA",
+        "GR",
+        "JP",
+        "MX"
+      ],
+      "scene": "market",
+      "kurgu": "classic",
+      "seed": 585163
     }
   ]
 }
