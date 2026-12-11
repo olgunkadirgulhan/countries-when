@@ -6469,6 +6469,23 @@
       "scene": "market",
       "kurgu": "classic",
       "seed": 585163
+    },
+    {
+      "id": "51qXlA0lVdc",
+      "date": "2026-12-11 20:39",
+      "kind": "short",
+      "title": "Countryballs: Countries Polishing Shoes 😂 #countryballs",
+      "privacy": "public",
+      "situation": "countries_polishing_shoe",
+      "countries": [
+        "CA",
+        "MX",
+        "FR",
+        "ES"
+      ],
+      "scene": "city",
+      "kurgu": "classic",
+      "seed": 311798
     }
   ]
 }
