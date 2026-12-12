@@ -6521,6 +6521,23 @@
       "scene": "party",
       "kurgu": "classic",
       "seed": 880988
+    },
+    {
+      "id": "12MkV_NeZwE",
+      "date": "2026-12-12 20:39",
+      "kind": "short",
+      "title": "Countryballs Trying To Whistle 💀",
+      "privacy": "public",
+      "situation": "trying_to_whistle",
+      "countries": [
+        "CA",
+        "NL",
+        "GR",
+        "FI"
+      ],
+      "scene": "kitchen",
+      "kurgu": "classic",
+      "seed": 8835
     }
   ]
 }
