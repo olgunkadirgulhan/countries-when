@@ -6504,6 +6504,23 @@
       "kurgu": "crown",
       "seed": 412870,
       "winner": 2
+    },
+    {
+      "id": "SESkwMm-srQ",
+      "date": "2026-12-12 18:39",
+      "kind": "short",
+      "title": "Countries At The Bookstore 🌍 #countryballs",
+      "privacy": "public",
+      "situation": "at_the_bookstore",
+      "countries": [
+        "GB",
+        "FR",
+        "DE",
+        "AR"
+      ],
+      "scene": "party",
+      "kurgu": "classic",
+      "seed": 880988
     }
   ]
 }
