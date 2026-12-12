@@ -6486,6 +6486,24 @@
       "scene": "city",
       "kurgu": "classic",
       "seed": 311798
+    },
+    {
+      "id": "EphGQMb0Joc",
+      "date": "2026-12-12 16:38",
+      "kind": "short",
+      "title": "Countries When It Is Too Humid (Best Answer?) 👑 #countryballs",
+      "privacy": "public",
+      "situation": "too_humid",
+      "countries": [
+        "VN",
+        "NL",
+        "GB",
+        "SE"
+      ],
+      "scene": "sun",
+      "kurgu": "crown",
+      "seed": 412870,
+      "winner": 2
     }
   ]
 }
