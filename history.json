@@ -6538,6 +6538,24 @@
       "scene": "kitchen",
       "kurgu": "classic",
       "seed": 8835
+    },
+    {
+      "id": "YCKYhH0_Mjc",
+      "date": "2026-12-13 16:39",
+      "kind": "short",
+      "title": "POV: 5 Countries Spilling Bubble Tea 🌍 #countryballs",
+      "privacy": "public",
+      "situation": "countries_spilling_bubbl",
+      "countries": [
+        "PH",
+        "BR",
+        "JP",
+        "KR",
+        "VN"
+      ],
+      "scene": "park",
+      "kurgu": "five",
+      "seed": 787865
     }
   ]
 }
