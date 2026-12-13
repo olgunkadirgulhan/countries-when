@@ -6556,6 +6556,23 @@
       "scene": "park",
       "kurgu": "five",
       "seed": 787865
+    },
+    {
+      "id": "CqTMne3O3AU",
+      "date": "2026-12-13 18:39",
+      "kind": "short",
+      "title": "POV: Countries At The Vending Machine 😂 #countryballs",
+      "privacy": "public",
+      "situation": "countries_at_the_vending",
+      "countries": [
+        "GB",
+        "JP",
+        "SE",
+        "ES"
+      ],
+      "scene": "city",
+      "kurgu": "classic",
+      "seed": 692136
     }
   ]
 }
