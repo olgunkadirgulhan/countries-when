@@ -6573,6 +6573,23 @@
       "scene": "city",
       "kurgu": "classic",
       "seed": 692136
+    },
+    {
+      "id": "GIyI-qB-CTk",
+      "date": "2026-12-13 20:38",
+      "kind": "short",
+      "title": "Countryballs: Countries At A Potluck 😂 #countryballs",
+      "privacy": "public",
+      "situation": "countries_at_a_potluck",
+      "countries": [
+        "CA",
+        "IT",
+        "SE",
+        "MX"
+      ],
+      "scene": "party",
+      "kurgu": "classic",
+      "seed": 174399
     }
   ]
 }
