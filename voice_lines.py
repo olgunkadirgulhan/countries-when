@@ -498,6 +498,26 @@ LINES = {
   "first_snowfall": [
    "Grab the heavy shovels, winter is officially here!",
    "cool"
+  ],
+  "parallel_parking": [
+   "Take my spot, no problem at all!",
+   "happy"
+  ],
+  "new_notebook": [
+   "Sorry, is this recycled tree paper friendly, eh?",
+   "calm"
+  ],
+  "running_out_of_tape": [
+   "Could I politely borrow some tape from next door?",
+   "calm"
+  ],
+  "paper_cut": [
+   "Oh sorry, did my finger crease your document?",
+   "happy"
+  ],
+  "riding_a_sled": [
+   "Down the snowy hill, pure winter joy, eh!",
+   "happy"
   ]
  },
  "BR": {
@@ -1112,6 +1132,26 @@ LINES = {
   "popping_bubble_wrap": [
    "It sounds like a tiny carnival rhythm!",
    "happy"
+  ],
+  "opening_soda_can": [
+   "Ice cold soda on a sunny afternoon, yes!",
+   "happy"
+  ],
+  "learning_to_juggle": [
+   "Like juggling a soccer ball with my hands!",
+   "happy"
+  ],
+  "missing_a_sneeze": [
+   "Now my face is stuck in sneeze position!",
+   "cry"
+  ],
+  "folding_fitted_sheet": [
+   "Just shake it and shove it in the closet!",
+   "happy"
+  ],
+  "riding_a_sled": [
+   "Snow is so cold, but this is incredible!",
+   "shiver"
   ]
  },
  "US": {
@@ -1986,6 +2026,54 @@ LINES = {
   "popping_bubble_wrap": [
    "Twist the whole sheet for maximum popping power!",
    "happy"
+  ],
+  "parallel_parking": [
+   "I need a spot for my giant truck!",
+   "angry"
+  ],
+  "opening_soda_can": [
+   "The carbonation sound is pure music to me!",
+   "love"
+  ],
+  "ugly_sweater": [
+   "I installed actual blinking LED lights on mine!",
+   "shock"
+  ],
+  "learning_to_juggle": [
+   "Dropped three balls instantly, I am a natural!",
+   "shock"
+  ],
+  "peeling_orange": [
+   "Juice squirted right directly into my eyeball!",
+   "shock"
+  ],
+  "new_notebook": [
+   "Bought five notebooks, probably will use one page.",
+   "shock"
+  ],
+  "running_out_of_tape": [
+   "Just slap some extra cardboard over the box!",
+   "cool"
+  ],
+  "missing_a_sneeze": [
+   "It was right there, then totally vanished!",
+   "shock"
+  ],
+  "paper_cut": [
+   "Why does something so tiny sting so intensely?!",
+   "shock"
+  ],
+  "folding_fitted_sheet": [
+   "Roll it into an unrecognizable giant fabric ball!",
+   "cool"
+  ],
+  "riding_a_sled": [
+   "Look out below, plastic sled coming through fast!",
+   "shock"
+  ],
+  "countries_parallel_parki": [
+   "My truck needs three full spaces, minimum.",
+   "cry"
   ]
  },
  "TR": {
@@ -2316,6 +2404,14 @@ LINES = {
   "cold_lemonade": [
    "Fresh homemade limonata beats any hot summer day.",
    "calm"
+  ],
+  "peeling_orange": [
+   "Share sweet orange segments with all the tea guests!",
+   "happy"
+  ],
+  "missing_a_sneeze": [
+   "Take a deep breath of fresh mountain breeze!",
+   "happy"
   ]
  },
  "JP": {
@@ -3066,6 +3162,42 @@ LINES = {
   "popping_bubble_wrap": [
    "One bubble at a time, with absolute focus.",
    "calm"
+  ],
+  "parallel_parking": [
+   "Checking all four mirrors twice. Perfectly straight!",
+   "happy"
+  ],
+  "opening_soda_can": [
+   "Slowly tap the top so it will not fizz.",
+   "calm"
+  ],
+  "learning_to_juggle": [
+   "Practicing beanbag tosses with extreme polite focus.",
+   "calm"
+  ],
+  "table_tennis": [
+   "Incredible defensive lob from ten feet back!",
+   "shock"
+  ],
+  "peeling_orange": [
+   "Peeling it in one continuous flower spiral.",
+   "calm"
+  ],
+  "running_out_of_tape": [
+   "Gently pressing the final millimeter into place.",
+   "calm"
+  ],
+  "missing_a_sneeze": [
+   "Bowing politely while waiting for my nose tickle.",
+   "calm"
+  ],
+  "folding_fitted_sheet": [
+   "Fold corners inward. Perfect flat rectangle achieved.",
+   "happy"
+  ],
+  "countries_parallel_parki": [
+   "Reversing strictly by millimeter precision cameras now.",
+   "calm"
   ]
  },
  "MX": {
@@ -3560,6 +3692,18 @@ LINES = {
   "pet_store": [
    "Tiny chihuahua wearing a colorful little woven sweater!",
    "love"
+  ],
+  "opening_soda_can": [
+   "Quick, add lime and chili powder right inside!",
+   "happy"
+  ],
+  "peeling_orange": [
+   "Sprinkle some chili seasoning over the juicy slices!",
+   "happy"
+  ],
+  "running_out_of_tape": [
+   "Ribbon tied around it works even better, amigo!",
+   "happy"
   ]
  },
  "DE": {
@@ -4198,6 +4342,22 @@ LINES = {
   "popping_bubble_wrap": [
    "This packaging material must be recycled methodically.",
    "cool"
+  ],
+  "table_tennis": [
+   "My return angle was calculated with precision.",
+   "calm"
+  ],
+  "new_notebook": [
+   "Durable hardcover, eighty grams per square meter paper.",
+   "calm"
+  ],
+  "folding_fitted_sheet": [
+   "Tuck corners at ninety degree angles, then smooth.",
+   "calm"
+  ],
+  "countries_parallel_parki": [
+   "Exactly seven centimeters from the curb. Perfection.",
+   "calm"
   ]
  },
  "IN": {
@@ -4555,6 +4715,14 @@ LINES = {
   ],
   "noodle_bar": [
    "Can we make this broth even spicier, chef?",
+   "happy"
+  ],
+  "parallel_parking": [
+   "Any gap is a valid parking space!",
+   "cool"
+  ],
+  "countries_parallel_parki": [
+   "Plenty of room, keep coming, keep coming!",
    "happy"
   ]
  },
@@ -5178,6 +5346,42 @@ LINES = {
   "popping_bubble_wrap": [
    "Mamma mia, this is pure popping symphony!",
    "love"
+  ],
+  "parallel_parking": [
+   "Just a gentle nudge, now it fits perfectly!",
+   "cool"
+  ],
+  "learning_to_juggle": [
+   "I need my hands free for talking!",
+   "angry"
+  ],
+  "table_tennis": [
+   "Mamma mia, that ball hit the corner edge!",
+   "angry"
+  ],
+  "peeling_orange": [
+   "Blood orange slices deserve proper culinary respect.",
+   "love"
+  ],
+  "new_notebook": [
+   "Leather bound notebook looks like a historic novel.",
+   "love"
+  ],
+  "running_out_of_tape": [
+   "Why does the roll end right at the corner?!",
+   "angry"
+  ],
+  "missing_a_sneeze": [
+   "Look directly into the light to trigger it!",
+   "cool"
+  ],
+  "folding_fitted_sheet": [
+   "It looks like a deflated ravioli now!",
+   "angry"
+  ],
+  "countries_parallel_parki": [
+   "Bumper touches don't count as crashes, right?",
+   "cool"
   ]
  },
  "GB": {
@@ -5884,6 +6088,46 @@ LINES = {
   "popping_bubble_wrap": [
    "Most oddly satisfying pastime, delightfully calming.",
    "calm"
+  ],
+  "parallel_parking": [
+   "Apologies to the kerb, truly sorry!",
+   "shock"
+  ],
+  "opening_soda_can": [
+   "Gently now, do not splash on the rug!",
+   "shock"
+  ],
+  "ugly_sweater": [
+   "Mine features a knitted reindeer that squeaks loudly.",
+   "cool"
+  ],
+  "table_tennis": [
+   "Good show, top spin on that table tennis shot!",
+   "happy"
+  ],
+  "new_notebook": [
+   "Splendid stationery sets really brighten up rainy days.",
+   "happy"
+  ],
+  "running_out_of_tape": [
+   "Disaster! The present wrapping is half finished!",
+   "shock"
+  ],
+  "paper_cut": [
+   "A mild sting, but stiff upper lip prevails.",
+   "calm"
+  ],
+  "folding_fitted_sheet": [
+   "I shall simply hide it underneath the pillowcases.",
+   "calm"
+  ],
+  "riding_a_sled": [
+   "Mind the icy bush at the bottom, lads!",
+   "shock"
+  ],
+  "countries_parallel_parki": [
+   "I'll just circle the block five more times.",
+   "sleepy"
   ]
  },
  "ES": {
@@ -6202,6 +6446,18 @@ LINES = {
   "cold_lemonade": [
    "Add some fresh mint under this blazing sun!",
    "love"
+  ],
+  "learning_to_juggle": [
+   "Ole! Catching oranges in the afternoon sun!",
+   "happy"
+  ],
+  "peeling_orange": [
+   "Sweet citrus aroma filling the entire kitchen patio!",
+   "happy"
+  ],
+  "missing_a_sneeze": [
+   "Ahhh- choo... no, false alarm everybody!",
+   "shock"
   ]
  },
  "NL": {
@@ -6508,6 +6764,14 @@ LINES = {
   "flower_shop": [
    "Tulips in every single color of the rainbow!",
    "love"
+  ],
+  "learning_to_juggle": [
+   "Can I juggle while riding my bicycle?",
+   "cool"
+  ],
+  "countries_parallel_parki": [
+   "I'm just glad I brought my bike instead!",
+   "cool"
   ]
  },
  "SE": {
@@ -6882,6 +7146,18 @@ LINES = {
   "first_snowfall": [
    "Lighting cozy candles by the roaring fireplace now.",
    "love"
+  ],
+  "opening_soda_can": [
+   "It fizzed on my clean kitchen counter.",
+   "cry"
+  ],
+  "table_tennis": [
+   "Table tennis heritage runs in our winter blood!",
+   "happy"
+  ],
+  "folding_fitted_sheet": [
+   "Clear Swedish instructional diagrams show how it works.",
+   "cool"
   ]
  },
  "NO": {
@@ -7104,6 +7380,10 @@ LINES = {
   "first_snowfall": [
    "Time to strap on the skis immediately, hurray!",
    "happy"
+  ],
+  "riding_a_sled": [
+   "Ski wax on the wooden runners increases velocity.",
+   "cool"
   ]
  },
  "PL": {
@@ -7277,6 +7557,10 @@ LINES = {
   ],
   "flower_shop": [
    "An odd number of flowers brings good fortune!",
+   "calm"
+  ],
+  "peeling_orange": [
+   "Sticky hands, but the citrus taste is lovely.",
    "calm"
   ]
  },
@@ -7472,6 +7756,10 @@ LINES = {
   "pitching_a_tent": [
    "Every pole is color coded with precision engineering.",
    "calm"
+  ],
+  "learning_to_juggle": [
+   "Calculated arcs and synchronized parabolic motion.",
+   "cool"
   ]
  },
  "NG": {
@@ -7650,6 +7938,10 @@ LINES = {
   "countries_at_a_potluck": [
    "My spicy jollof rice is ready to eat!",
    "happy"
+  ],
+  "table_tennis": [
+   "Lightning reflexes, nobody beats my forehand smash!",
+   "cool"
   ]
  },
  "ID": {
@@ -7982,6 +8274,10 @@ LINES = {
   "cold_lemonade": [
    "Tart, chilled, and perfect right by the sea.",
    "happy"
+  ],
+  "peeling_orange": [
+   "Sun-ripened fruit tastes best under open skies.",
+   "cool"
   ]
  },
  "CO": {
@@ -8329,6 +8625,10 @@ LINES = {
   ],
   "umbrella_breaks": [
    "Running between awning shelters is faster anyway!",
+   "happy"
+  ],
+  "ugly_sweater": [
+   "Singing holiday songs in my bright neon sweater!",
    "happy"
   ]
  },
@@ -9180,6 +9480,38 @@ LINES = {
   "pet_store": [
    "Only the fanciest velvet cushion for my poodle.",
    "cool"
+  ],
+  "parallel_parking": [
+   "Voila, parking is an art of passion.",
+   "love"
+  ],
+  "ugly_sweater": [
+   "Aesthetic tragedy, but somehow it feels cozy.",
+   "cry"
+  ],
+  "table_tennis": [
+   "Spin the ball with elegant wrist motion.",
+   "love"
+  ],
+  "new_notebook": [
+   "Must use my finest fountain pen inside here.",
+   "cool"
+  ],
+  "running_out_of_tape": [
+   "Fold the wrapping paper origami style, no tape needed.",
+   "cool"
+  ],
+  "paper_cut": [
+   "Betrayed by the very poetry manuscript I wrote!",
+   "cry"
+  ],
+  "folding_fitted_sheet": [
+   "Linen fabric refuses to bend to geometric discipline.",
+   "love"
+  ],
+  "countries_parallel_parki": [
+   "Just tap gently, front and back, c'est bon!",
+   "happy"
   ]
  },
  "AR": {
@@ -9652,6 +9984,22 @@ LINES = {
   "popping_bubble_wrap": [
    "My fingers are popping at tournament speed!",
    "happy"
+  ],
+  "opening_soda_can": [
+   "Wait, grab a cute straw for the photo!",
+   "love"
+  ],
+  "table_tennis": [
+   "Super spin backhand smash, watch this speed!",
+   "cool"
+  ],
+  "new_notebook": [
+   "Pastel covers with adorable cartoon stickers inside!",
+   "happy"
+  ],
+  "paper_cut": [
+   "Quickly grabbing the emergency colorful cute bandages!",
+   "happy"
   ]
  },
  "IE": {
@@ -9746,6 +10094,10 @@ LINES = {
   "umbrella_breaks": [
    "Now it looks like a mini satellite dish!",
    "shock"
+  ],
+  "ugly_sweater": [
+   "Green with fluffy bells, I love holiday parties!",
+   "love"
   ]
  },
  "BE": {
@@ -10070,6 +10422,14 @@ LINES = {
   "popping_bubble_wrap": [
    "Peaceful silence ruined, yet I cannot stop.",
    "shock"
+  ],
+  "learning_to_juggle": [
+   "Too much eye contact with flying objects.",
+   "sleepy"
+  ],
+  "riding_a_sled": [
+   "Silent gliding through the frosty pine forest slope.",
+   "calm"
   ]
  },
  "AT": {
