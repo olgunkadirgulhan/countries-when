@@ -6590,6 +6590,135 @@
       "scene": "party",
       "kurgu": "classic",
       "seed": 174399
+    },
+    {
+      "id": "ewOJ0V635rU",
+      "date": "2026-12-14 08:53",
+      "kind": "episode",
+      "title": "Countryball Chaos Episode 27: How Countries React to 10 Situations 🌍",
+      "privacy": "public",
+      "situation": "episode",
+      "countries": []
+    },
+    {
+      "id": "ewOJ0V635rU",
+      "date": "2026-12-14 08:53",
+      "kind": "episode-part",
+      "situation": "countries_testing_a_new_",
+      "countries": [
+        "BR",
+        "JP",
+        "GB",
+        "IN"
+      ]
+    },
+    {
+      "id": "ewOJ0V635rU",
+      "date": "2026-12-14 08:53",
+      "kind": "episode-part",
+      "situation": "dinner",
+      "countries": [
+        "JP",
+        "TR",
+        "PL",
+        "DE"
+      ]
+    },
+    {
+      "id": "ewOJ0V635rU",
+      "date": "2026-12-14 08:53",
+      "kind": "episode-part",
+      "situation": "night_noise",
+      "countries": [
+        "CA",
+        "MX",
+        "US",
+        "IT"
+      ]
+    },
+    {
+      "id": "ewOJ0V635rU",
+      "date": "2026-12-14 08:53",
+      "kind": "episode-part",
+      "situation": "countries_burning_the_to",
+      "countries": [
+        "BR",
+        "DE",
+        "FR",
+        "IT"
+      ]
+    },
+    {
+      "id": "ewOJ0V635rU",
+      "date": "2026-12-14 08:53",
+      "kind": "episode-part",
+      "situation": "learning_to_ice_skate",
+      "countries": [
+        "NL",
+        "US",
+        "PH",
+        "BR"
+      ]
+    },
+    {
+      "id": "ewOJ0V635rU",
+      "date": "2026-12-14 08:53",
+      "kind": "episode-part",
+      "situation": "very_windy",
+      "countries": [
+        "JP",
+        "ES",
+        "IT",
+        "DE"
+      ]
+    },
+    {
+      "id": "ewOJ0V635rU",
+      "date": "2026-12-14 08:53",
+      "kind": "episode-part",
+      "situation": "untangling_headphones",
+      "countries": [
+        "JP",
+        "BR",
+        "DE",
+        "US"
+      ]
+    },
+    {
+      "id": "ewOJ0V635rU",
+      "date": "2026-12-14 08:53",
+      "kind": "episode-part",
+      "situation": "battery",
+      "countries": [
+        "KR",
+        "CH",
+        "CO",
+        "JP"
+      ]
+    },
+    {
+      "id": "ewOJ0V635rU",
+      "date": "2026-12-14 08:53",
+      "kind": "episode-part",
+      "situation": "shoes",
+      "countries": [
+        "TH",
+        "TR",
+        "FI",
+        "MX"
+      ]
+    },
+    {
+      "id": "ewOJ0V635rU",
+      "date": "2026-12-14 08:53",
+      "kind": "episode-part",
+      "situation": "countries_at_a_garage_sa",
+      "countries": [
+        "MX",
+        "JP",
+        "BR",
+        "FI"
+      ]
     }
   ]
 }
