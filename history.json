@@ -6737,6 +6737,23 @@
       "scene": "night",
       "kurgu": "five",
       "seed": 280956
+    },
+    {
+      "id": "bJvCI3R-xlY",
+      "date": "2026-12-14 18:39",
+      "kind": "short",
+      "title": "Countryballs: Countries In An Escape Room 😂 #countryballs",
+      "privacy": "public",
+      "situation": "in_an_escape_room",
+      "countries": [
+        "CA",
+        "JP",
+        "FR",
+        "DE"
+      ],
+      "scene": "party",
+      "kurgu": "classic",
+      "seed": 318006
     }
   ]
 }
