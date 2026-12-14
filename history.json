@@ -6719,6 +6719,24 @@
         "BR",
         "FI"
       ]
+    },
+    {
+      "id": "Ma-MDqI7Jcg",
+      "date": "2026-12-14 16:39",
+      "kind": "short",
+      "title": "5 Countryballs Trying On A Winter Coat 😂",
+      "privacy": "public",
+      "situation": "winter_coat",
+      "countries": [
+        "FI",
+        "PL",
+        "GR",
+        "CA",
+        "BR"
+      ],
+      "scene": "night",
+      "kurgu": "five",
+      "seed": 280956
     }
   ]
 }
