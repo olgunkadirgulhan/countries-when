@@ -6789,6 +6789,24 @@
       "scene": "park",
       "kurgu": "classic",
       "seed": 269295
+    },
+    {
+      "id": "GsLbage_q9o",
+      "date": "2026-12-15 18:38",
+      "kind": "short",
+      "title": "5 Countryballs Trying Yoga 😂",
+      "privacy": "public",
+      "situation": "trying_yoga",
+      "countries": [
+        "FI",
+        "CA",
+        "IN",
+        "US",
+        "IT"
+      ],
+      "scene": "city",
+      "kurgu": "five",
+      "seed": 965578
     }
   ]
 }
