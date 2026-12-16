@@ -6953,6 +6953,23 @@
         "SE",
         "BR"
       ]
+    },
+    {
+      "id": "kcFHUODv7cI",
+      "date": "2026-12-16 16:39",
+      "kind": "short",
+      "title": "Countryball Memes: Countries Finding Cash In Old Jeans 🤣",
+      "privacy": "public",
+      "situation": "cash_in_jeans",
+      "countries": [
+        "CA",
+        "JP",
+        "IE",
+        "GB"
+      ],
+      "scene": "party",
+      "kurgu": "classic",
+      "seed": 990251
     }
   ]
 }
