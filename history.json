@@ -6824,6 +6824,135 @@
       "scene": "office",
       "kurgu": "classic",
       "seed": 241990
+    },
+    {
+      "id": "wBkhavjjFtQ",
+      "date": "2026-12-16 09:09",
+      "kind": "episode",
+      "title": "Countries When... Meetings, Sunscreen Time, Birthday Party & More 😂 Countryball Episode 28",
+      "privacy": "public",
+      "situation": "episode",
+      "countries": []
+    },
+    {
+      "id": "wBkhavjjFtQ",
+      "date": "2026-12-16 09:09",
+      "kind": "episode-part",
+      "situation": "meeting",
+      "countries": [
+        "FR",
+        "MX",
+        "GB",
+        "SE"
+      ]
+    },
+    {
+      "id": "wBkhavjjFtQ",
+      "date": "2026-12-16 09:09",
+      "kind": "episode-part",
+      "situation": "wearing_sunscreen",
+      "countries": [
+        "IE",
+        "NL",
+        "ES",
+        "CA"
+      ]
+    },
+    {
+      "id": "wBkhavjjFtQ",
+      "date": "2026-12-16 09:09",
+      "kind": "episode-part",
+      "situation": "birthday",
+      "countries": [
+        "US",
+        "PL",
+        "KR",
+        "DE"
+      ]
+    },
+    {
+      "id": "wBkhavjjFtQ",
+      "date": "2026-12-16 09:09",
+      "kind": "episode-part",
+      "situation": "shopping",
+      "countries": [
+        "IN",
+        "DK",
+        "TR",
+        "MX"
+      ]
+    },
+    {
+      "id": "wBkhavjjFtQ",
+      "date": "2026-12-16 09:09",
+      "kind": "episode-part",
+      "situation": "playing_board_games",
+      "countries": [
+        "CH",
+        "DE",
+        "GB",
+        "KR"
+      ]
+    },
+    {
+      "id": "wBkhavjjFtQ",
+      "date": "2026-12-16 09:09",
+      "kind": "episode-part",
+      "situation": "countries_sweeping_the_f",
+      "countries": [
+        "ES",
+        "GB",
+        "PH",
+        "GR"
+      ]
+    },
+    {
+      "id": "wBkhavjjFtQ",
+      "date": "2026-12-16 09:09",
+      "kind": "episode-part",
+      "situation": "pets",
+      "countries": [
+        "JP",
+        "TR",
+        "NL",
+        "FR"
+      ]
+    },
+    {
+      "id": "wBkhavjjFtQ",
+      "date": "2026-12-16 09:09",
+      "kind": "episode-part",
+      "situation": "spotting_rainbow",
+      "countries": [
+        "NL",
+        "GB",
+        "TR",
+        "IE"
+      ]
+    },
+    {
+      "id": "wBkhavjjFtQ",
+      "date": "2026-12-16 09:09",
+      "kind": "episode-part",
+      "situation": "learning_to_ice_skate",
+      "countries": [
+        "BR",
+        "PH",
+        "IT",
+        "US"
+      ]
+    },
+    {
+      "id": "wBkhavjjFtQ",
+      "date": "2026-12-16 09:09",
+      "kind": "episode-part",
+      "situation": "lunchbreak",
+      "countries": [
+        "NG",
+        "ES",
+        "SE",
+        "BR"
+      ]
     }
   ]
 }
