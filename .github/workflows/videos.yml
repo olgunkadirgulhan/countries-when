@@ -6,6 +6,10 @@ on:
     - cron: "41 13-23 * * *"
   workflow_dispatch:
     inputs:
+      story:
+        description: stories.py içindeki hikâye kimliği (boş = sıradaki)
+        type: string
+        default: ""
       no_upload:
         description: Sadece render, yükleme yapma
         type: boolean
@@ -34,7 +38,7 @@ jobs:
       - id: g
         env:
           LOG_FILE: history.json
-          SLOTS: "16:30,18:30,20:30"   # 2026-11-02: günde 3 (yeni konu havuzu yetsin, tekrar yok); UTC 18-21 en iyi
+          SLOTS: "18:30"   # 2026-12-16 canlandırma testi: günde 1 hikâye (eskisi 16:30,18:30,20:30)
           HAS_YT: ${{ secrets.YT_REFRESH_TOKEN != '' && vars.LAUNCH == 'on' }}  # LAUNCH=on: seslendirme hazır olunca açılır
         # kanal bağlanana kadar zamanlı üretim yok (yoksa her saat boşuna render olur)
         run: |
@@ -53,6 +57,8 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+      # anlatıcı sesi: Kokoro (ücretsiz). torch 2.8'e sabit: 2.16 Kokoro'yu bozuyor
+      - run: pip install -q --extra-index-url https://download.pytorch.org/whl/cpu "torch==2.8.0" "kokoro>=0.9.4" soundfile "misaki[en]" "en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl"
       - name: Run pipeline
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
@@ -60,7 +66,7 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
           YT_CHANNEL_ID: ${{ secrets.YT_CHANNEL_ID }}
           YT_PRIVACY: ${{ vars.YT_PRIVACY }}
-        run: python run.py ${{ inputs.no_upload && '--no-upload' || '' }}
+        run: python run.py ${{ inputs.no_upload && '--no-upload' || '' }} ${{ inputs.story && format('--story {0}', inputs.story) || '' }}
       - name: Keep video for review
         if: always()
         uses: actions/upload-artifact@v5
