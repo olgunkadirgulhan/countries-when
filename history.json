@@ -6970,6 +6970,21 @@
       "scene": "party",
       "kurgu": "classic",
       "seed": 990251
+    },
+    {
+      "id": "UNgPjpUO3qs",
+      "date": "2026-12-17 18:40",
+      "kind": "short",
+      "title": "Canada and Denmark Fought a War With Whisky 🥃 #countryballs",
+      "privacy": "public",
+      "situation": "story:whisky_war",
+      "countries": [
+        "CA",
+        "DK"
+      ],
+      "scene": "snow",
+      "kurgu": "story",
+      "seed": 538248
     }
   ]
 }
