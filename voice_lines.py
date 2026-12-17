@@ -518,6 +518,14 @@ LINES = {
   "riding_a_sled": [
    "Down the snowy hill, pure winter joy, eh!",
    "happy"
+  ],
+  "brain_freeze": [
+   "Eh, it is just normal Canadian winter inside!",
+   "happy"
+  ],
+  "crunchy_leaves": [
+   "Maple leaves make the crunchiest sound ever!",
+   "love"
   ]
  },
  "BR": {
@@ -1152,6 +1160,14 @@ LINES = {
   "riding_a_sled": [
    "Snow is so cold, but this is incredible!",
    "shiver"
+  ],
+  "brain_freeze": [
+   "Acai is worth every frozen second, amigo!",
+   "love"
+  ],
+  "recorded_voice": [
+   "Sounds like a party is happening right here!",
+   "love"
   ]
  },
  "US": {
@@ -2074,6 +2090,22 @@ LINES = {
   "countries_parallel_parki": [
    "My truck needs three full spaces, minimum.",
    "cry"
+  ],
+  "brain_freeze": [
+   "Ate that mega slushie in three seconds flat!",
+   "cool"
+  ],
+  "crunchy_leaves": [
+   "Gotta jump directly into the giant pile!",
+   "happy"
+  ],
+  "recorded_voice": [
+   "Wait, do I actually say like that much?!",
+   "cry"
+  ],
+  "microwave_timer": [
+   "Stop it with one second left! Defused!",
+   "cool"
   ]
  },
  "TR": {
@@ -2412,6 +2444,10 @@ LINES = {
   "missing_a_sneeze": [
    "Take a deep breath of fresh mountain breeze!",
    "happy"
+  ],
+  "microwave_timer": [
+   "Real tea never touches this strange machine!",
+   "angry"
   ]
  },
  "JP": {
@@ -3198,6 +3234,22 @@ LINES = {
   "countries_parallel_parki": [
    "Reversing strictly by millimeter precision cameras now.",
    "calm"
+  ],
+  "brain_freeze": [
+   "Pressing tongue to roof of mouth immediately.",
+   "calm"
+  ],
+  "crunchy_leaves": [
+   "Autumn leaves bring such peaceful satisfaction.",
+   "calm"
+  ],
+  "recorded_voice": [
+   "Bowing politely while listening to my voicemail.",
+   "calm"
+  ],
+  "microwave_timer": [
+   "Bento box heated with precision and care.",
+   "calm"
   ]
  },
  "MX": {
@@ -3704,6 +3756,14 @@ LINES = {
   "running_out_of_tape": [
    "Ribbon tied around it works even better, amigo!",
    "happy"
+  ],
+  "brain_freeze": [
+   "The spicy mango popsicle got my brain!",
+   "cry"
+  ],
+  "microwave_timer": [
+   "The bowl is boiling, but food is cold!",
+   "shock"
   ]
  },
  "DE": {
@@ -4358,6 +4418,14 @@ LINES = {
   "countries_parallel_parki": [
    "Exactly seven centimeters from the curb. Perfection.",
    "calm"
+  ],
+  "brain_freeze": [
+   "Ice cream consumption must be precisely paced.",
+   "angry"
+  ],
+  "crunchy_leaves": [
+   "Sidewalk clearing regulations apply by eight am.",
+   "angry"
   ]
  },
  "IN": {
@@ -5382,6 +5450,22 @@ LINES = {
   "countries_parallel_parki": [
    "Bumper touches don't count as crashes, right?",
    "cool"
+  ],
+  "brain_freeze": [
+   "Mamma mia, my forehead is frozen solid!",
+   "shock"
+  ],
+  "crunchy_leaves": [
+   "Even our autumn footsteps have good rhythm!",
+   "cool"
+  ],
+  "recorded_voice": [
+   "Where are my hand gestures in this audio?!",
+   "angry"
+  ],
+  "microwave_timer": [
+   "A real chef uses a stovetop, always!",
+   "angry"
   ]
  },
  "GB": {
@@ -6128,6 +6212,18 @@ LINES = {
   "countries_parallel_parki": [
    "I'll just circle the block five more times.",
    "sleepy"
+  ],
+  "brain_freeze": [
+   "A momentary lapse in polite spoon pacing.",
+   "calm"
+  ],
+  "crunchy_leaves": [
+   "Splendid crunch, but mind the hidden puddles!",
+   "shock"
+  ],
+  "recorded_voice": [
+   "Good heavens, do I really sound that posh?",
+   "shock"
   ]
  },
  "ES": {
@@ -6458,6 +6554,10 @@ LINES = {
   "missing_a_sneeze": [
    "Ahhh- choo... no, false alarm everybody!",
    "shock"
+  ],
+  "recorded_voice": [
+   "I sound so loud and full of energy!",
+   "happy"
   ]
  },
  "NL": {
@@ -7158,6 +7258,10 @@ LINES = {
   "folding_fitted_sheet": [
    "Clear Swedish instructional diagrams show how it works.",
    "cool"
+  ],
+  "crunchy_leaves": [
+   "The ultimate autumn sound! Pure bliss!",
+   "love"
   ]
  },
  "NO": {
@@ -9512,6 +9616,14 @@ LINES = {
   "countries_parallel_parki": [
    "Just tap gently, front and back, c'est bon!",
    "happy"
+  ],
+  "crunchy_leaves": [
+   "A stylish stroll through golden chestnut leaves.",
+   "cool"
+  ],
+  "recorded_voice": [
+   "My charming accent is perfectly intact, no?",
+   "cool"
   ]
  },
  "AR": {
@@ -10000,6 +10112,14 @@ LINES = {
   "paper_cut": [
    "Quickly grabbing the emergency colorful cute bandages!",
    "happy"
+  ],
+  "recorded_voice": [
+   "Need audio filters immediately on this clip!",
+   "shock"
+  ],
+  "microwave_timer": [
+   "Hurry up, instant ramen waits for nobody!",
+   "cry"
   ]
  },
  "IE": {

@@ -6590,5 +6590,153 @@
     "cool"
    ]
   }
+ },
+ "brain_freeze": {
+  "title": "COUNTRIES GETTING BRAIN FREEZE",
+  "scene": "sun",
+  "name": "Brain Freeze",
+  "lines": {
+   "US": [
+    "Ate that mega slushie in three seconds flat!",
+    "cool"
+   ],
+   "IT": [
+    "Mamma mia, my forehead is frozen solid!",
+    "shock"
+   ],
+   "JP": [
+    "Pressing tongue to roof of mouth immediately.",
+    "calm"
+   ],
+   "CA": [
+    "Eh, it is just normal Canadian winter inside!",
+    "happy"
+   ],
+   "MX": [
+    "The spicy mango popsicle got my brain!",
+    "cry"
+   ],
+   "GB": [
+    "A momentary lapse in polite spoon pacing.",
+    "calm"
+   ],
+   "BR": [
+    "Acai is worth every frozen second, amigo!",
+    "love"
+   ],
+   "DE": [
+    "Ice cream consumption must be precisely paced.",
+    "angry"
+   ]
+  }
+ },
+ "crunchy_leaves": {
+  "title": "COUNTRIES STEPPING ON CRUNCHY LEAVES",
+  "scene": "park",
+  "name": "Crunchy Leaves",
+  "lines": {
+   "SE": [
+    "The ultimate autumn sound! Pure bliss!",
+    "love"
+   ],
+   "FR": [
+    "A stylish stroll through golden chestnut leaves.",
+    "cool"
+   ],
+   "JP": [
+    "Autumn leaves bring such peaceful satisfaction.",
+    "calm"
+   ],
+   "US": [
+    "Gotta jump directly into the giant pile!",
+    "happy"
+   ],
+   "GB": [
+    "Splendid crunch, but mind the hidden puddles!",
+    "shock"
+   ],
+   "DE": [
+    "Sidewalk clearing regulations apply by eight am.",
+    "angry"
+   ],
+   "CA": [
+    "Maple leaves make the crunchiest sound ever!",
+    "love"
+   ],
+   "IT": [
+    "Even our autumn footsteps have good rhythm!",
+    "cool"
+   ]
+  }
+ },
+ "recorded_voice": {
+  "title": "COUNTRIES HEARING THEIR OWN RECORDED VOICE",
+  "scene": "living",
+  "name": "Recorded Voice",
+  "lines": {
+   "GB": [
+    "Good heavens, do I really sound that posh?",
+    "shock"
+   ],
+   "US": [
+    "Wait, do I actually say like that much?!",
+    "cry"
+   ],
+   "IT": [
+    "Where are my hand gestures in this audio?!",
+    "angry"
+   ],
+   "JP": [
+    "Bowing politely while listening to my voicemail.",
+    "calm"
+   ],
+   "ES": [
+    "I sound so loud and full of energy!",
+    "happy"
+   ],
+   "FR": [
+    "My charming accent is perfectly intact, no?",
+    "cool"
+   ],
+   "BR": [
+    "Sounds like a party is happening right here!",
+    "love"
+   ],
+   "KR": [
+    "Need audio filters immediately on this clip!",
+    "shock"
+   ]
+  }
+ },
+ "microwave_timer": {
+  "title": "COUNTRIES WAITING FOR THE MICROWAVE",
+  "scene": "kitchen",
+  "name": "Microwave Timer",
+  "lines": {
+   "IT": [
+    "A real chef uses a stovetop, always!",
+    "angry"
+   ],
+   "US": [
+    "Stop it with one second left! Defused!",
+    "cool"
+   ],
+   "KR": [
+    "Hurry up, instant ramen waits for nobody!",
+    "cry"
+   ],
+   "JP": [
+    "Bento box heated with precision and care.",
+    "calm"
+   ],
+   "MX": [
+    "The bowl is boiling, but food is cold!",
+    "shock"
+   ],
+   "TR": [
+    "Real tea never touches this strange machine!",
+    "angry"
+   ]
+  }
  }
 }
