@@ -6985,6 +6985,22 @@
       "scene": "snow",
       "kurgu": "story",
       "seed": 538248
+    },
+    {
+      "id": "Q-tZ_ASHOJg",
+      "date": "2026-12-18 18:40",
+      "kind": "short",
+      "title": "The Night Sweden Switched Sides of the Road 🚗 #countryballs",
+      "privacy": "public",
+      "situation": "story:dagen_h",
+      "countries": [
+        "SE",
+        "NO",
+        "FI"
+      ],
+      "scene": "city",
+      "kurgu": "story",
+      "seed": 912867
     }
   ]
 }
