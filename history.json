@@ -7001,6 +7001,20 @@
       "scene": "city",
       "kurgu": "story",
       "seed": 912867
+    },
+    {
+      "id": "gO-Uw_HDrSU",
+      "date": "2026-12-19 18:40",
+      "kind": "short",
+      "title": "The $18 Million Maple Syrup Heist 🍁 #countryballs",
+      "privacy": "public",
+      "situation": "story:syrup_heist",
+      "countries": [
+        "CA"
+      ],
+      "scene": "market",
+      "kurgu": "story",
+      "seed": 490573
     }
   ]
 }
