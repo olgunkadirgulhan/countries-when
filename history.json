@@ -7015,6 +7015,21 @@
       "scene": "market",
       "kurgu": "story",
       "seed": 490573
+    },
+    {
+      "id": "47W3pn2X2Yo",
+      "date": "2026-12-20 18:39",
+      "kind": "short",
+      "title": "Norway Tried to Gift Finland a Mountain 🎁 #countryballs",
+      "privacy": "public",
+      "situation": "story:mountain_gift",
+      "countries": [
+        "FI",
+        "NO"
+      ],
+      "scene": "snow",
+      "kurgu": "story",
+      "seed": 302488
     }
   ]
 }
