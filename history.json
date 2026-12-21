@@ -7030,6 +7030,21 @@
       "scene": "snow",
       "kurgu": "story",
       "seed": 302488
+    },
+    {
+      "id": "hHiQbXXSepU",
+      "date": "2026-12-21 18:40",
+      "kind": "short",
+      "title": "This Penguin Is a General in Norway's Guard 🐧 #countryballs",
+      "privacy": "public",
+      "situation": "story:penguin",
+      "countries": [
+        "NO",
+        "GB"
+      ],
+      "scene": "snow",
+      "kurgu": "story",
+      "seed": 937704
     }
   ]
 }
