@@ -38,7 +38,7 @@ jobs:
       - id: g
         env:
           LOG_FILE: history.json
-          SLOTS: "18:30"   # 2026-12-16 canlandırma testi: günde 1 hikâye (eskisi 16:30,18:30,20:30)
+          SLOTS: "16:30,18:30,20:30"   # 12-22 klasik kısa formata dönüldü (hikâye testi 1-7 izlenme)
           HAS_YT: ${{ secrets.YT_REFRESH_TOKEN != '' && vars.LAUNCH == 'on' }}  # LAUNCH=on: seslendirme hazır olunca açılır
         # kanal bağlanana kadar zamanlı üretim yok (yoksa her saat boşuna render olur)
         run: |

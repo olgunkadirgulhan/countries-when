@@ -140,7 +140,7 @@ def main():
     no_upload = '--no-upload' in sys.argv
     hist = load(); rnd = random.Random()
     sid = sys.argv[sys.argv.index('--story') + 1] if '--story' in sys.argv else ''
-    st = story.by_id(sid) if sid else (None if '--classic' in sys.argv else story.next_story(hist))
+    st = story.by_id(sid) if sid else (story.next_story(hist) if '--story-mode' in sys.argv else None)  # 12-22: hikâye testi tutmadı (1-7 izlenme) → klasik kısa format
     if st:   # önce sıradaki hikâye; hepsi bitince eski format devam eder
         plan = dict(situation=f"story:{st['id']}", countries=story.countries(st), scene=st['beats'][0]['bg'], kurgu='story', seed=rnd.randrange(10 ** 6))
         title, desc, tags = story_metadata(st)
