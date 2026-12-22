@@ -7063,6 +7063,23 @@
       "scene": "stadium",
       "kurgu": "five",
       "seed": 257934
+    },
+    {
+      "id": "6aiKcZNW0dA",
+      "date": "2026-12-22 18:40",
+      "kind": "short",
+      "title": "POV: Countries Adjusting Blinds 😂 #countryballs",
+      "privacy": "public",
+      "situation": "countries_adjusting_blin",
+      "countries": [
+        "GR",
+        "TH",
+        "SE",
+        "NO"
+      ],
+      "scene": "sun",
+      "kurgu": "classic",
+      "seed": 533890
     }
   ]
 }
