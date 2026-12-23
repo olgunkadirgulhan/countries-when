@@ -10,6 +10,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 import balls  # noqa: E402
 import story  # noqa: E402
+from studio3d import show  # noqa: E402
 
 HISTORY = HERE / 'history.json'
 # ABD/İngilizce izleyici: büyük izleyici kitlesi olan ülkeler daha sık
@@ -154,7 +155,7 @@ def main():
     key = datetime.now(timezone.utc).strftime('%Y%m%d-%H%M%S')
     print(f'plan: {plan}\ntitle: {title}', flush=True)
     out = HERE / 'output' / key
-    mp4 = story.render(st, plan['seed'], out, '--fake-voice' in sys.argv) if st else balls.render_video(plan, str(out))
+    mp4 = story.render(st, plan['seed'], out, '--fake-voice' in sys.argv) if st else (show.render(plan, out, balls, len(hist['videos'])) or balls.render_video(plan, str(out)))
     (out / 'meta.json').write_text(json.dumps(dict(plan=plan, title=title, description=desc, tags=tags), indent=2))
     if no_upload:
         print('render ok (yükleme yok):', mp4); return

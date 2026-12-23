@@ -48,10 +48,12 @@ jobs:
   make:
     needs: guard
     if: always() && ((github.event_name != 'schedule' && !inputs.auto) || needs.guard.outputs.go == '1')
-    runs-on: ubuntu-24.04
-    timeout-minutes: 60
+    runs-on: ubuntu-24.04   # 3D: software GPU, about 1 minute of work per second of video
+    timeout-minutes: 200
     steps:
       - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
@@ -59,8 +61,15 @@ jobs:
       - run: pip install -r requirements.txt
       # anlatıcı sesi: Kokoro (ücretsiz). torch 2.8'e sabit: 2.16 Kokoro'yu bozuyor
       - run: pip install -q --extra-index-url https://download.pytorch.org/whl/cpu "torch==2.8.0" "kokoro>=0.9.4" soundfile "misaki[en]" "en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl"
+      - if: vars.ENGINE3D && vars.ENGINE3D != 'off'
+        run: npm i --no-save --no-audit --no-fund playwright@1.56   # 3D engine runs in the preinstalled Chrome
       - name: Run pipeline
         env:
+          ENGINE3D: ${{ vars.ENGINE3D }}
+          ENGINE3D_FROM: ${{ vars.ENGINE3D_FROM }}
+          FS_EMAIL: ${{ secrets.FS_EMAIL }}
+          FS_PW: ${{ secrets.FS_PW }}
+          KALITE: "1080,1,24"
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
