@@ -7115,6 +7115,24 @@
       "kurgu": "crown",
       "seed": 711785,
       "winner": 1
+    },
+    {
+      "id": "UxuR9tDU42s",
+      "date": "2026-12-23 19:01",
+      "kind": "short",
+      "title": "Countries Untangling Christmas Lights (Best Answer?) 👑 #countryballs",
+      "privacy": "public",
+      "situation": "untangling_lights",
+      "countries": [
+        "PH",
+        "SE",
+        "IT",
+        "GB"
+      ],
+      "scene": "park",
+      "kurgu": "crown",
+      "seed": 179283,
+      "winner": 1
     }
   ]
 }
