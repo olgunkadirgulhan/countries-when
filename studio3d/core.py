@@ -60,6 +60,8 @@ def font(sz): return ImageFont.truetype(str(HERE / 'font.ttf'), sz)
 def banner(text, bg='#17102e', ink='#ffffff', w=980, sz=62):
     """Slim title strip for the top of the screen"""
     S = 2; d = ImageDraw.Draw(Image.new('RGBA', (8, 8))); L = [text]; f = font(sz * S)
+    f1 = fit(d, text, sz * S, (w - 70) * S)      # one line if it stays readable: a two-line title touches the country name below it
+    if f1.size >= 40 * S: f = f1; sz = f1.size // S
     if d.textlength(text, font=f) > (w - 70) * S:
         q = text.split(); k = min(range(1, len(q)), key=lambda i: abs(len(' '.join(q[:i])) - len(' '.join(q[i:])))) if len(q) > 1 else 0; L = [' '.join(q[:k]), ' '.join(q[k:])] if k else [text]
     f = min((fit(d, l, sz * S, (w - 70) * S) for l in L), key=lambda x: x.size); lh = int(f.size * 1.2); h = lh * len(L) + 44 * S
