@@ -7133,6 +7133,23 @@
       "kurgu": "crown",
       "seed": 179283,
       "winner": 1
+    },
+    {
+      "id": "X8a6zBizWC0",
+      "date": "2026-12-23 20:53",
+      "kind": "short",
+      "title": "Countries At The Laundromat 🌍 #countryballs",
+      "privacy": "public",
+      "situation": "laundromat",
+      "countries": [
+        "FR",
+        "CA",
+        "KR",
+        "DE"
+      ],
+      "scene": "city",
+      "kurgu": "classic",
+      "seed": 760601
     }
   ]
 }
