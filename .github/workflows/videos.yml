@@ -59,6 +59,7 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -r requirements.txt
+      - run: pip install -q imageio-ffmpeg && F="$(python -c 'import imageio_ffmpeg as i; print(i.get_ffmpeg_exe())')" && sudo mkdir -p /usr/local/bin && sudo ln -sf "$F" /usr/local/bin/ffmpeg && ffmpeg -version | head -1
       # anlatıcı sesi: Kokoro (ücretsiz). torch 2.8'e sabit: 2.16 Kokoro'yu bozuyor
       - run: pip install -q --extra-index-url https://download.pytorch.org/whl/cpu "torch==2.8.0" "kokoro>=0.9.4" soundfile "misaki[en]" "en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl"
       - if: vars.ENGINE3D && vars.ENGINE3D != 'off'
