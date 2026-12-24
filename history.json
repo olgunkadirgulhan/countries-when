@@ -7150,6 +7150,24 @@
       "scene": "city",
       "kurgu": "classic",
       "seed": 760601
+    },
+    {
+      "id": "VmMaOtV17-E",
+      "date": "2026-12-24 16:52",
+      "kind": "short",
+      "title": "Countryballs Ironing Clothes: Who Wins? 👑",
+      "privacy": "public",
+      "situation": "countries_ironing_clothe",
+      "countries": [
+        "JP",
+        "IT",
+        "SE",
+        "BR"
+      ],
+      "scene": "office",
+      "kurgu": "crown",
+      "seed": 993122,
+      "winner": 1
     }
   ]
 }
