@@ -7168,6 +7168,24 @@
       "kurgu": "crown",
       "seed": 993122,
       "winner": 1
+    },
+    {
+      "id": "pVZwjMOElhY",
+      "date": "2026-12-24 19:00",
+      "kind": "short",
+      "title": "Countries Parallel Parking: 5 Countries React 🌍 #countryballs",
+      "privacy": "public",
+      "situation": "parallel_parking",
+      "countries": [
+        "IN",
+        "CA",
+        "IT",
+        "JP",
+        "FR"
+      ],
+      "scene": "kitchen",
+      "kurgu": "five",
+      "seed": 428276
     }
   ]
 }
