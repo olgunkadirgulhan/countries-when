@@ -526,6 +526,22 @@ LINES = {
   "crunchy_leaves": [
    "Maple leaves make the crunchiest sound ever!",
    "love"
+  ],
+  "sorting_recycling": [
+   "Sorry! Did I put the cardboard in wrong?",
+   "cry"
+  ],
+  "pizza_arrives": [
+   "I brought maple syrup just in case, eh?",
+   "cool"
+  ],
+  "at_skate_park": [
+   "Is it okay if I wear full hockey pads?",
+   "shiver"
+  ],
+  "entering_ac_room": [
+   "Feels like a mild summer breeze to me!",
+   "happy"
   ]
  },
  "BR": {
@@ -1168,6 +1184,26 @@ LINES = {
   "recorded_voice": [
    "Sounds like a party is happening right here!",
    "love"
+  ],
+  "spotting_stray_cat": [
+   "It is so cute! Let us name it!",
+   "happy"
+  ],
+  "pizza_arrives": [
+   "Needs chocolate and green peas on top now!",
+   "love"
+  ],
+  "at_skate_park": [
+   "Music up! Time for samba on skateboard wheels!",
+   "happy"
+  ],
+  "decorating_holidays": [
+   "Summer holidays mean decorating in flip-flops!",
+   "cool"
+  ],
+  "entering_ac_room": [
+   "Turn it down! I am freezing to death!",
+   "cry"
   ]
  },
  "US": {
@@ -2106,6 +2142,26 @@ LINES = {
   "microwave_timer": [
    "Stop it with one second left! Defused!",
    "cool"
+  ],
+  "spotting_stray_cat": [
+   "Can I take it home right now?!",
+   "cool"
+  ],
+  "sorting_recycling": [
+   "Wait, does this pizza box count as paper?",
+   "shock"
+  ],
+  "pizza_arrives": [
+   "I got extra cheese and three dipping sauces!",
+   "happy"
+  ],
+  "at_skate_park": [
+   "Watch this kickflip! Totally nailed it, guys!",
+   "cool"
+  ],
+  "decorating_holidays": [
+   "More lights! The roof must be seen from space!",
+   "happy"
   ]
  },
  "TR": {
@@ -2448,6 +2504,10 @@ LINES = {
   "microwave_timer": [
    "Real tea never touches this strange machine!",
    "angry"
+  ],
+  "spotting_stray_cat": [
+   "I have prepared three full bowls of food!",
+   "happy"
   ]
  },
  "JP": {
@@ -3250,6 +3310,22 @@ LINES = {
   "microwave_timer": [
    "Bento box heated with precision and care.",
    "calm"
+  ],
+  "spotting_stray_cat": [
+   "Psh psh psh! Please come say hi!",
+   "love"
+  ],
+  "sorting_recycling": [
+   "I washed and folded every milk carton perfectly.",
+   "cool"
+  ],
+  "pizza_arrives": [
+   "The crust is folded so neatly and gracefully.",
+   "calm"
+  ],
+  "at_skate_park": [
+   "I calculated the exact angle for landing safely.",
+   "calm"
   ]
  },
  "MX": {
@@ -3764,6 +3840,18 @@ LINES = {
   "microwave_timer": [
    "The bowl is boiling, but food is cold!",
    "shock"
+  ],
+  "spotting_stray_cat": [
+   "Hold on, I have a tiny hat for it!",
+   "cool"
+  ],
+  "at_skate_park": [
+   "Do a flip over my taco stand next!",
+   "cool"
+  ],
+  "decorating_holidays": [
+   "Bring out the piñata! Let the party begin!",
+   "cool"
   ]
  },
  "DE": {
@@ -4426,6 +4514,18 @@ LINES = {
   "crunchy_leaves": [
    "Sidewalk clearing regulations apply by eight am.",
    "angry"
+  ],
+  "sorting_recycling": [
+   "Paper goes here, plastics strictly in bin three!",
+   "angry"
+  ],
+  "pizza_arrives": [
+   "We must divide this into eight equal segments.",
+   "calm"
+  ],
+  "decorating_holidays": [
+   "Real candles on the tree, precisely placed!",
+   "shock"
   ]
  },
  "IN": {
@@ -4792,6 +4892,10 @@ LINES = {
   "countries_parallel_parki": [
    "Plenty of room, keep coming, keep coming!",
    "happy"
+  ],
+  "entering_ac_room": [
+   "Ah, this cool breeze is pure heaven!",
+   "love"
   ]
  },
  "IT": {
@@ -5465,6 +5569,14 @@ LINES = {
   ],
   "microwave_timer": [
    "A real chef uses a stovetop, always!",
+   "angry"
+  ],
+  "spotting_stray_cat": [
+   "Ah, majestic creature! Truly a philosopher cat.",
+   "love"
+  ],
+  "pizza_arrives": [
+   "Wait! Who requested pineapple on this sacred pie?!",
    "angry"
   ]
  },
@@ -6224,6 +6336,14 @@ LINES = {
   "recorded_voice": [
    "Good heavens, do I really sound that posh?",
    "shock"
+  ],
+  "spotting_stray_cat": [
+   "Pardon me, little fellow, care for tea?",
+   "calm"
+  ],
+  "decorating_holidays": [
+   "A modest paper star will do nicely, thanks.",
+   "calm"
   ]
  },
  "ES": {
@@ -6558,6 +6678,14 @@ LINES = {
   "recorded_voice": [
    "I sound so loud and full of energy!",
    "happy"
+  ],
+  "pizza_arrives": [
+   "Pass three slices immediately, I am starving!",
+   "shock"
+  ],
+  "entering_ac_room": [
+   "Ah, sweet relief from the blazing afternoon sun!",
+   "happy"
   ]
  },
  "NL": {
@@ -6872,6 +7000,14 @@ LINES = {
   "countries_parallel_parki": [
    "I'm just glad I brought my bike instead!",
    "cool"
+  ],
+  "sorting_recycling": [
+   "Simple! Just cycle it all to the depot!",
+   "happy"
+  ],
+  "at_skate_park": [
+   "Can I try this ramp on my bicycle?",
+   "shock"
   ]
  },
  "SE": {
@@ -7262,6 +7398,14 @@ LINES = {
   "crunchy_leaves": [
    "The ultimate autumn sound! Pure bliss!",
    "love"
+  ],
+  "sorting_recycling": [
+   "We recycled ninety-nine percent of everything already!",
+   "happy"
+  ],
+  "decorating_holidays": [
+   "Place the straw goat near the fireplace now.",
+   "happy"
   ]
  },
  "NO": {
@@ -7863,6 +8007,10 @@ LINES = {
   ],
   "learning_to_juggle": [
    "Calculated arcs and synchronized parabolic motion.",
+   "cool"
+  ],
+  "sorting_recycling": [
+   "Schedule is precise: pickup at eight sharp daily.",
    "cool"
   ]
  },
@@ -8734,6 +8882,10 @@ LINES = {
   "ugly_sweater": [
    "Singing holiday songs in my bright neon sweater!",
    "happy"
+  ],
+  "decorating_holidays": [
+   "We started decorating back in September, you know!",
+   "love"
   ]
  },
  "VN": {
@@ -9110,6 +9262,10 @@ LINES = {
   "noodle_bar": [
    "Extra chili flakes and lime juice on top!",
    "cool"
+  ],
+  "entering_ac_room": [
+   "Brrr! Why is it sub-zero in here?!",
+   "shiver"
   ]
  },
  "FR": {
@@ -9624,6 +9780,10 @@ LINES = {
   "recorded_voice": [
    "My charming accent is perfectly intact, no?",
    "cool"
+  ],
+  "sorting_recycling": [
+   "This elegant bottle deserves its own glass bin.",
+   "calm"
   ]
  },
  "AR": {
@@ -10120,6 +10280,10 @@ LINES = {
   "microwave_timer": [
    "Hurry up, instant ramen waits for nobody!",
    "cry"
+  ],
+  "pizza_arrives": [
+   "Add sweet potato mousse around the edge!",
+   "happy"
   ]
  },
  "IE": {
@@ -10550,6 +10714,18 @@ LINES = {
   "riding_a_sled": [
    "Silent gliding through the frosty pine forest slope.",
    "calm"
+  ],
+  "spotting_stray_cat": [
+   "It is looking at me. What do I do?",
+   "shock"
+  ],
+  "at_skate_park": [
+   "I will watch quietly from behind this tree.",
+   "sleepy"
+  ],
+  "entering_ac_room": [
+   "Finally, room temperature is set to comfortable cold.",
+   "cool"
   ]
  },
  "AT": {

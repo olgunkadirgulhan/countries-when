@@ -6738,5 +6738,223 @@
     "angry"
    ]
   }
+ },
+ "spotting_stray_cat": {
+  "title": "COUNTRIES SPOTTING A STRAY CAT",
+  "scene": "city",
+  "name": "Stray Cat",
+  "lines": {
+   "JP": [
+    "Psh psh psh! Please come say hi!",
+    "love"
+   ],
+   "TR": [
+    "I have prepared three full bowls of food!",
+    "happy"
+   ],
+   "US": [
+    "Can I take it home right now?!",
+    "cool"
+   ],
+   "GB": [
+    "Pardon me, little fellow, care for tea?",
+    "calm"
+   ],
+   "BR": [
+    "It is so cute! Let us name it!",
+    "happy"
+   ],
+   "MX": [
+    "Hold on, I have a tiny hat for it!",
+    "cool"
+   ],
+   "FI": [
+    "It is looking at me. What do I do?",
+    "shock"
+   ],
+   "IT": [
+    "Ah, majestic creature! Truly a philosopher cat.",
+    "love"
+   ]
+  }
+ },
+ "sorting_recycling": {
+  "title": "COUNTRIES SORTING THE RECYCLING",
+  "scene": "kitchen",
+  "name": "Sorting Recycling",
+  "lines": {
+   "DE": [
+    "Paper goes here, plastics strictly in bin three!",
+    "angry"
+   ],
+   "JP": [
+    "I washed and folded every milk carton perfectly.",
+    "cool"
+   ],
+   "SE": [
+    "We recycled ninety-nine percent of everything already!",
+    "happy"
+   ],
+   "US": [
+    "Wait, does this pizza box count as paper?",
+    "shock"
+   ],
+   "FR": [
+    "This elegant bottle deserves its own glass bin.",
+    "calm"
+   ],
+   "CA": [
+    "Sorry! Did I put the cardboard in wrong?",
+    "cry"
+   ],
+   "NL": [
+    "Simple! Just cycle it all to the depot!",
+    "happy"
+   ],
+   "CH": [
+    "Schedule is precise: pickup at eight sharp daily.",
+    "cool"
+   ]
+  }
+ },
+ "pizza_arrives": {
+  "title": "COUNTRIES WHEN THE PIZZA ARRIVES",
+  "scene": "living",
+  "name": "Pizza Delivery",
+  "lines": {
+   "IT": [
+    "Wait! Who requested pineapple on this sacred pie?!",
+    "angry"
+   ],
+   "US": [
+    "I got extra cheese and three dipping sauces!",
+    "happy"
+   ],
+   "CA": [
+    "I brought maple syrup just in case, eh?",
+    "cool"
+   ],
+   "BR": [
+    "Needs chocolate and green peas on top now!",
+    "love"
+   ],
+   "JP": [
+    "The crust is folded so neatly and gracefully.",
+    "calm"
+   ],
+   "ES": [
+    "Pass three slices immediately, I am starving!",
+    "shock"
+   ],
+   "DE": [
+    "We must divide this into eight equal segments.",
+    "calm"
+   ],
+   "KR": [
+    "Add sweet potato mousse around the edge!",
+    "happy"
+   ]
+  }
+ },
+ "at_skate_park": {
+  "title": "COUNTRIES AT THE SKATE PARK",
+  "scene": "park",
+  "name": "Skate Park",
+  "lines": {
+   "US": [
+    "Watch this kickflip! Totally nailed it, guys!",
+    "cool"
+   ],
+   "BR": [
+    "Music up! Time for samba on skateboard wheels!",
+    "happy"
+   ],
+   "NL": [
+    "Can I try this ramp on my bicycle?",
+    "shock"
+   ],
+   "JP": [
+    "I calculated the exact angle for landing safely.",
+    "calm"
+   ],
+   "MX": [
+    "Do a flip over my taco stand next!",
+    "cool"
+   ],
+   "CA": [
+    "Is it okay if I wear full hockey pads?",
+    "shiver"
+   ],
+   "FI": [
+    "I will watch quietly from behind this tree.",
+    "sleepy"
+   ]
+  }
+ },
+ "decorating_holidays": {
+  "title": "COUNTRIES DECORATING FOR THE HOLIDAYS",
+  "scene": "living",
+  "name": "Holiday Decor",
+  "lines": {
+   "US": [
+    "More lights! The roof must be seen from space!",
+    "happy"
+   ],
+   "GB": [
+    "A modest paper star will do nicely, thanks.",
+    "calm"
+   ],
+   "DE": [
+    "Real candles on the tree, precisely placed!",
+    "shock"
+   ],
+   "MX": [
+    "Bring out the piñata! Let the party begin!",
+    "cool"
+   ],
+   "PH": [
+    "We started decorating back in September, you know!",
+    "love"
+   ],
+   "SE": [
+    "Place the straw goat near the fireplace now.",
+    "happy"
+   ],
+   "BR": [
+    "Summer holidays mean decorating in flip-flops!",
+    "cool"
+   ]
+  }
+ },
+ "entering_ac_room": {
+  "title": "COUNTRIES ENTERING AN AIR-CONDITIONED ROOM",
+  "scene": "office",
+  "name": "Cold AC Room",
+  "lines": {
+   "ES": [
+    "Ah, sweet relief from the blazing afternoon sun!",
+    "happy"
+   ],
+   "TH": [
+    "Brrr! Why is it sub-zero in here?!",
+    "shiver"
+   ],
+   "FI": [
+    "Finally, room temperature is set to comfortable cold.",
+    "cool"
+   ],
+   "BR": [
+    "Turn it down! I am freezing to death!",
+    "cry"
+   ],
+   "CA": [
+    "Feels like a mild summer breeze to me!",
+    "happy"
+   ],
+   "IN": [
+    "Ah, this cool breeze is pure heaven!",
+    "love"
+   ]
+  }
  }
 }
