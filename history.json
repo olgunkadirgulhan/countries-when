@@ -7203,6 +7203,24 @@
       "scene": "night",
       "kurgu": "classic",
       "seed": 672439
+    },
+    {
+      "id": "sPZIU2aZMTE",
+      "date": "2026-12-25 16:40",
+      "kind": "short",
+      "title": "Countries Charging All Devices (Best Answer?) 👑 #countryballs",
+      "privacy": "public",
+      "situation": "countries_charging_all_d",
+      "countries": [
+        "SE",
+        "NO",
+        "IN",
+        "JP"
+      ],
+      "scene": "airport",
+      "kurgu": "crown",
+      "seed": 374286,
+      "winner": 3
     }
   ]
 }
