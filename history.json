@@ -7238,6 +7238,24 @@
       "scene": "market",
       "kurgu": "classic",
       "seed": 654772
+    },
+    {
+      "id": "gfiook_-Jm0",
+      "date": "2026-12-25 22:07",
+      "kind": "short",
+      "title": "POV: 5 Countries At A Concert 🌍 #countryballs",
+      "privacy": "public",
+      "situation": "countries_at_a_concert",
+      "countries": [
+        "GB",
+        "BR",
+        "US",
+        "FI",
+        "KR"
+      ],
+      "scene": "party",
+      "kurgu": "five",
+      "seed": 576075
     }
   ]
 }
