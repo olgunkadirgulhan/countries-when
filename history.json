@@ -7256,6 +7256,24 @@
       "scene": "party",
       "kurgu": "five",
       "seed": 576075
+    },
+    {
+      "id": "uw_0_agMp88",
+      "date": "2026-12-26 17:01",
+      "kind": "short",
+      "title": "5 Countryballs At An All-You-Can-Eat Buffet 😂",
+      "privacy": "public",
+      "situation": "all_you_can_eat_buffet",
+      "countries": [
+        "DE",
+        "BR",
+        "US",
+        "JP",
+        "FR"
+      ],
+      "scene": "kitchen",
+      "kurgu": "five",
+      "seed": 614634
     }
   ]
 }
