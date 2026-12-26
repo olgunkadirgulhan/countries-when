@@ -7274,6 +7274,23 @@
       "scene": "kitchen",
       "kurgu": "five",
       "seed": 614634
+    },
+    {
+      "id": "5mPRNmI5l9Y",
+      "date": "2026-12-26 18:58",
+      "kind": "short",
+      "title": "Countries Stepping On Crunchy Leaves (Which One Are You?) #countryballs",
+      "privacy": "public",
+      "situation": "crunchy_leaves",
+      "countries": [
+        "FR",
+        "SE",
+        "JP",
+        "GB"
+      ],
+      "scene": "living",
+      "kurgu": "classic",
+      "seed": 669829
     }
   ]
 }
