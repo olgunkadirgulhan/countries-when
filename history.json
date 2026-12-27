@@ -7308,6 +7308,24 @@
       "scene": "market",
       "kurgu": "classic",
       "seed": 17068
+    },
+    {
+      "id": "mvtx6TyCCko",
+      "date": "2026-12-27 17:08",
+      "kind": "short",
+      "title": "POV: 5 Countries Wearing New Shoes 🌍 #countryballs",
+      "privacy": "public",
+      "situation": "wearing_new_shoes",
+      "countries": [
+        "CA",
+        "IT",
+        "JP",
+        "GB",
+        "FI"
+      ],
+      "scene": "city",
+      "kurgu": "five",
+      "seed": 339615
     }
   ]
 }
