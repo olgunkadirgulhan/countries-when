@@ -7343,6 +7343,24 @@
       "scene": "park",
       "kurgu": "classic",
       "seed": 947152
+    },
+    {
+      "id": "9f7ENnJ9zV8",
+      "date": "2026-12-27 21:04",
+      "kind": "short",
+      "title": "5 Countryballs Drinking Hot Chocolate 😂",
+      "privacy": "public",
+      "situation": "tasting_hot_chocolate",
+      "countries": [
+        "IT",
+        "US",
+        "CH",
+        "MX",
+        "GB"
+      ],
+      "scene": "snow",
+      "kurgu": "five",
+      "seed": 689542
     }
   ]
 }
