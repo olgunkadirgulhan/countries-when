@@ -7326,6 +7326,23 @@
       "scene": "city",
       "kurgu": "five",
       "seed": 339615
+    },
+    {
+      "id": "zCReas8TCjg",
+      "date": "2026-12-27 18:54",
+      "kind": "short",
+      "title": "Countryballs Heating Up Frozen Pizza 💀",
+      "privacy": "public",
+      "situation": "heating_frozen_pizza",
+      "countries": [
+        "JP",
+        "FR",
+        "US",
+        "KR"
+      ],
+      "scene": "park",
+      "kurgu": "classic",
+      "seed": 947152
     }
   ]
 }
