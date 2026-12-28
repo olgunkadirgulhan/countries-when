@@ -7379,6 +7379,23 @@
       "scene": "night",
       "kurgu": "five",
       "seed": 246941
+    },
+    {
+      "id": "1fIjQhVQO78",
+      "date": "2026-12-28 19:00",
+      "kind": "short",
+      "title": "Countryball Memes: Countries Hearing Their Own Recorded Voice 🤣",
+      "privacy": "public",
+      "situation": "recorded_voice",
+      "countries": [
+        "IT",
+        "BR",
+        "JP",
+        "FR"
+      ],
+      "scene": "living",
+      "kurgu": "classic",
+      "seed": 215106
     }
   ]
 }
