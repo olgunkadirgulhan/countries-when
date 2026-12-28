@@ -6956,5 +6956,401 @@
     "love"
    ]
   }
+ },
+ "countries_cleaning_glass": {
+  "title": "COUNTRIES CLEANING GLASSES",
+  "scene": "office",
+  "name": "Cleaning Glasses",
+  "lines": {
+   "US": [
+    "Wait, my shirt is actually dusty!",
+    "shock"
+   ],
+   "JP": [
+    "Microfiber cloth is the only true way.",
+    "cool"
+   ],
+   "IT": [
+    "Breath cloud method works every time.",
+    "happy"
+   ],
+   "GB": [
+    "Still foggy. Absolute disaster.",
+    "cry"
+   ],
+   "CA": [
+    "Hold on, let me grab the spray.",
+    "calm"
+   ],
+   "BR": [
+    "Corner of the shirt goes swish!",
+    "happy"
+   ],
+   "DE": [
+    "Proper inspection under strong light.",
+    "calm"
+   ]
+  }
+ },
+ "countries_eating_soup": {
+  "title": "COUNTRIES EATING SOUP",
+  "scene": "kitchen",
+  "name": "Eating Soup",
+  "lines": {
+   "JP": [
+    "Slurping cools it down instantly!",
+    "happy"
+   ],
+   "TH": [
+    "Needs way more lime juice and chili.",
+    "happy"
+   ],
+   "FR": [
+    "Sip gently from the heavy porcelain spoon.",
+    "calm"
+   ],
+   "MX": [
+    "Drop extra cilantro on top right now.",
+    "love"
+   ],
+   "VN": [
+    "Fresh herbs make the broth sing.",
+    "happy"
+   ],
+   "SE": [
+    "Svensk ärtsoppa day is here!",
+    "happy"
+   ]
+  }
+ },
+ "countries_measuring_ingr": {
+  "title": "COUNTRIES MEASURING INGREDIENTS",
+  "scene": "kitchen",
+  "name": "Measuring Ingredients",
+  "lines": {
+   "DE": [
+    "The digital scale must read zero.",
+    "calm"
+   ],
+   "IT": [
+    "Non-na says measure with your heart.",
+    "love"
+   ],
+   "US": [
+    "Cups and spoons are totally fine!",
+    "happy"
+   ],
+   "FR": [
+    "Precision is the soul of pastry.",
+    "cool"
+   ],
+   "IN": [
+    "A pinch of this and a handful of that.",
+    "happy"
+   ],
+   "SE": [
+    "Level the flour with a knife blade.",
+    "calm"
+   ],
+   "TR": [
+    "Ey karar! Just eyeball the spices.",
+    "happy"
+   ]
+  }
+ },
+ "countries_opening_an_umb": {
+  "title": "COUNTRIES OPENING AN UMBRELLA",
+  "scene": "rain",
+  "name": "Opening An Umbrella",
+  "lines": {
+   "GB": [
+    "Right in the nick of time, splendid.",
+    "happy"
+   ],
+   "NL": [
+    "Cycling through the downpour anyway!",
+    "cool"
+   ],
+   "JP": [
+    "Clear vinyl umbrella is ready.",
+    "calm"
+   ],
+   "IE": [
+    "Wind just flipped it inside out!",
+    "shock"
+   ],
+   "NO": [
+    "There's no bad weather, only bad gear.",
+    "cool"
+   ],
+   "GR": [
+    "Bright sun one minute, sudden puddles next.",
+    "shiver"
+   ]
+  }
+ },
+ "countries_sorting_socks": {
+  "title": "COUNTRIES SORTING SOCKS",
+  "scene": "living",
+  "name": "Sorting Socks",
+  "lines": {
+   "CA": [
+    "Where do all the left ones go?",
+    "shock"
+   ],
+   "CH": [
+    "Every single pair folded by color.",
+    "cool"
+   ],
+   "BR": [
+    "Roll them into neat little balls.",
+    "happy"
+   ],
+   "DK": [
+    "Hygge socks must be extra thick.",
+    "love"
+   ],
+   "PL": [
+    "Matched and stacked in the drawer.",
+    "calm"
+   ],
+   "US": [
+    "Single socks form a mysterious pile.",
+    "sleepy"
+   ]
+  }
+ },
+ "countries_turning_on_the": {
+  "title": "COUNTRIES TURNING ON THE AC",
+  "scene": "sun",
+  "name": "Turning On The AC",
+  "lines": {
+   "ES": [
+    "Siesta time in the cool breeze!",
+    "happy"
+   ],
+   "JP": [
+    "Set to twenty-six degrees celsius.",
+    "calm"
+   ],
+   "US": [
+    "Blast it until it's an igloo!",
+    "happy"
+   ],
+   "TH": [
+    "Maximum chill mode activated.",
+    "cool"
+   ],
+   "GR": [
+    "Summer heat is finally manageable.",
+    "love"
+   ],
+   "AR": [
+    "Mate tastes better in the cold air.",
+    "happy"
+   ]
+  }
+ },
+ "countries_bumping_into_s": {
+  "title": "COUNTRIES BUMPING INTO SOMEONE",
+  "scene": "city",
+  "name": "Bumping Into Someone",
+  "lines": {
+   "CA": [
+    "Oh, so sorry about that!",
+    "shock"
+   ],
+   "GB": [
+    "Terribly sorry, my fault entirely!",
+    "shiver"
+   ],
+   "JP": [
+    "Bow deeply and apologize immediately.",
+    "shock"
+   ],
+   "IT": [
+    "Ah, ciao! Didn't see you there!",
+    "happy"
+   ],
+   "SE": [
+    "Step aside in absolute silence.",
+    "calm"
+   ],
+   "MX": [
+    "¡Ay, perdón amigo! All good?",
+    "happy"
+   ],
+   "FR": [
+    "Pardon, watch your step please.",
+    "cool"
+   ]
+  }
+ },
+ "countries_stretching_in_": {
+  "title": "COUNTRIES STRETCHING IN THE MORNING",
+  "scene": "sun",
+  "name": "Stretching In The Morning",
+  "lines": {
+   "US": [
+    "Big yawn and reach for the sky.",
+    "sleepy"
+   ],
+   "IN": [
+    "Time for some gentle yoga poses.",
+    "calm"
+   ],
+   "SE": [
+    "Deep breath of crisp morning air.",
+    "love"
+   ],
+   "BR": [
+    "Stretch those arms before the coffee.",
+    "happy"
+   ],
+   "JP": [
+    "Radio calisthenics starting right now!",
+    "cool"
+   ],
+   "GB": [
+    "Stretching while waiting for the kettle.",
+    "sleepy"
+   ]
+  }
+ },
+ "countries_packing_a_back": {
+  "title": "COUNTRIES PACKING A BACKPACK",
+  "scene": "snow",
+  "name": "Packing A Backpack",
+  "lines": {
+   "CH": [
+    "Extra compartments for every tiny tool.",
+    "cool"
+   ],
+   "JP": [
+    "Pencil case fits right in the front.",
+    "calm"
+   ],
+   "US": [
+    "Laptop, headphones, and a giant tumbler.",
+    "happy"
+   ],
+   "SE": [
+    "Rain cover tucked in the bottom.",
+    "calm"
+   ],
+   "FR": [
+    "Book and journal neatly side by side.",
+    "love"
+   ],
+   "BR": [
+    "Charger cable tangled at the bottom.",
+    "shock"
+   ],
+   "CA": [
+    "Snacks packed just in case.",
+    "happy"
+   ]
+  }
+ },
+ "countries_looking_at_art": {
+  "title": "COUNTRIES LOOKING AT ART",
+  "scene": "snow",
+  "name": "Looking At Art",
+  "lines": {
+   "FR": [
+    "Exquisite brushwork on this canvas.",
+    "love"
+   ],
+   "IT": [
+    "Renaissance masterpieces never get old.",
+    "love"
+   ],
+   "US": [
+    "That painting is bigger than my car!",
+    "shock"
+   ],
+   "NL": [
+    "Standing very close to see the texture.",
+    "calm"
+   ],
+   "JP": [
+    "So much quiet space in this gallery.",
+    "calm"
+   ],
+   "ES": [
+    "Bold colors and wonderful shapes.",
+    "happy"
+   ],
+   "GB": [
+    "Hands behind the back for proper viewing.",
+    "cool"
+   ]
+  }
+ },
+ "countries_listening_to_s": {
+  "title": "COUNTRIES LISTENING TO STREET MUSIC",
+  "scene": "park",
+  "name": "Listening To Street Music",
+  "lines": {
+   "BR": [
+    "Rhythm makes you want to dance!",
+    "happy"
+   ],
+   "IE": [
+    "Fiddle tune sounds lovely in the breeze.",
+    "love"
+   ],
+   "AR": [
+    "Bandoneon notes floating through the air.",
+    "love"
+   ],
+   "US": [
+    "Tapping my foot to the beat.",
+    "happy"
+   ],
+   "FR": [
+    "Accordion melody by the corner café.",
+    "calm"
+   ],
+   "ES": [
+    "Clapping along with the guitar strum.",
+    "happy"
+   ],
+   "SE": [
+    "Stopping to enjoy the moment.",
+    "calm"
+   ]
+  }
+ },
+ "countries_making_popcorn": {
+  "title": "COUNTRIES MAKING POPCORN",
+  "scene": "kitchen",
+  "name": "Making Popcorn",
+  "lines": {
+   "US": [
+    "Needs extra butter and double the salt, please!",
+    "happy"
+   ],
+   "MX": [
+    "Add chili powder and lime juice right away!",
+    "cool"
+   ],
+   "JP": [
+    "Every kernel popped at exact uniform perfection!",
+    "love"
+   ],
+   "BR": [
+    "Turn up the music while it pops, party time!",
+    "happy"
+   ],
+   "CA": [
+    "Drizzle maple syrup over it, trust me on this!",
+    "happy"
+   ],
+   "FI": [
+    "It popped loudly... quite overwhelming actually.",
+    "shock"
+   ]
+  }
  }
 }

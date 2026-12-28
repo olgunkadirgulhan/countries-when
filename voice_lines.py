@@ -542,6 +542,26 @@ LINES = {
   "entering_ac_room": [
    "Feels like a mild summer breeze to me!",
    "happy"
+  ],
+  "countries_cleaning_glass": [
+   "Hold on, let me grab the spray.",
+   "calm"
+  ],
+  "countries_sorting_socks": [
+   "Where do all the left ones go?",
+   "shock"
+  ],
+  "countries_bumping_into_s": [
+   "Oh, so sorry about that!",
+   "shock"
+  ],
+  "countries_packing_a_back": [
+   "Snacks packed just in case.",
+   "happy"
+  ],
+  "countries_making_popcorn": [
+   "Drizzle maple syrup over it, trust me on this!",
+   "happy"
   ]
  },
  "BR": {
@@ -1204,6 +1224,30 @@ LINES = {
   "entering_ac_room": [
    "Turn it down! I am freezing to death!",
    "cry"
+  ],
+  "countries_cleaning_glass": [
+   "Corner of the shirt goes swish!",
+   "happy"
+  ],
+  "countries_sorting_socks": [
+   "Roll them into neat little balls.",
+   "happy"
+  ],
+  "countries_stretching_in_": [
+   "Stretch those arms before the coffee.",
+   "happy"
+  ],
+  "countries_packing_a_back": [
+   "Charger cable tangled at the bottom.",
+   "shock"
+  ],
+  "countries_listening_to_s": [
+   "Rhythm makes you want to dance!",
+   "happy"
+  ],
+  "countries_making_popcorn": [
+   "Turn up the music while it pops, party time!",
+   "happy"
   ]
  },
  "US": {
@@ -2162,6 +2206,42 @@ LINES = {
   "decorating_holidays": [
    "More lights! The roof must be seen from space!",
    "happy"
+  ],
+  "countries_cleaning_glass": [
+   "Wait, my shirt is actually dusty!",
+   "shock"
+  ],
+  "countries_measuring_ingr": [
+   "Cups and spoons are totally fine!",
+   "happy"
+  ],
+  "countries_sorting_socks": [
+   "Single socks form a mysterious pile.",
+   "sleepy"
+  ],
+  "countries_turning_on_the": [
+   "Blast it until it's an igloo!",
+   "happy"
+  ],
+  "countries_stretching_in_": [
+   "Big yawn and reach for the sky.",
+   "sleepy"
+  ],
+  "countries_packing_a_back": [
+   "Laptop, headphones, and a giant tumbler.",
+   "happy"
+  ],
+  "countries_looking_at_art": [
+   "That painting is bigger than my car!",
+   "shock"
+  ],
+  "countries_listening_to_s": [
+   "Tapping my foot to the beat.",
+   "happy"
+  ],
+  "countries_making_popcorn": [
+   "Needs extra butter and double the salt, please!",
+   "happy"
   ]
  },
  "TR": {
@@ -2507,6 +2587,10 @@ LINES = {
   ],
   "spotting_stray_cat": [
    "I have prepared three full bowls of food!",
+   "happy"
+  ],
+  "countries_measuring_ingr": [
+   "Ey karar! Just eyeball the spices.",
    "happy"
   ]
  },
@@ -3326,6 +3410,42 @@ LINES = {
   "at_skate_park": [
    "I calculated the exact angle for landing safely.",
    "calm"
+  ],
+  "countries_cleaning_glass": [
+   "Microfiber cloth is the only true way.",
+   "cool"
+  ],
+  "countries_eating_soup": [
+   "Slurping cools it down instantly!",
+   "happy"
+  ],
+  "countries_opening_an_umb": [
+   "Clear vinyl umbrella is ready.",
+   "calm"
+  ],
+  "countries_turning_on_the": [
+   "Set to twenty-six degrees celsius.",
+   "calm"
+  ],
+  "countries_bumping_into_s": [
+   "Bow deeply and apologize immediately.",
+   "shock"
+  ],
+  "countries_stretching_in_": [
+   "Radio calisthenics starting right now!",
+   "cool"
+  ],
+  "countries_packing_a_back": [
+   "Pencil case fits right in the front.",
+   "calm"
+  ],
+  "countries_looking_at_art": [
+   "So much quiet space in this gallery.",
+   "calm"
+  ],
+  "countries_making_popcorn": [
+   "Every kernel popped at exact uniform perfection!",
+   "love"
   ]
  },
  "MX": {
@@ -3851,6 +3971,18 @@ LINES = {
   ],
   "decorating_holidays": [
    "Bring out the piñata! Let the party begin!",
+   "cool"
+  ],
+  "countries_eating_soup": [
+   "Drop extra cilantro on top right now.",
+   "love"
+  ],
+  "countries_bumping_into_s": [
+   "¡Ay, perdón amigo! All good?",
+   "happy"
+  ],
+  "countries_making_popcorn": [
+   "Add chili powder and lime juice right away!",
    "cool"
   ]
  },
@@ -4526,6 +4658,14 @@ LINES = {
   "decorating_holidays": [
    "Real candles on the tree, precisely placed!",
    "shock"
+  ],
+  "countries_cleaning_glass": [
+   "Proper inspection under strong light.",
+   "calm"
+  ],
+  "countries_measuring_ingr": [
+   "The digital scale must read zero.",
+   "calm"
   ]
  },
  "IN": {
@@ -4896,6 +5036,14 @@ LINES = {
   "entering_ac_room": [
    "Ah, this cool breeze is pure heaven!",
    "love"
+  ],
+  "countries_measuring_ingr": [
+   "A pinch of this and a handful of that.",
+   "happy"
+  ],
+  "countries_stretching_in_": [
+   "Time for some gentle yoga poses.",
+   "calm"
   ]
  },
  "IT": {
@@ -5578,6 +5726,22 @@ LINES = {
   "pizza_arrives": [
    "Wait! Who requested pineapple on this sacred pie?!",
    "angry"
+  ],
+  "countries_cleaning_glass": [
+   "Breath cloud method works every time.",
+   "happy"
+  ],
+  "countries_measuring_ingr": [
+   "Non-na says measure with your heart.",
+   "love"
+  ],
+  "countries_bumping_into_s": [
+   "Ah, ciao! Didn't see you there!",
+   "happy"
+  ],
+  "countries_looking_at_art": [
+   "Renaissance masterpieces never get old.",
+   "love"
   ]
  },
  "GB": {
@@ -6344,6 +6508,26 @@ LINES = {
   "decorating_holidays": [
    "A modest paper star will do nicely, thanks.",
    "calm"
+  ],
+  "countries_cleaning_glass": [
+   "Still foggy. Absolute disaster.",
+   "cry"
+  ],
+  "countries_opening_an_umb": [
+   "Right in the nick of time, splendid.",
+   "happy"
+  ],
+  "countries_bumping_into_s": [
+   "Terribly sorry, my fault entirely!",
+   "shiver"
+  ],
+  "countries_stretching_in_": [
+   "Stretching while waiting for the kettle.",
+   "sleepy"
+  ],
+  "countries_looking_at_art": [
+   "Hands behind the back for proper viewing.",
+   "cool"
   ]
  },
  "ES": {
@@ -6686,6 +6870,18 @@ LINES = {
   "entering_ac_room": [
    "Ah, sweet relief from the blazing afternoon sun!",
    "happy"
+  ],
+  "countries_turning_on_the": [
+   "Siesta time in the cool breeze!",
+   "happy"
+  ],
+  "countries_looking_at_art": [
+   "Bold colors and wonderful shapes.",
+   "happy"
+  ],
+  "countries_listening_to_s": [
+   "Clapping along with the guitar strum.",
+   "happy"
   ]
  },
  "NL": {
@@ -7008,6 +7204,14 @@ LINES = {
   "at_skate_park": [
    "Can I try this ramp on my bicycle?",
    "shock"
+  ],
+  "countries_opening_an_umb": [
+   "Cycling through the downpour anyway!",
+   "cool"
+  ],
+  "countries_looking_at_art": [
+   "Standing very close to see the texture.",
+   "calm"
   ]
  },
  "SE": {
@@ -7406,6 +7610,30 @@ LINES = {
   "decorating_holidays": [
    "Place the straw goat near the fireplace now.",
    "happy"
+  ],
+  "countries_eating_soup": [
+   "Svensk ärtsoppa day is here!",
+   "happy"
+  ],
+  "countries_measuring_ingr": [
+   "Level the flour with a knife blade.",
+   "calm"
+  ],
+  "countries_bumping_into_s": [
+   "Step aside in absolute silence.",
+   "calm"
+  ],
+  "countries_stretching_in_": [
+   "Deep breath of crisp morning air.",
+   "love"
+  ],
+  "countries_packing_a_back": [
+   "Rain cover tucked in the bottom.",
+   "calm"
+  ],
+  "countries_listening_to_s": [
+   "Stopping to enjoy the moment.",
+   "calm"
   ]
  },
  "NO": {
@@ -7632,6 +7860,10 @@ LINES = {
   "riding_a_sled": [
    "Ski wax on the wooden runners increases velocity.",
    "cool"
+  ],
+  "countries_opening_an_umb": [
+   "There's no bad weather, only bad gear.",
+   "cool"
   ]
  },
  "PL": {
@@ -7809,6 +8041,10 @@ LINES = {
   ],
   "peeling_orange": [
    "Sticky hands, but the citrus taste is lovely.",
+   "calm"
+  ],
+  "countries_sorting_socks": [
+   "Matched and stacked in the drawer.",
    "calm"
   ]
  },
@@ -8011,6 +8247,14 @@ LINES = {
   ],
   "sorting_recycling": [
    "Schedule is precise: pickup at eight sharp daily.",
+   "cool"
+  ],
+  "countries_sorting_socks": [
+   "Every single pair folded by color.",
+   "cool"
+  ],
+  "countries_packing_a_back": [
+   "Extra compartments for every tiny tool.",
    "cool"
   ]
  },
@@ -8530,6 +8774,14 @@ LINES = {
   "peeling_orange": [
    "Sun-ripened fruit tastes best under open skies.",
    "cool"
+  ],
+  "countries_opening_an_umb": [
+   "Bright sun one minute, sudden puddles next.",
+   "shiver"
+  ],
+  "countries_turning_on_the": [
+   "Summer heat is finally manageable.",
+   "love"
   ]
  },
  "CO": {
@@ -9056,6 +9308,10 @@ LINES = {
   "noodle_bar": [
    "Fresh herbs make this steaming broth truly heavenly.",
    "love"
+  ],
+  "countries_eating_soup": [
+   "Fresh herbs make the broth sing.",
+   "happy"
   ]
  },
  "TH": {
@@ -9266,6 +9522,14 @@ LINES = {
   "entering_ac_room": [
    "Brrr! Why is it sub-zero in here?!",
    "shiver"
+  ],
+  "countries_eating_soup": [
+   "Needs way more lime juice and chili.",
+   "happy"
+  ],
+  "countries_turning_on_the": [
+   "Maximum chill mode activated.",
+   "cool"
   ]
  },
  "FR": {
@@ -9784,6 +10048,30 @@ LINES = {
   "sorting_recycling": [
    "This elegant bottle deserves its own glass bin.",
    "calm"
+  ],
+  "countries_eating_soup": [
+   "Sip gently from the heavy porcelain spoon.",
+   "calm"
+  ],
+  "countries_measuring_ingr": [
+   "Precision is the soul of pastry.",
+   "cool"
+  ],
+  "countries_bumping_into_s": [
+   "Pardon, watch your step please.",
+   "cool"
+  ],
+  "countries_packing_a_back": [
+   "Book and journal neatly side by side.",
+   "love"
+  ],
+  "countries_looking_at_art": [
+   "Exquisite brushwork on this canvas.",
+   "love"
+  ],
+  "countries_listening_to_s": [
+   "Accordion melody by the corner café.",
+   "calm"
   ]
  },
  "AR": {
@@ -9853,6 +10141,14 @@ LINES = {
   ],
   "at_the_bookstore": [
    "Bookstores open until midnight are absolute paradise!",
+   "love"
+  ],
+  "countries_turning_on_the": [
+   "Mate tastes better in the cold air.",
+   "happy"
+  ],
+  "countries_listening_to_s": [
+   "Bandoneon notes floating through the air.",
    "love"
   ]
  },
@@ -10382,6 +10678,14 @@ LINES = {
   "ugly_sweater": [
    "Green with fluffy bells, I love holiday parties!",
    "love"
+  ],
+  "countries_opening_an_umb": [
+   "Wind just flipped it inside out!",
+   "shock"
+  ],
+  "countries_listening_to_s": [
+   "Fiddle tune sounds lovely in the breeze.",
+   "love"
   ]
  },
  "BE": {
@@ -10504,6 +10808,10 @@ LINES = {
   "umbrella_breaks": [
    "A sturdy raincoat beats flimsy umbrellas every time.",
    "cool"
+  ],
+  "countries_sorting_socks": [
+   "Hygge socks must be extra thick.",
+   "love"
   ]
  },
  "FI": {
@@ -10726,6 +11034,10 @@ LINES = {
   "entering_ac_room": [
    "Finally, room temperature is set to comfortable cold.",
    "cool"
+  ],
+  "countries_making_popcorn": [
+   "It popped loudly... quite overwhelming actually.",
+   "shock"
   ]
  },
  "AT": {
