@@ -7449,6 +7449,24 @@
       "kurgu": "crown",
       "seed": 846578,
       "winner": 3
+    },
+    {
+      "id": "RY1B2goUNgY",
+      "date": "2026-12-29 21:01",
+      "kind": "short",
+      "title": "Countryballs Stretching In The Morning: Who Wins? 👑",
+      "privacy": "public",
+      "situation": "countries_stretching_in_",
+      "countries": [
+        "GB",
+        "SE",
+        "BR",
+        "IN"
+      ],
+      "scene": "sun",
+      "kurgu": "crown",
+      "seed": 339029,
+      "winner": 3
     }
   ]
 }
