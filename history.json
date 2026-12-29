@@ -7431,6 +7431,24 @@
       "scene": "office",
       "kurgu": "classic",
       "seed": 340331
+    },
+    {
+      "id": "eB1KVQdrhR4",
+      "date": "2026-12-29 18:58",
+      "kind": "short",
+      "title": "Countryballs When The Bus Is Early: Who Wins? 👑",
+      "privacy": "public",
+      "situation": "bus_is_early",
+      "countries": [
+        "DE",
+        "SE",
+        "JP",
+        "CA"
+      ],
+      "scene": "park",
+      "kurgu": "crown",
+      "seed": 846578,
+      "winner": 3
     }
   ]
 }
