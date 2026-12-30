@@ -7501,6 +7501,24 @@
       "scene": "living",
       "kurgu": "classic",
       "seed": 753512
+    },
+    {
+      "id": "pyQZY_juzNI",
+      "date": "2026-12-30 20:54",
+      "kind": "short",
+      "title": "Countryballs Folding A Fitted Sheet: Who Wins? 👑",
+      "privacy": "public",
+      "situation": "folding_fitted_sheet",
+      "countries": [
+        "GB",
+        "BR",
+        "IT",
+        "SE"
+      ],
+      "scene": "market",
+      "kurgu": "crown",
+      "seed": 575206,
+      "winner": 1
     }
   ]
 }
