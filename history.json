@@ -7484,6 +7484,23 @@
       "scene": "snow",
       "kurgu": "classic",
       "seed": 189301
+    },
+    {
+      "id": "WoTasLjbqnc",
+      "date": "2026-12-30 18:50",
+      "kind": "short",
+      "title": "Countries Missing A Sneeze (Which One Are You?) #countryballs",
+      "privacy": "public",
+      "situation": "missing_a_sneeze",
+      "countries": [
+        "ES",
+        "JP",
+        "IT",
+        "BR"
+      ],
+      "scene": "living",
+      "kurgu": "classic",
+      "seed": 753512
     }
   ]
 }
