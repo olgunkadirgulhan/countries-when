@@ -7467,6 +7467,23 @@
       "kurgu": "crown",
       "seed": 339029,
       "winner": 3
+    },
+    {
+      "id": "Bf4U91HFCjM",
+      "date": "2026-12-30 16:51",
+      "kind": "short",
+      "title": "Countryball Memes: Countries Packing A Backpack 🤣",
+      "privacy": "public",
+      "situation": "countries_packing_a_back",
+      "countries": [
+        "SE",
+        "FR",
+        "CA",
+        "BR"
+      ],
+      "scene": "snow",
+      "kurgu": "classic",
+      "seed": 189301
     }
   ]
 }
