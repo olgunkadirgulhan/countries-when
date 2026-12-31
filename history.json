@@ -7554,6 +7554,23 @@
       "scene": "kitchen",
       "kurgu": "five",
       "seed": 855894
+    },
+    {
+      "id": "MDiS_mkqpWE",
+      "date": "2026-12-31 21:00",
+      "kind": "short",
+      "title": "Countries Testing Office Chairs 🌍 #countryballs",
+      "privacy": "public",
+      "situation": "countries_testing_office",
+      "countries": [
+        "JP",
+        "BR",
+        "IN",
+        "SE"
+      ],
+      "scene": "office",
+      "kurgu": "classic",
+      "seed": 322823
     }
   ]
 }
