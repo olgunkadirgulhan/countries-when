@@ -7519,6 +7519,23 @@
       "kurgu": "crown",
       "seed": 575206,
       "winner": 1
+    },
+    {
+      "id": "31ZOx4hxMPE",
+      "date": "2026-12-31 17:03",
+      "kind": "short",
+      "title": "POV: Countries Opening An Umbrella 😂 #countryballs",
+      "privacy": "public",
+      "situation": "countries_opening_an_umb",
+      "countries": [
+        "NO",
+        "GR",
+        "NL",
+        "IE"
+      ],
+      "scene": "rain",
+      "kurgu": "classic",
+      "seed": 235016
     }
   ]
 }
