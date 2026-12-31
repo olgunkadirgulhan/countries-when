@@ -562,6 +562,14 @@ LINES = {
   "countries_making_popcorn": [
    "Drizzle maple syrup over it, trust me on this!",
    "happy"
+  ],
+  "countries_testing_new_pe": [
+   "Just doodling a maple leaf.",
+   "calm"
+  ],
+  "countries_shoveling_driv": [
+   "Lovely winter workout morning!",
+   "happy"
   ]
  },
  "BR": {
@@ -1248,6 +1256,34 @@ LINES = {
   "countries_making_popcorn": [
    "Turn up the music while it pops, party time!",
    "happy"
+  ],
+  "countries_scraping_burnt": [
+   "Just scrape it off fast!",
+   "happy"
+  ],
+  "countries_testing_new_pe": [
+   "Does it write upside down?",
+   "shock"
+  ],
+  "countries_looking_for_re": [
+   "Check the bottom of the bag!",
+   "calm"
+  ],
+  "countries_watching_plant": [
+   "It loves the morning sun.",
+   "happy"
+  ],
+  "countries_sorting_paperw": [
+   "Just sign here and smile.",
+   "happy"
+  ],
+  "countries_testing_microp": [
+   "Ola! Is this thing working?",
+   "happy"
+  ],
+  "countries_cleaning_sungl": [
+   "Ready for beach time now!",
+   "love"
   ]
  },
  "US": {
@@ -2242,6 +2278,42 @@ LINES = {
   "countries_making_popcorn": [
    "Needs extra butter and double the salt, please!",
    "happy"
+  ],
+  "countries_scraping_burnt": [
+   "Needs more butter to hide it.",
+   "calm"
+  ],
+  "countries_testing_new_pe": [
+   "Always gotta write your name.",
+   "happy"
+  ],
+  "countries_shoveling_driv": [
+   "My back already hurts.",
+   "cry"
+  ],
+  "countries_looking_for_re": [
+   "It was right in my pocket!",
+   "shock"
+  ],
+  "countries_balancing_chec": [
+   "Wait, where did the cents go?",
+   "shock"
+  ],
+  "countries_watching_plant": [
+   "Did it grow an inch today?",
+   "shock"
+  ],
+  "countries_sorting_paperw": [
+   "The dreaded pile of doom!",
+   "shock"
+  ],
+  "countries_testing_microp": [
+   "Is this thing on loud?",
+   "shock"
+  ],
+  "countries_cleaning_sungl": [
+   "So bright out here today!",
+   "cool"
   ]
  },
  "TR": {
@@ -3446,6 +3518,42 @@ LINES = {
   "countries_making_popcorn": [
    "Every kernel popped at exact uniform perfection!",
    "love"
+  ],
+  "countries_scraping_burnt": [
+   "Careful with the crumbs!",
+   "calm"
+  ],
+  "countries_testing_new_pe": [
+   "Must draw a perfect spiral.",
+   "calm"
+  ],
+  "countries_shoveling_driv": [
+   "Clear the path carefully.",
+   "calm"
+  ],
+  "countries_looking_for_re": [
+   "Here it is, neatly folded.",
+   "happy"
+  ],
+  "countries_balancing_chec": [
+   "Check twice, calculate once.",
+   "calm"
+  ],
+  "countries_watching_plant": [
+   "Admiring the tiny new leaf.",
+   "love"
+  ],
+  "countries_sorting_paperw": [
+   "Everything in its correct folder.",
+   "calm"
+  ],
+  "countries_testing_microp": [
+   "Konnichiwa, audio check please.",
+   "calm"
+  ],
+  "countries_cleaning_sungl": [
+   "Microfiber cloth is the best.",
+   "calm"
   ]
  },
  "MX": {
@@ -4666,6 +4774,38 @@ LINES = {
   "countries_measuring_ingr": [
    "The digital scale must read zero.",
    "calm"
+  ],
+  "countries_scraping_burnt": [
+   "This is structurally unsafe.",
+   "shock"
+  ],
+  "countries_testing_new_pe": [
+   "Testing for optimal ink flow.",
+   "cool"
+  ],
+  "countries_looking_for_re": [
+   "I filed it alphabetically yesterday!",
+   "angry"
+  ],
+  "countries_balancing_chec": [
+   "The math does not lie.",
+   "angry"
+  ],
+  "countries_watching_plant": [
+   "Optimal watering schedule applied.",
+   "cool"
+  ],
+  "countries_sorting_paperw": [
+   "Color coded tabs are essential.",
+   "cool"
+  ],
+  "countries_testing_microp": [
+   "Sound levels are perfectly balanced.",
+   "cool"
+  ],
+  "countries_cleaning_sungl": [
+   "Zero smudges allowed.",
+   "angry"
   ]
  },
  "IN": {
@@ -5742,6 +5882,34 @@ LINES = {
   "countries_looking_at_art": [
    "Renaissance masterpieces never get old.",
    "love"
+  ],
+  "countries_scraping_burnt": [
+   "Mamma mia, pure tragedy!",
+   "cry"
+  ],
+  "countries_testing_new_pe": [
+   "I drew a cute little flower.",
+   "love"
+  ],
+  "countries_looking_for_re": [
+   "Who needs paper anyway?",
+   "happy"
+  ],
+  "countries_balancing_chec": [
+   "Let us buy coffee instead.",
+   "happy"
+  ],
+  "countries_sorting_paperw": [
+   "I lost the important one.",
+   "cry"
+  ],
+  "countries_testing_microp": [
+   "Microfono pronto, let us sing!",
+   "happy"
+  ],
+  "countries_cleaning_sungl": [
+   "Always keep them spotless.",
+   "happy"
   ]
  },
  "GB": {
@@ -6528,6 +6696,42 @@ LINES = {
   "countries_looking_at_art": [
    "Hands behind the back for proper viewing.",
    "cool"
+  ],
+  "countries_scraping_burnt": [
+   "Just a little extra crunch!",
+   "happy"
+  ],
+  "countries_testing_new_pe": [
+   "Splendid, zero blotches.",
+   "happy"
+  ],
+  "countries_shoveling_driv": [
+   "Tea break is legally required.",
+   "happy"
+  ],
+  "countries_looking_for_re": [
+   "Oh dear, lost in the wash.",
+   "calm"
+  ],
+  "countries_balancing_chec": [
+   "A spot of bother with decimals.",
+   "cry"
+  ],
+  "countries_watching_plant": [
+   "Talking to them helps immensely.",
+   "calm"
+  ],
+  "countries_sorting_paperw": [
+   "Staples make everything official.",
+   "calm"
+  ],
+  "countries_testing_microp": [
+   "Testing, one two, jolly good.",
+   "calm"
+  ],
+  "countries_cleaning_sungl": [
+   "Shame the sun left already.",
+   "cry"
   ]
  },
  "ES": {
@@ -6882,6 +7086,14 @@ LINES = {
   "countries_listening_to_s": [
    "Clapping along with the guitar strum.",
    "happy"
+  ],
+  "countries_testing_microp": [
+   "Hola! Perfect volume here.",
+   "happy"
+  ],
+  "countries_cleaning_sungl": [
+   "Maximum UV protection on.",
+   "happy"
   ]
  },
  "NL": {
@@ -7212,6 +7424,14 @@ LINES = {
   "countries_looking_at_art": [
    "Standing very close to see the texture.",
    "calm"
+  ],
+  "countries_balancing_chec": [
+   "Split this coin four ways.",
+   "calm"
+  ],
+  "countries_watching_plant": [
+   "Grow faster, little tulip!",
+   "happy"
   ]
  },
  "SE": {
@@ -7634,6 +7854,26 @@ LINES = {
   "countries_listening_to_s": [
    "Stopping to enjoy the moment.",
    "calm"
+  ],
+  "countries_scraping_burnt": [
+   "Fika is ruined now.",
+   "cry"
+  ],
+  "countries_shoveling_driv": [
+   "Where does all this go?",
+   "shock"
+  ],
+  "countries_looking_for_re": [
+   "Digital is so much better.",
+   "cool"
+  ],
+  "countries_balancing_chec": [
+   "Everything is balanced nicely.",
+   "happy"
+  ],
+  "countries_sorting_paperw": [
+   "Minimalist desk, clear mind.",
+   "happy"
   ]
  },
  "NO": {
@@ -7863,6 +8103,10 @@ LINES = {
   ],
   "countries_opening_an_umb": [
    "There's no bad weather, only bad gear.",
+   "cool"
+  ],
+  "countries_shoveling_driv": [
+   "This is just light dusting.",
    "cool"
   ]
  },
@@ -8255,6 +8499,10 @@ LINES = {
   ],
   "countries_packing_a_back": [
    "Extra compartments for every tiny tool.",
+   "cool"
+  ],
+  "countries_balancing_chec": [
+   "Every single penny accounts.",
    "cool"
   ]
  },
@@ -10072,6 +10320,30 @@ LINES = {
   "countries_listening_to_s": [
    "Accordion melody by the corner café.",
    "calm"
+  ],
+  "countries_scraping_burnt": [
+   "Artisanal charring, magnifique!",
+   "cool"
+  ],
+  "countries_testing_new_pe": [
+   "Such a smooth glide.",
+   "happy"
+  ],
+  "countries_watching_plant": [
+   "So poetic and green.",
+   "love"
+  ],
+  "countries_sorting_paperw": [
+   "So many administrative forms.",
+   "cry"
+  ],
+  "countries_testing_microp": [
+   "Un, deux, trois, testing!",
+   "love"
+  ],
+  "countries_cleaning_sungl": [
+   "Very chic reflection.",
+   "cool"
   ]
  },
  "AR": {
@@ -11038,6 +11310,10 @@ LINES = {
   "countries_making_popcorn": [
    "It popped loudly... quite overwhelming actually.",
    "shock"
+  ],
+  "countries_shoveling_driv": [
+   "Time for hot sauna after.",
+   "calm"
   ]
  },
  "AT": {

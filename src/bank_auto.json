@@ -7352,5 +7352,344 @@
     "shock"
    ]
   }
+ },
+ "countries_scraping_burnt": {
+  "title": "COUNTRIES SCRAPING BURNT TOAST",
+  "scene": "kitchen",
+  "name": "Scraping Toast",
+  "lines": {
+   "GB": [
+    "Just a little extra crunch!",
+    "happy"
+   ],
+   "US": [
+    "Needs more butter to hide it.",
+    "calm"
+   ],
+   "DE": [
+    "This is structurally unsafe.",
+    "shock"
+   ],
+   "IT": [
+    "Mamma mia, pure tragedy!",
+    "cry"
+   ],
+   "FR": [
+    "Artisanal charring, magnifique!",
+    "cool"
+   ],
+   "JP": [
+    "Careful with the crumbs!",
+    "calm"
+   ],
+   "SE": [
+    "Fika is ruined now.",
+    "cry"
+   ],
+   "BR": [
+    "Just scrape it off fast!",
+    "happy"
+   ]
+  }
+ },
+ "countries_testing_new_pe": {
+  "title": "COUNTRIES TESTING NEW PENS",
+  "scene": "office",
+  "name": "Pen Testing",
+  "lines": {
+   "JP": [
+    "Must draw a perfect spiral.",
+    "calm"
+   ],
+   "DE": [
+    "Testing for optimal ink flow.",
+    "cool"
+   ],
+   "US": [
+    "Always gotta write your name.",
+    "happy"
+   ],
+   "IT": [
+    "I drew a cute little flower.",
+    "love"
+   ],
+   "BR": [
+    "Does it write upside down?",
+    "shock"
+   ],
+   "FR": [
+    "Such a smooth glide.",
+    "happy"
+   ],
+   "CA": [
+    "Just doodling a maple leaf.",
+    "calm"
+   ],
+   "GB": [
+    "Splendid, zero blotches.",
+    "happy"
+   ]
+  }
+ },
+ "countries_shoveling_driv": {
+  "title": "COUNTRIES SHOVELING DRIVEWAY",
+  "scene": "snow",
+  "name": "Shoveling Snow",
+  "lines": {
+   "CA": [
+    "Lovely winter workout morning!",
+    "happy"
+   ],
+   "NO": [
+    "This is just light dusting.",
+    "cool"
+   ],
+   "SE": [
+    "Where does all this go?",
+    "shock"
+   ],
+   "FI": [
+    "Time for hot sauna after.",
+    "calm"
+   ],
+   "US": [
+    "My back already hurts.",
+    "cry"
+   ],
+   "JP": [
+    "Clear the path carefully.",
+    "calm"
+   ],
+   "GB": [
+    "Tea break is legally required.",
+    "happy"
+   ]
+  }
+ },
+ "countries_looking_for_re": {
+  "title": "COUNTRIES LOOKING FOR RECEIPT",
+  "scene": "market",
+  "name": "Lost Receipt",
+  "lines": {
+   "DE": [
+    "I filed it alphabetically yesterday!",
+    "angry"
+   ],
+   "US": [
+    "It was right in my pocket!",
+    "shock"
+   ],
+   "JP": [
+    "Here it is, neatly folded.",
+    "happy"
+   ],
+   "BR": [
+    "Check the bottom of the bag!",
+    "calm"
+   ],
+   "GB": [
+    "Oh dear, lost in the wash.",
+    "calm"
+   ],
+   "IT": [
+    "Who needs paper anyway?",
+    "happy"
+   ],
+   "SE": [
+    "Digital is so much better.",
+    "cool"
+   ]
+  }
+ },
+ "countries_balancing_chec": {
+  "title": "COUNTRIES BALANCING CHECKBOOK",
+  "scene": "office",
+  "name": "Balancing Budget",
+  "lines": {
+   "CH": [
+    "Every single penny accounts.",
+    "cool"
+   ],
+   "DE": [
+    "The math does not lie.",
+    "angry"
+   ],
+   "US": [
+    "Wait, where did the cents go?",
+    "shock"
+   ],
+   "JP": [
+    "Check twice, calculate once.",
+    "calm"
+   ],
+   "IT": [
+    "Let us buy coffee instead.",
+    "happy"
+   ],
+   "NL": [
+    "Split this coin four ways.",
+    "calm"
+   ],
+   "GB": [
+    "A spot of bother with decimals.",
+    "cry"
+   ],
+   "SE": [
+    "Everything is balanced nicely.",
+    "happy"
+   ]
+  }
+ },
+ "countries_watching_plant": {
+  "title": "COUNTRIES WATCHING PLANTS GROW",
+  "scene": "living",
+  "name": "Plant Watching",
+  "lines": {
+   "NL": [
+    "Grow faster, little tulip!",
+    "happy"
+   ],
+   "JP": [
+    "Admiring the tiny new leaf.",
+    "love"
+   ],
+   "BR": [
+    "It loves the morning sun.",
+    "happy"
+   ],
+   "GB": [
+    "Talking to them helps immensely.",
+    "calm"
+   ],
+   "DE": [
+    "Optimal watering schedule applied.",
+    "cool"
+   ],
+   "US": [
+    "Did it grow an inch today?",
+    "shock"
+   ],
+   "FR": [
+    "So poetic and green.",
+    "love"
+   ]
+  }
+ },
+ "countries_sorting_paperw": {
+  "title": "COUNTRIES SORTING PAPERWORK",
+  "scene": "office",
+  "name": "Sorting Papers",
+  "lines": {
+   "DE": [
+    "Color coded tabs are essential.",
+    "cool"
+   ],
+   "JP": [
+    "Everything in its correct folder.",
+    "calm"
+   ],
+   "US": [
+    "The dreaded pile of doom!",
+    "shock"
+   ],
+   "FR": [
+    "So many administrative forms.",
+    "cry"
+   ],
+   "SE": [
+    "Minimalist desk, clear mind.",
+    "happy"
+   ],
+   "IT": [
+    "I lost the important one.",
+    "cry"
+   ],
+   "GB": [
+    "Staples make everything official.",
+    "calm"
+   ],
+   "BR": [
+    "Just sign here and smile.",
+    "happy"
+   ]
+  }
+ },
+ "countries_testing_microp": {
+  "title": "COUNTRIES TESTING MICROPHONE",
+  "scene": "party",
+  "name": "Mic Check",
+  "lines": {
+   "BR": [
+    "Ola! Is this thing working?",
+    "happy"
+   ],
+   "GB": [
+    "Testing, one two, jolly good.",
+    "calm"
+   ],
+   "JP": [
+    "Konnichiwa, audio check please.",
+    "calm"
+   ],
+   "US": [
+    "Is this thing on loud?",
+    "shock"
+   ],
+   "IT": [
+    "Microfono pronto, let us sing!",
+    "happy"
+   ],
+   "DE": [
+    "Sound levels are perfectly balanced.",
+    "cool"
+   ],
+   "FR": [
+    "Un, deux, trois, testing!",
+    "love"
+   ],
+   "ES": [
+    "Hola! Perfect volume here.",
+    "happy"
+   ]
+  }
+ },
+ "countries_cleaning_sungl": {
+  "title": "COUNTRIES CLEANING SUNGLASSES",
+  "scene": "sun",
+  "name": "Cleaning Shades",
+  "lines": {
+   "US": [
+    "So bright out here today!",
+    "cool"
+   ],
+   "IT": [
+    "Always keep them spotless.",
+    "happy"
+   ],
+   "JP": [
+    "Microfiber cloth is the best.",
+    "calm"
+   ],
+   "BR": [
+    "Ready for beach time now!",
+    "love"
+   ],
+   "DE": [
+    "Zero smudges allowed.",
+    "angry"
+   ],
+   "FR": [
+    "Very chic reflection.",
+    "cool"
+   ],
+   "GB": [
+    "Shame the sun left already.",
+    "cry"
+   ],
+   "ES": [
+    "Maximum UV protection on.",
+    "happy"
+   ]
+  }
  }
 }
