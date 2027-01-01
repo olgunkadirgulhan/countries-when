@@ -7607,6 +7607,23 @@
       "kurgu": "crown",
       "seed": 304620,
       "winner": 1
+    },
+    {
+      "id": "ahPEWDsl_Ss",
+      "date": "2027-01-01 20:53",
+      "kind": "short",
+      "title": "POV: Countries At A Bubble Tea Shop 😂 #countryballs",
+      "privacy": "public",
+      "situation": "bubble_tea",
+      "countries": [
+        "US",
+        "DE",
+        "KR",
+        "JP"
+      ],
+      "scene": "city",
+      "kurgu": "classic",
+      "seed": 37198
     }
   ]
 }
