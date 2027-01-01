@@ -7589,6 +7589,24 @@
       "kurgu": "crown",
       "seed": 146292,
       "winner": 0
+    },
+    {
+      "id": "o2-biQZt_WI",
+      "date": "2027-01-01 18:51",
+      "kind": "short",
+      "title": "Countries Putting On Socks (Best Answer?) 👑 #countryballs",
+      "privacy": "public",
+      "situation": "countries_putting_on_soc",
+      "countries": [
+        "JP",
+        "CA",
+        "NO",
+        "US"
+      ],
+      "scene": "night",
+      "kurgu": "crown",
+      "seed": 304620,
+      "winner": 1
     }
   ]
 }
