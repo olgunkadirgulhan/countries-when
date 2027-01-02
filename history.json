@@ -7624,6 +7624,23 @@
       "scene": "city",
       "kurgu": "classic",
       "seed": 37198
+    },
+    {
+      "id": "NzqrDmlzJw0",
+      "date": "2027-01-02 17:01",
+      "kind": "short",
+      "title": "Countryballs: Countries Trying Sour Candy 😂 #countryballs",
+      "privacy": "public",
+      "situation": "countries_trying_sour_ca",
+      "countries": [
+        "US",
+        "DE",
+        "JP",
+        "GB"
+      ],
+      "scene": "park",
+      "kurgu": "classic",
+      "seed": 333375
     }
   ]
 }
